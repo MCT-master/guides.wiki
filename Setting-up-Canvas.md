@@ -1,3 +1,3 @@
-# Setting up Canvas
+# Getting started 
 
 [[/assets/img/mct-banner.png|Banner]]
