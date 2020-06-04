@@ -1,3 +1,3 @@
-# How to Blog (MCT-style)
+# Getting started
 
 [[/assets/img/mct-banner.png|Banner]]
