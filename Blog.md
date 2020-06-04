@@ -1,1 +1,3 @@
-How to Blog, MCT-style.
+# How to Blog
+
+![mct-banner](assets/img/mct-banner.png)
