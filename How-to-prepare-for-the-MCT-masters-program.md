@@ -10,4 +10,6 @@
 
 * learn markdown (link to blog repo?) and others links.
 
+* learn python.. links.
+
 * Aquire necessary hardware? soundcard
