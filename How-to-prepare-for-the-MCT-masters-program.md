@@ -12,4 +12,6 @@
 
 * learn python.. links.
 
+* academic readings. Links to where they can read up on course material etc.
+
 * Aquire necessary hardware? soundcard
