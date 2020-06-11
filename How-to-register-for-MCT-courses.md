@@ -1,7 +1,7 @@
 # Getting started
 [[/assets/img/mct-banner.png|Banner]]
 
-Registering for MCT-courses is a relatively complex matter due to its cross-campus nature. By complex, we mean that MCT students must use both UiO **and** NTNU's studentweb page to register for individual courses. There are also different deadlines for different university registrations, amongst other small (but important) details.
+Registering for MCT-courses is a relatively complex matter due to its cross-campus nature. By complex, we mean that MCT students must use **both UiO and NTNU studentweb** page to register for individual courses. There are also different deadlines for different university registrations, amongst other small (but important) details.
 
 [Studentweb UiO](https://studentweb.uio.no/) <br/>
 [Studentweb NTNU](https://fsweb.no/studentweb/index.jsf?inst=FSNTNU) <br/>
