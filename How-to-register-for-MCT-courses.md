@@ -37,7 +37,12 @@ Deadline semester fee form: **September 1st**(!!) <br/>
 
 As mentioned above, MCT courses are held at both UiO and NTNU which means that *all students* must register to the UiO courses through UiOs stundetweb and NTNU courses at NTNUs studentweb. 
 
-In short, *everyone* has to register for courses at both UiO and NTNU. To make this as easy as possible, we have created a "system" that illustrates which courses are affiliated with what institution, and color-coded each course based on **when** it is held. 
+In short, *everyone* has to register for courses at both UiO and NTNU. To make this as easy as possible, we have created a "system" that illustrates which courses are affiliated with what institution, and color-coded each course based on **when** it is held.
+
+
+
+**IMPORTANT** - Note the third header below labeled "Joint courses". These courses should be registered at the studentweb of the institution (UiO or NTNU) that you are attending. <br/>
+> `For example; I'm an MCT student at UiO currently enrolling for third-semester courses. This means I'm supposed to sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and(!) MCT4023 (a joint course) through UiO's stundetweb. If I was attending NTNU I would enroll for MCT4023 through NTNU's studentweb.` 
 
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) = `first semester courses` <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) = `second semester courses` <br/>
@@ -52,6 +57,9 @@ In short, *everyone* has to register for courses at both UiO and NTNU. To make t
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4045 – Interactive Music Systems (5 ECTS) Elective course <br/>
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4047 – Music and Machine Learning (5 ECTS) Elective course <br/>
 <br/>
+Registration deadline UiO autumn semester: **September 1st.** <br/>
+Registration deadline UiO spring semester: **February 1st.** <br/>
+<br/>
 
 **Courses that belong to NTNU (you need to sign up in NTNUs StudentWeb before given deadlines)** <br/>
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4000 – Introduction to Music, Communication and Technology (15 ECTS) <br/>
@@ -61,6 +69,9 @@ In short, *everyone* has to register for courses at both UiO and NTNU. To make t
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4046 – Sonification and Sound Design (5 ECTS) Elective course <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4048 – Audio Programming (5 ECTS) Elective course <br/>
 <br/>
+Registration deadline NTNU autumn semester: **September 15st.** <br/>
+Registration deadline NTNU spring semester: **February 1st.** <br/>
+<br/>
 
 **Joint courses: Students register at the place they stay (UiO or NTNU):** <br/>
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4021 – Physical-virtual communication and music 1 (5 ECTS) <br/>
@@ -68,8 +79,6 @@ In short, *everyone* has to register for courses at both UiO and NTNU. To make t
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4023 – Physical-virtual communication and music 3 (5 ECTS) <br/>
 ![black](https://via.placeholder.com/15/000000/FFFFFF/?text=+) MCT4090 – Master thesis (30 ECTS) <br/>
  
-
-
 ## Helpful Links
 
 For more information about the UiO semester fee, please click [here](https://www.uio.no/english/studies/registrations/semester-fee/). <br/>
