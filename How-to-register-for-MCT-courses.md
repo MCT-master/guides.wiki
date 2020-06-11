@@ -4,7 +4,7 @@
 Registering for MCT-courses is a relatively complex matter due to its cross-campus nature. By complex, we mean that MCT students must use both UiO **and** NTNU's studentweb page to register for individual courses. There are also different deadlines for different university registrations, amongst other small (but important) details.
 
 [Studentweb UiO](https://studentweb.uio.no/) <br/>
-[Studentweb NTNU](https://innsida.ntnu.no/wiki/-/wiki/Norsk/Studentweb) <br/>
+[Studentweb NTNU](https://fsweb.no/studentweb/index.jsf?inst=FSNTNU) <br/>
 
 **There are two specific registration tasks you have to do:**
 
@@ -76,6 +76,7 @@ Registration deadline NTNU spring semester: **February 1st.** <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) [MCT4022](https://www.uio.no/studier/emner/hf/imv/MCT4022/index.html) – Physical-virtual communication and music 2 (5 ECTS) <br/>
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) [MCT4023](https://www.ntnu.edu/studies/courses/MCT4023#tab=omEmnet) – Physical-virtual communication and music 3 (5 ECTS) <br/>
 ![black](https://via.placeholder.com/15/000000/FFFFFF/?text=+) [MCT4090](https://www.uio.no/studier/emner/hf/imv/MCT4090/index.html) – Master thesis (30 ECTS) <br/>
+
 
 **Note** - Each of these courses has a designated homepage hosted at either NTNU or UiO's webpage. This is irrelevant to the registration process. Only your geographical location decides whether you should register for joint courses through NTNU or UiO's studentweb. <br/>
 <br/> 
