@@ -97,5 +97,5 @@ For more information about the UiO semester fee, please click [here](https://www
 
 For more information about the NTNU semester fee, please click [here](https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration).
 
-The semester fee at UiO is a few hundred kroner more expensive than it is at NTNU. [This](https://www.sio.no/en/shortcuts/about-sio) is why.
+The semester fee at UiO is a few hundred kroner more expensive than it is at NTNU, and [this](https://www.sio.no/en/shortcuts/about-sio) is why.
 
