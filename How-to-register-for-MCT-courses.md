@@ -76,9 +76,9 @@ Registration deadline NTNU spring semester: **February 1st.** <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) [MCT4022](https://www.uio.no/studier/emner/hf/imv/MCT4022/index.html) – Physical-virtual communication and music 2 (5 ECTS) <br/>
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) [MCT4023](https://www.ntnu.edu/studies/courses/MCT4023#tab=omEmnet) – Physical-virtual communication and music 3 (5 ECTS) <br/>
 ![black](https://via.placeholder.com/15/000000/FFFFFF/?text=+) [MCT4090](https://www.uio.no/studier/emner/hf/imv/MCT4090/index.html) – Master thesis (30 ECTS) <br/>
-<br/>
 
-**Note** - Each of these courses has a designated home-page hosted at either NTNU or UiO. This host location is irrelevant to whether you should register for the course at NTNU or UiO. Only your geographical locations matters here.
+**Note** - Each of these courses has a designated homepage hosted at either NTNU or UiO's webpage. This is irrelevant to the registration process. Only your geographical location decides whether you should register for joint courses through NTNU or UiO's studentweb. <br/>
+<br/> 
 
 > Example - I'm an MCT student at UiO currently enrolling for ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) third-semester courses. This means I will sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and **MCT4023**(a joint course) through UiO's studentweb. If I was attending NTNU I would enroll in MCT4023 through NTNU's studentweb. <br/>
 ![uio studentweb](assets/gif/sw-enrollment.gif) <br/>
