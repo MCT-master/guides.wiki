@@ -1,9 +1,7 @@
-# Getting started
 [[/assets/img/mct-banner.png|Banner]]
 
 In the MCT programme we make a use of a variety of software and platforms. Our policy prioritize systems that are open-source or free, cross-platform and widely used in academia and/or in the industry. The software listed below are used in different courses throughout the programme. Installing and testing them in advance will save you precious time later on. All recommended software do not require any paid license, and they works on all common operating systems such as Windows, MacOSX and Linux. Moreover you can also consider starting to get familiar with them by following the basic video tutorials we recommend. The list also includes a few accounts that you should create to access resources relevant to the programme. 
 
-# Software
 
 ### Atom
 [Atom](https://atom.io/) is a free and open-source text and source-code editor. This is needed when writing text which must follow a specific syntax, such as a computer program or a webpage. There is a large number of [packages](https://atom.io/packages) for Atom, which allows you to do more, such as compiling and programs. You can consider installing packages for the programming languages we use in the MCT programme (i.e. Python and Csound). For an introduction to Atom you can follow this series of [video tutorials](https://youtu.be/EyG20hhON6E) or refer to the [online manual](https://flight-manual.atom.io/). If you already have your own favorite text editor, you can use that instead of Atom.
