@@ -20,13 +20,13 @@ The rule of thumb is that you should **pay the semester fee to the institution t
 
 ## For students attending UiO
 
-* Generate an invoice and pay the semester fee at UiO`s Studentweb page. <br/>
+* Generate an invoice and pay the semester fee at UiO`s studentweb page. <br/>
 Deadline autumn semester: **September 1st.** <br/>
 Deadline spring semester: **February 1st.**
 
 ![uio studentweb](assets/gif/uio-sw.gif)<br/>
 
-* after the fee is payed, all students **must** send an email to *stundetweb@adm.ntnu.no* and attach documentation (receipt) showing that you have paid the semester fee at UiO. Also, write a quick sentence that you are attending the MCT program and provide your student-ID (if you have it available).  
+* after the fee is paid, all students **must** send an email to *stundetweb@adm.ntnu.no* and attach documentation (receipt) showing that you have paid the semester fee at UiO. Also, write a quick sentence that you are attending the MCT program and provide your student-ID (if you have it available).  
 
 ## For students attending NTNU
 
