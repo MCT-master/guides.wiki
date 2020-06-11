@@ -35,7 +35,13 @@ Deadline semester fee form: **September 1st**(!!) <br/>
 
 ## Course registration
 
-Noe <span style="color:blue"> *blått* text</span>
+
+In other words, *everyone* has to register for courses at both UiO and NTNU.
+
+`### Solar System Exploration, 1950s – 1960s
+
+- [ ] Mercury
+- [x] Venus
 
 
 
