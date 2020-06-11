@@ -3,6 +3,9 @@
 
 Registering for MCT-courses is a relatively complex matter due to its cross-campus nature. By complex, we mean that there are a few different deadlines for UiO and NTNU students, two studentweb pages for each student, and different courses belonging to each university.
 
+[Studentweb UiO](https://studentweb.uio.no/) <br/>
+[Studentweb NTNU](https://innsida.ntnu.no/wiki/-/wiki/Norsk/Studentweb) <br/>
+
 There are two specific registration tasks you have to do:
 
 1. Pay the semester fee to the correct institution (UiO or NTNU).
@@ -56,7 +59,7 @@ Registration deadline UiO autumn semester: **September 1st.** <br/>
 Registration deadline UiO spring semester: **February 1st.** <br/>
 <br/>
 
-## Courses that belong to NTNU (you need to sign up in NTNUs StudentWeb before given deadlines)
+## Courses that belong to NTNU
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4000 – Introduction to Music, Communication and Technology (15 ECTS) <br/>
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4015 – Entrepreneurship for MCT (5 ECTS) <br/>
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4032 – Applied MCT Project 2 (10 ECTS) <br/>
@@ -68,7 +71,7 @@ Registration deadline NTNU autumn semester: **September 15st.** <br/>
 Registration deadline NTNU spring semester: **February 1st.** <br/>
 <br/>
 
-## Joint courses. Students register at the university they will attend (UiO or NTNU)
+## Joint courses. Students register at the university they will attend
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4021 – Physical-virtual communication and music 1 (5 ECTS) <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4022 – Physical-virtual communication and music 2 (5 ECTS) <br/>
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4023 – Physical-virtual communication and music 3 (5 ECTS) <br/>
@@ -76,7 +79,7 @@ Registration deadline NTNU spring semester: **February 1st.** <br/>
 <br/>
 
 **Example** <br/>
-For example; I'm an MCT student at UiO currently enrolling for third-semester courses. This means I will sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4045, ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4047 and(!) ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4023 (a joint course) through UiO's studentweb. If I was attending NTNU I would enroll in MCT4023 through NTNU's studentweb.
+I'm an MCT student at UiO currently enrolling for ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) third-semester courses. This means I will sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and **MCT4023**(a joint course) through UiO's studentweb. If I was attending NTNU I would enroll in MCT4023 through NTNU's studentweb.
 ![uio studentweb](assets/gif/sw-enrollment.gif) <br/>
 <br/>
 
