@@ -16,9 +16,9 @@ The rule is that students should *pay the semester fee to the institution they a
 
 **For students attending UiO**:
 
-* Generate an invoice and pay the semester fee at UiO`s Studentweb:
-Deadline autumn semester: **September 1st.**<br/>
-Deadline spring semester: **February 1st.**<br/>
+* Generate an invoice and pay the semester fee at UiO`s Studentweb. <br/>
+Deadline autumn semester: **September 1st.** <br/>
+Deadline spring semester: **February 1st.**
 
 ![uio studentweb](assets/gif/uio-sw.gif)<br/>
 
