@@ -10,7 +10,7 @@ The main tasks are:
 
 ## Semester Fee
 
-All students who attend university in Norway must pay a semester fee at the beginning of each semester, regardless of how many student credits they sign up for. However, since our masters program is done cross-campus it can be confusing to know who to pay to.
+All students who attend university in Norway must pay a semester fee at the beginning of each semester, regardless of how many student credits they sign up for. However, since our master's program is done cross-campus it can be confusing to know who to pay to.
 
 The rule is that students should *pay the semester fee to the institution they are attending*. Easy! However, there are a few more details to consider in our case.
 
@@ -33,24 +33,14 @@ Deadline spring semester: **February 1st.** <br/>
 * Fill out [this form](https://www.uio.no/english/studies/registrations/semester-fee/external-payment.html). <br/>
 Deadline semester fee form: **September 1st**(!!) <br/>
 
-
-For more information about the UiO semester fee, please click [here](https://www.uio.no/english/studies/registrations/semester-fee/). <br/>
-
-For more information about the NTNU semester fee, please click [here](https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration).
-
 ## Course registration
 
 
 
 
+## Helpful Links
 
+* For more information about the UiO semester fee, please click [here](https://www.uio.no/english/studies/registrations/semester-fee/).
 
-
-
-
-* Register at studentweb UIO and NTNU. Check website for which courses are held where.
-
-* Only pay student fee to the institution you are attending.
-
-* International students? Any difference to them? Visa etc.
+* For more information about the NTNU semester fee, please click [here](https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration).
 
