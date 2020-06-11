@@ -41,7 +41,7 @@ As briefly mentioned above, MCT courses are held at both UiO and NTNU. This mean
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) = `second semester courses` <br/>
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) = `third semester courses` <br/>
 ![black](https://via.placeholder.com/15/000000/FFFFFF/?text=+) = `fourth semester courses` <br/>
-<br/>
+
 
 **Courses that belong to UiO (you need to sign up in UiOs StudentWeb before given deadlines):** <br/>
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4010 – Research methods, tools and issues in MCT (5 ECTS) <br/>
