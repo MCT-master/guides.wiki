@@ -78,7 +78,7 @@ Registration deadline NTNU autumn semester: **September 15st.** <br/>
 Registration deadline NTNU spring semester: **February 1st.** <br/>
 <br/>
 
-## Joint courses (register at the Studentweb of the university you are attending)
+## Joint courses (register at the university you are attending)
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) [MCT4021](https://www.uio.no/studier/emner/hf/imv/MCT4021/) – Physical-virtual communication and music 1 (5 ECTS) <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) [MCT4022](https://www.uio.no/studier/emner/hf/imv/MCT4022/index.html) – Physical-virtual communication and music 2 (5 ECTS) <br/>
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) [MCT4023](https://www.ntnu.edu/studies/courses/MCT4023#tab=omEmnet) – Physical-virtual communication and music 3 (5 ECTS) <br/>
