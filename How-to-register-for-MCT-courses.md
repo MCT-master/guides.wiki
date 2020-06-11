@@ -18,29 +18,25 @@ The rule is that students should *pay the semester fee to the institution they a
 
 * Generate an invoice and pay the semester fee at UiO`s studentweb, like so:
 
-![uio studentweb](assets/gif/uio-sw.gif)
-Deadline autumn semester: **September 1st.**
-
-Deadline spring semester: **February 1st.**
-
+![uio studentweb](assets/gif/uio-sw.gif)<br/>
+Deadline autumn semester: **September 1st.**<br/>
+Deadline spring semester: **February 1st.**<br/>
+<br/>
 * Send an email to *stundetweb@adm.ntnu.no* and attach documentation (receipt) showing that you have paid the semester fee at UiO. 
-
-
-For more information about the UiO semester fee, please click [here](https://www.uio.no/english/studies/registrations/semester-fee/).
 
 **For students attending NTNU:**
 
-* Generate an invoice and pay the semester fee at NTNU`s studentweb, similar to the above.
-Deadline autumn semester: **September 15st.**
-Deadline spring semester: **February 1st.**
+* Generate an invoice and pay the semester fee at NTNU`s studentweb, similar to the above. <br/>
+Deadline autumn semester: **September 15st.** <br/>
+Deadline spring semester: **February 1st.** <br/>
 
-* Fill out [this form](https://www.uio.no/english/studies/registrations/semester-fee/external-payment.html).
-Deadline semester fee form: **September 1st**(!!)
+* Fill out [this form](https://www.uio.no/english/studies/registrations/semester-fee/external-payment.html). <br/>
+Deadline semester fee form: **September 1st**(!!) <br/>
 
-
-
+<br/>
+For more information about the UiO semester fee, please click [here](https://www.uio.no/english/studies/registrations/semester-fee/). <br/>
 For more information about the NTNU semester fee, please click [here](https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration).
-
+<br/>
 
 ## Course registration
 
