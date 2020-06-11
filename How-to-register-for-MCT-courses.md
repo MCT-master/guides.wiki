@@ -74,13 +74,16 @@ Registration deadline NTNU spring semester: **February 1st.** <br/>
 <br/>
 
 **IMPORTANT** - Note the last header above labeled "Joint courses". These courses should be registered at the studentweb of the institution (UiO or NTNU) you are attending. <br/>
-<br/>
 > `For example; I'm an MCT student at UiO currently enrolling for third-semester courses. This means I'm supposed to sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and(!) MCT4023 (a joint course) through UiO's stundetweb. If I was attending NTNU I would enroll for MCT4023 through NTNU's studentweb.`  
 ![uio studentweb](assets/gif/sw-enrollment.gif) <br/>
- 
-## Helpful Links
+<br/>
 
-For more information about the UiO semester fee, please click [here](https://www.uio.no/english/studies/registrations/semester-fee/). <br/>
+# Contact
 
-For more information about the NTNU semester fee, please click [here](https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration). <br/>
+If you have any question regarding the registration process, don't hesitate to contact us at: <br/>
+teaching-support@imv.uio.no <br/>
+
+For more information about the UiO semester fee, please click [here](https://www.uio.no/english/studies/registrations/semester-fee/).
+
+For more information about the NTNU semester fee, please click [here](https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration).
 
