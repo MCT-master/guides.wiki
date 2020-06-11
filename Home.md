@@ -9,7 +9,7 @@ In light of this, we have made a guide featuring step-by-step instructions, vide
 Topics:
 
 * [How to prepare for the MCT masters program](https://github.com/MCT-master/Guides/wiki/How-to-prepare-for-the-MCT-masters-program)
-* [The softwares you need](https://github.com/MCT-master/Guides/wiki/The-softwares-you-need)
+* [The software you need](https://github.com/MCT-master/Guides/wiki/The-softwares-you-need)
 * [How to use the MCT Blog](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)
 * [How to register for MCT courses](https://github.com/MCT-master/Guides/wiki/How-to-register-for-MCT-courses)
 * [How to make Canvas your friend](https://github.com/MCT-master/Guides/wiki/Setting-up-Canvas)
