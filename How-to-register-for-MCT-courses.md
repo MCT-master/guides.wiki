@@ -66,15 +66,15 @@ Registration deadline NTNU autumn semester: **September 15st.** <br/>
 Registration deadline NTNU spring semester: **February 1st.** <br/>
 <br/>
 
-**Joint courses. Students register at the place they stay (UiO or NTNU):** <br/>
+**Joint courses. Students register at the university they will attend (UiO or NTNU):** <br/>
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4021 – Physical-virtual communication and music 1 (5 ECTS) <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4022 – Physical-virtual communication and music 2 (5 ECTS) <br/>
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4023 – Physical-virtual communication and music 3 (5 ECTS) <br/>
 ![black](https://via.placeholder.com/15/000000/FFFFFF/?text=+) MCT4090 – Master thesis (30 ECTS) <br/>
 <br/>
 
-**IMPORTANT** - Note the last header above labeled "Joint courses". These courses should be registered at the studentweb of the institution (UiO or NTNU) you are attending. <br/>
-> `For example; I'm an MCT student at UiO currently enrolling for third-semester courses. This means I'm supposed to sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and(!) MCT4023 (a joint course) through UiO's studentweb. If I was attending NTNU I would enroll to MCT4023 through NTNU's studentweb.`  
+**IMPORTANT** - Note the header above labeled **Joint courses**. As said, these courses should only be registered through the studentweb page of the institution (UiO or NTNU) you are attending. <br/>
+> `For example; I'm an MCT student at UiO currently enrolling for third-semester courses. This means I will sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and(!) MCT4023 (a joint course) through UiO's studentweb. If I was attending NTNU I would enroll to MCT4023 through NTNU's studentweb.`  
 ![uio studentweb](assets/gif/sw-enrollment.gif) <br/>
 <br/>
 
