@@ -16,12 +16,12 @@ The rule is that students should *pay the semester fee to the institution they a
 
 **For students attending UiO**:
 
-* Generate an invoice and pay the semester fee at UiO`s studentweb, like so:
-
-![uio studentweb](assets/gif/uio-sw.gif)<br/>
+* Generate an invoice and pay the semester fee at UiO`s Studentweb:
 Deadline autumn semester: **September 1st.**<br/>
 Deadline spring semester: **February 1st.**<br/>
-<br/>
+
+![uio studentweb](assets/gif/uio-sw.gif)<br/>
+
 * Send an email to *stundetweb@adm.ntnu.no* and attach documentation (receipt) showing that you have paid the semester fee at UiO. 
 
 **For students attending NTNU:**
