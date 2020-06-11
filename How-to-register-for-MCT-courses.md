@@ -49,34 +49,36 @@ As briefly mentioned above, MCT courses are held at both UiO and NTNU. This mean
 
 
 ## Courses that belong to UiO (register at UiO studentweb)
-![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4010 – Research methods, tools and issues in MCT (5 ECTS) <br/>
-![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4031 – Applied MCT project 1 (10 ECTS) <br/>
-![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4043 – Music-related Motion Tracking (5 ECTS) Elective course <br/>
-![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4045 – Interactive Music Systems (5 ECTS) Elective course <br/>
-![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4047 – Music and Machine Learning (5 ECTS) Elective course <br/>
+![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) [MCT4010](https://www.uio.no/studier/emner/hf/imv/MCT4010/) – Research methods, tools and issues in MCT (5 ECTS) <br/>
+![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) [MCT4031](https://www.uio.no/studier/emner/hf/imv/MCT4031/) – Applied MCT project 1 (10 ECTS) <br/>
+![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) [MCT4043](https://www.uio.no/studier/emner/hf/imv/MCT4043/) – Music-related Motion Tracking (5 ECTS) Elective course <br/>
+![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) [MCT4045](https://www.uio.no/studier/emner/hf/imv/MCT4045/index.html) – Interactive Music Systems (5 ECTS) Elective course <br/>
+![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) [MCT4047](https://www.uio.no/studier/emner/hf/imv/MCT4047/index.html) – Music and Machine Learning (5 ECTS) Elective course <br/>
 <br/>
 Registration deadline UiO autumn semester: **September 1st.** <br/>
 Registration deadline UiO spring semester: **February 1st.** <br/>
 <br/>
 
 ## Courses that belong to NTNU (register at NTNU studentweb)
-![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4000 – Introduction to Music, Communication and Technology (15 ECTS) <br/>
-![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4015 – Entrepreneurship for MCT (5 ECTS) <br/>
-![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4032 – Applied MCT Project 2 (10 ECTS) <br/>
-![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4044 – Spatial Audio (5 ECTS) Elective course <br/>
-![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4046 – Sonification and Sound Design (5 ECTS) Elective course <br/>
-![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4048 – Audio Programming (5 ECTS) Elective course <br/>
+![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) [MCT4000](https://www.ntnu.edu/studies/courses/MCT4000#tab=omEmnet) – Introduction to Music, Communication and Technology (15 ECTS) <br/>
+![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) [MCT4015](https://www.ntnu.edu/studies/courses/MCT4015#tab=omEmnet) – Entrepreneurship for MCT (5 ECTS) <br/>
+![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) [MCT4032](https://www.ntnu.edu/studies/courses/MCT4032#tab=omEmnet) – Applied MCT Project 2 (10 ECTS) <br/>
+![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) [MCT4044](https://www.ntnu.edu/studies/courses/MCT4044#tab=omEmnet) – Spatial Audio (5 ECTS) Elective course <br/>
+![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) [MCT4046](https://www.ntnu.edu/studies/courses/MCT4046#tab=omEmnet) – Sonification and Sound Design (5 ECTS) Elective course <br/>
+![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) [MCT4048](https://www.ntnu.edu/studies/courses/MCT4048#tab=omEmnet) – Audio Programming (5 ECTS) Elective course <br/>
 <br/>
 Registration deadline NTNU autumn semester: **September 15st.** <br/>
 Registration deadline NTNU spring semester: **February 1st.** <br/>
 <br/>
 
-## Joint courses (register at the university you are attending*)
-![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4021 – Physical-virtual communication and music 1 (5 ECTS) <br/>
-![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4022 – Physical-virtual communication and music 2 (5 ECTS) <br/>
-![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4023 – Physical-virtual communication and music 3 (5 ECTS) <br/>
-![black](https://via.placeholder.com/15/000000/FFFFFF/?text=+) MCT4090 – Master thesis (30 ECTS) <br/>
+## Joint courses (register at the university you are attending)
+![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) [MCT4021](https://www.uio.no/studier/emner/hf/imv/MCT4021/) – Physical-virtual communication and music 1 (5 ECTS) <br/>
+![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) [MCT4022](https://www.uio.no/studier/emner/hf/imv/MCT4022/index.html) – Physical-virtual communication and music 2 (5 ECTS) <br/>
+![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) [MCT4023](https://www.ntnu.edu/studies/courses/MCT4023#tab=omEmnet) – Physical-virtual communication and music 3 (5 ECTS) <br/>
+![black](https://via.placeholder.com/15/000000/FFFFFF/?text=+) [MCT4090](https://www.uio.no/studier/emner/hf/imv/MCT4090/index.html) – Master thesis (30 ECTS) <br/>
 <br/>
+
+**Note** - Each of these courses has a designated home-page hosted at either NTNU or UiO. This host location is irrelevant to whether you should register for the course at NTNU or UiO. Only your geographical locations matters here.
 
 > Example - I'm an MCT student at UiO currently enrolling for ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) third-semester courses. This means I will sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and **MCT4023**(a joint course) through UiO's studentweb. If I was attending NTNU I would enroll in MCT4023 through NTNU's studentweb. <br/>
 ![uio studentweb](assets/gif/sw-enrollment.gif) <br/>
