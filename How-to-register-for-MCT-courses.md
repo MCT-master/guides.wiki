@@ -1,7 +1,7 @@
 # Getting started
 [[/assets/img/mct-banner.png|Banner]]
 
-Registering for MCT-courses is a relatively complex matter due to its cross-campus nature. By complex, we mean that students must use both UiO's **and** NTNU's studentweb page to register for MCT courses. There are also different deadlines for different university registrations.  
+Registering for MCT-courses is a relatively complex matter due to its cross-campus nature. By complex, we mean that students must use both UiO **and** NTNU's studentweb page to register for MCT courses. There are also different deadlines for different university registrations.  
 
 [Studentweb UiO](https://studentweb.uio.no/) <br/>
 [Studentweb NTNU](https://innsida.ntnu.no/wiki/-/wiki/Norsk/Studentweb) <br/>
@@ -20,17 +20,17 @@ The rule of thumb is that you should **pay the semester fee to the institution t
 
 ## For students attending UiO
 
-* Generate an invoice and pay the semester fee at UiO`s Studentweb. <br/>
+* Generate an invoice and pay the semester fee at UiO`s Studentweb page. <br/>
 Deadline autumn semester: **September 1st.** <br/>
 Deadline spring semester: **February 1st.**
 
 ![uio studentweb](assets/gif/uio-sw.gif)<br/>
 
-* Send an email to *stundetweb@adm.ntnu.no* and attach documentation (receipt) showing that you have paid the semester fee at UiO. Also, write a quick sentence that you are attending the MCT program. 
+* Send an email to *stundetweb@adm.ntnu.no* and attach documentation (receipt) showing that you have paid the semester fee at UiO. Also, write a quick sentence that you are attending the MCT program with your student-ID (if you have it available).  
 
 ## For students attending NTNU
 
-* Generate an invoice and pay the semester fee at NTNU`s studentweb, similar to the above. <br/>
+* Generate an invoice and pay the semester fee at NTNU`s studentweb page. <br/>
 Deadline autumn semester: **September 15st.** <br/>
 Deadline spring semester: **February 1st.** <br/>
 
@@ -40,7 +40,7 @@ Deadline semester fee form: **September 1st**(!!) <br/>
 
 # Course registration
 
-As briefly mentioned above, MCT courses are held at both UiO and NTNU. This means that **all students must register to UiO courses through UiO's stundetweb and NTNU courses through NTNU's studentweb**. In short, everyone has to register for courses at both UiO and NTNU for each semester. To make this as easy as possible, we have created a "system" that illustrates which courses are affiliated with what institution, and color-coded each course based on when it is held. <br/>
+As briefly mentioned above, MCT courses are held at both UiO and NTNU. This means that **all students must register to UiO courses through UiO's stundetweb and NTNU courses through NTNU's studentweb**. In short, everyone has to register for courses at both UiO and NTNU for each semester. To make this as easy as possible, I have created a "system" that illustrates which courses are affiliated with what institution, and color-coded each course based on when it is held. <br/>
 
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) = `first semester courses` <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) = `second semester courses` <br/>
