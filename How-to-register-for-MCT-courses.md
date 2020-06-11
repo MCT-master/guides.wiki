@@ -40,7 +40,8 @@ As mentioned above, MCT courses are held at both UiO and NTNU which means that *
 
 
 **IMPORTANT** - Note the third header below labeled "Joint courses". These courses should be registered at the studentweb of the institution (UiO or NTNU) that you are attending. <br/>
-> `For example; I'm an MCT student at UiO currently enrolling for third-semester courses. This means I'm supposed to sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and(!) MCT4023 (a joint course) through UiO's stundetweb. If I was attending NTNU I would enroll for MCT4023 through NTNU's studentweb.` 
+> `For example; I'm an MCT student at UiO currently enrolling for third-semester courses. This means I'm supposed to sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and(!) MCT4023 (a joint course) through UiO's stundetweb. If I was attending NTNU I would enroll for MCT4023 through NTNU's studentweb. 
+![uio studentweb](assets/gif/sw-enrollment.gif)<br/>` 
 
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) = `first semester courses` <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) = `second semester courses` <br/>
