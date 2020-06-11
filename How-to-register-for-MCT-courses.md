@@ -37,7 +37,6 @@ Deadline semester fee form: **September 1st**(!!) <br/>
 
 As mentioned above, MCT courses are held at both UiO and NTNU which means that *all students* must register to the UiO courses through UiO's stundetweb and NTNU courses at NTNU's studentweb. In short, *everyone* has to register for courses at both UiO and NTNU for each semester. To make this as easy as possible, we have created a "system" that illustrates which courses are affiliated with what institution, and color-coded each course based on **when** it is held. <br/>
 
-**Color-coding the for MCT course list:** <br/>
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) = `first semester courses` <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) = `second semester courses` <br/>
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) = `third semester courses` <br/>
