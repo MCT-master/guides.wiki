@@ -61,7 +61,7 @@ Registration deadline UiO spring semester: **February 1st.** <br/>
 
 **Courses that belong to NTNU (you need to sign up in NTNUs StudentWeb before given deadlines):** <br/>
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4000 – Introduction to Music, Communication and Technology (15 ECTS) <br/>
-![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4015 – entrepreneurship for MCT (5 ECTS) <br/>
+![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4015 – Entrepreneurship for MCT (5 ECTS) <br/>
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4032 – Applied MCT Project 2 (10 ECTS) <br/>
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4044 – Spatial Audio (5 ECTS) Elective course <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4046 – Sonification and Sound Design (5 ECTS) Elective course <br/>
