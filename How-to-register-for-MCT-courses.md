@@ -18,6 +18,12 @@ All students who attend university in Norway must pay a semester fee at the begi
 
 The rule of thumb is that you should **pay the semester fee to the institution they are attending**. Easy! However, there are a few more details to consider in our case.
 
+For more information about the UiO semester fee, please click [here](https://www.uio.no/english/studies/registrations/semester-fee/).
+
+For more information about the NTNU semester fee, please click [here](https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration).
+
+The semester fee at UiO is a few hundred kroner more expensive than it is at NTNU, and [this](https://www.sio.no/en/shortcuts/about-sio) is why.
+
 ## For students attending UiO
 
 * Generate an invoice and pay the semester fee at UiO`s studentweb page. <br/>
@@ -92,10 +98,4 @@ Registration deadline NTNU spring semester: **February 1st.** <br/>
 
 If you have any question regarding the registration process, don't hesitate to contact us at: <br/>
 teaching-support@imv.uio.no <br/>
-
-For more information about the UiO semester fee, please click [here](https://www.uio.no/english/studies/registrations/semester-fee/).
-
-For more information about the NTNU semester fee, please click [here](https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration).
-
-The semester fee at UiO is a few hundred kroner more expensive than it is at NTNU, and [this](https://www.sio.no/en/shortcuts/about-sio) is why.
 
