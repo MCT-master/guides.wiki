@@ -33,10 +33,10 @@ Deadline spring semester: **February 1st.** <br/>
 * Fill out [this form](https://www.uio.no/english/studies/registrations/semester-fee/external-payment.html). <br/>
 Deadline semester fee form: **September 1st**(!!) <br/>
 
-<br/>
+
 For more information about the UiO semester fee, please click [here](https://www.uio.no/english/studies/registrations/semester-fee/). <br/>
+
 For more information about the NTNU semester fee, please click [here](https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration).
-<br/>
 
 ## Course registration
 
