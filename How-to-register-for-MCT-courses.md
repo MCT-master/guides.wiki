@@ -35,7 +35,9 @@ Deadline semester fee form: **September 1st**(!!) <br/>
 
 ## Course registration
 
-In short, *everyone* has to register for courses at both UiO and NTNU. To make this as easy as possible, we have created a color-coding system which shows you which courses are 
+As mentioned above, MCT courses are held at both UiO and NTNU which means that *all students* must register to the UiO courses through UiOs stundetweb and NTNU courses at NTNUs studentweb. 
+
+In short, *everyone* has to register for courses at both UiO and NTNU. To make this as easy as possible, we have created a "system" that illustrates which courses are affiliated with what institution, and color-coded each course based on **when** it is held. 
 
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) = `first semester courses` <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) = `second semester courses` <br/>
@@ -47,25 +49,25 @@ In short, *everyone* has to register for courses at both UiO and NTNU. To make t
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4010 – Research methods, tools and issues in MCT (5 ECTS) <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4031 – Applied MCT project 1 (10 ECTS) <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4043 – Music-related Motion Tracking (5 ECTS) Elective course <br/>
-MCT4045 – Interactive Music Systems (5 ECTS) Elective course <br/>
-MCT4047 – Music and Machine Learning (5 ECTS) Elective course <br/>
+![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4045 – Interactive Music Systems (5 ECTS) Elective course <br/>
+![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4047 – Music and Machine Learning (5 ECTS) Elective course <br/>
 <br/>
+
 **Courses that belong to NTNU (you need to sign up in NTNUs StudentWeb before given deadlines)** <br/>
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4000 – Introduction to Music, Communication and Technology (15 ECTS) <br/>
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4015 – entrepreneurship for MCT (5 ECTS) <br/>
-MCT4032 – Applied MCT Project 2 (10 ECTS) <br/>
-MCT4044 – Spatial Audio (5 ECTS) Elective course <br/>
+![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4032 – Applied MCT Project 2 (10 ECTS) <br/>
+![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4044 – Spatial Audio (5 ECTS) Elective course <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4046 – Sonification and Sound Design (5 ECTS) Elective course <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4048 – Audio Programming (5 ECTS) Elective course <br/>
 <br/>
+
 **Joint courses: Students register at the place they stay (UiO or NTNU):** <br/>
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) MCT4021 – Physical-virtual communication and music 1 (5 ECTS) <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4022 – Physical-virtual communication and music 2 (5 ECTS) <br/>
-MCT4023 – Physical-virtual communication and music 3 (5 ECTS) <br/>
-MCT4090 – Master thesis (30 ECTS) <br/>
+![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4023 – Physical-virtual communication and music 3 (5 ECTS) <br/>
+![black](https://via.placeholder.com/15/000000/FFFFFF/?text=+) MCT4090 – Master thesis (30 ECTS) <br/>
  
-
-
 
 
 ## Helpful Links
