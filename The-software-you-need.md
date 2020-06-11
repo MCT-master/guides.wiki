@@ -44,36 +44,22 @@ In the MCT programme we make a use of a variety of software and platforms. Our p
 ### Overleaf
 [Overleaf](https://www.overleaf.com/) is an easy to use, online, collaborative LaTeX editor. LaTeX is a document preparation system which uses plain text as opposed to the formatted text found in "What You See Is What You Get" word processors (e.g. Microsoft Word, LibreOffice Writer and Apple Pages). TeX editors are commonly used in academia as it simplifies the management of formatting even in long and/or complex documents. Overleaf is an online tool, hence there is nothing to download or install. However we recommend you to create a personal free account. 
 
-### G Suite
-
-
-### Discord
-what is it? what is the purpose?? desktop app??? Mobile app??
-
 
 ### NTNU VPN
 The [NTNU VPN](https://innsida.ntnu.no/wiki/-/wiki/English/Install+VPN) (virtual private network) allows MCT students sitting in Oslo and Trondheim exchange data and control messages (such as Open Sound Control) between their computers as if are connect to the same network. This will be very useful at different points of the MCT programme. Follow the instruction to install and configure the NTNU VPN. You will not be able to connect until you get a NTNU account.
 
 
+### UiO G Suite
+The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuite/) is a special Google account linked to UiO's accounts which specific services including Google Drive, Docs, Sheets, Slides, Forms and Hangouts (there is no mail). UiO G Suite ensure that data us stored according to GDPR, which is not the case for your private Google account. This invisible difference is very important when it comes to storing data we record and produce in the MCT programme. Indeed we use the UiO G Suite Drive to store large files such as audio and video recordings, including those we share publicly through the MCT Blog. As soon as you get a UiO account, you should enable your UiO G Suite following these [instructions](https://www.uio.no/english/services/it/store-collaborate/gsuite/help/how-to-get-account.html), including the important step of giving [consent](https://www.uio.no/english/services/it/store-collaborate/gsuite/help/terms.html). Check that your account has been activated by logging in from [here](https://www.uio.no/english/services/it/store-collaborate/gsuite/). Then you can request access to the  MCT shared G Drive by sending an email to the [administrator](mailto:stefano.fasciani@imv.uio.no?subject=Access%20to%20MCT%20Drive). Refer to the readme files in the MCT shared G Drive for more details on the folder organization.
+
+
+### Canvas
+[Canvas](https://www.uio.no/english/services/it/education/canvas/) is the Learning Management System (LMS) of UiO, which you can access using your UiO account, and which is used to host the sites of all MCT Courses. You will access canvas from the browser. However we recommend installing Canvas Student, a mobile application for [Android](https://play.google.com/store/apps/details?id=com.instructure.candroid&hl=en) and [iOS](https://apps.apple.com/us/app/canvas-student/id480883488). Besides accessing the teaching material from your mobile, and communicating with teachers and fellow students, the application allows you to receive push notification related to announcements, assignments, tasks and other events. This requires you to customize the notification settings in your canvas account (for this, refer to the Canvas guide in this wiki).
+
+
+### Discord
+what is it? what is the purpose?? desktop app??? Mobile app?? need any special account or permission to get in the channel?
+
+
 ### Jekyllrb
-https://jekyllrb.com/ Do we need it? Can we find a better alternative or a way for working without it?
-
-
-
-Regarding the student resources you were talking about, I only found these links. You might have come across them already. Still nothing on how to generate premium accounts at various sites though..
-https://www.uio.no/english/services/it/computer/
-https://www.uio.no/english/services/it/computer/software/
- 
-However, I did find this GitHub documentation on UiO’s website. 
-https://www.uio.no/tjenester/it/maskin/filer/versjonskontroll/github.html 
-Its only available in Norwegian though, but it mentions that its possible to register at UiO’s own GitHub account, and use it as a private file storage as a student. Might be useful. 
-https://github.uio.no/login
-# ACCOUNTS
-
-# Accounts
-
-Cavas moble app
-
-Discord???
-
-# Mobile Applications
+Do we need it? Can we find a better alternative or a way for working without it?
