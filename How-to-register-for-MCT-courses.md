@@ -35,6 +35,10 @@ Deadline semester fee form: **September 1st**(!!) <br/>
 
 ## Course registration
 
+Noe <span style="color:blue"> *blått* text</span>
+
+
+
 
 
 
