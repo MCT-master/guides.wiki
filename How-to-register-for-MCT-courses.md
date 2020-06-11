@@ -6,7 +6,7 @@ Registering for MCT-courses is a relatively complex matter due to its cross-camp
 [Studentweb UiO](https://studentweb.uio.no/) <br/>
 [Studentweb NTNU](https://innsida.ntnu.no/wiki/-/wiki/Norsk/Studentweb) <br/>
 
-There are two specific registration tasks you have to do:
+**There are two specific registration tasks you have to do:**
 
 1. Pay the semester fee to the correct institution (UiO or NTNU).
 2. Sign up for the correct courses at the correct institutions (UiO or NTNU).
