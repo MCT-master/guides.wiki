@@ -78,8 +78,8 @@ Registration deadline NTNU spring semester: **February 1st.** <br/>
 ![black](https://via.placeholder.com/15/000000/FFFFFF/?text=+) MCT4090 – Master thesis (30 ECTS) <br/>
 <br/>
 
-** *Example** <br/>
-I'm an MCT student at UiO currently enrolling for ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) third-semester courses. This means I will sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and **MCT4023**(a joint course) through UiO's studentweb. If I was attending NTNU I would enroll in MCT4023 through NTNU's studentweb.
+* <br/>
+> Example: I'm an MCT student at UiO currently enrolling for ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) third-semester courses. This means I will sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and **MCT4023**(a joint course) through UiO's studentweb. If I was attending NTNU I would enroll in MCT4023 through NTNU's studentweb.
 ![uio studentweb](assets/gif/sw-enrollment.gif) <br/>
 <br/>
 
