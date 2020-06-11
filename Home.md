@@ -18,4 +18,4 @@ If you have any further questions on these matters, do not hesitate to contact u
 teaching-support@imv.uio.no <br/>
 
 **Reminder** <br/>
-If you are a student with special needs, like dyslexia, medical conditions or other disabilities, you are entitled to many special needs provisions for your everyday study situation. For more information, please visit [this website](https://www.uio.no/english/studies/special-needs-leave-part-time/study-situation.html)  
+If you are a student with special needs (dyslexia, medical conditions or other disabilities) you are entitled to special needs provisions for your everyday study situation. For more information, please visit [this website](https://www.uio.no/english/studies/special-needs-leave-part-time/study-situation.html)  
