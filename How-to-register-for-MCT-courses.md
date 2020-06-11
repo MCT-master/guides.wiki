@@ -47,12 +47,12 @@ Deadline semester fee form: **September 1st**(!!) <br/>
 After you have paid the semester fee you can start registering for MCT courses.
 
 
-As briefly mentioned above, MCT courses are held at both UiO and NTNU. This means that **all students must register to UiO courses through UiO's stundetweb and NTNU courses through NTNU's studentweb**. In short, everyone has to register for courses at both UiO and NTNU for each semester. To make this as easy as possible, I have created a "system" that illustrates which courses are affiliated with what institution, and color-coded each course based on when it is held. <br/>
+As briefly mentioned above, MCT courses are held at both UiO and NTNU. This means that **all students must register to UiO courses through UiO's stundetweb and NTNU courses through NTNU's studentweb**. In short, everyone has to register for courses at both UiO and NTNU for each semester. To make this easy, below there is a summary of the courses' affiliation, where the color-coding represents the semester in which you should register to the course. <br/>
 
-![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) = `first semester courses` <br/>
-![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) = `second semester courses` <br/>
-![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) = `third semester courses` <br/>
-![black](https://via.placeholder.com/15/000000/FFFFFF/?text=+) = `fourth semester courses` <br/>
+![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) = `first semester courses (fall)` <br/>
+![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) = `second semester courses (spring)` <br/>
+![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) = `third semester courses (fall)` <br/>
+![black](https://via.placeholder.com/15/000000/FFFFFF/?text=+) = `fourth semester courses (spring)` <br/>
 
 
 ## Courses that belong to UiO (register at UiO studentweb)
@@ -78,7 +78,7 @@ Registration deadline NTNU autumn semester: **September 15st.** <br/>
 Registration deadline NTNU spring semester: **February 1st.** <br/>
 <br/>
 
-## Joint courses (register at the university you are attending)
+## Joint courses (register at the Studentweb of the university you are attending)
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) [MCT4021](https://www.uio.no/studier/emner/hf/imv/MCT4021/) – Physical-virtual communication and music 1 (5 ECTS) <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) [MCT4022](https://www.uio.no/studier/emner/hf/imv/MCT4022/index.html) – Physical-virtual communication and music 2 (5 ECTS) <br/>
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) [MCT4023](https://www.ntnu.edu/studies/courses/MCT4023#tab=omEmnet) – Physical-virtual communication and music 3 (5 ECTS) <br/>
