@@ -3,10 +3,10 @@
 
 Registering for MCT-courses is a relatively complex matter due to its cross-campus nature. By complex, we mean that there are a few different deadlines for UiO and NTNU students, two studentweb pages for each student, and different courses belonging to each university.
 
-There are two specific registration tasks you have to do which I will cover in more detail below:
+There are two specific registration tasks you have to do:
 
 1. Pay the semester fee to the correct institution (UiO or NTNU).
-2. Sign up to the correct courses at the correct institutions (UiO or NTNU).
+2. Sign up for the correct courses at the correct institutions (UiO or NTNU).
 
 # Semester Fee
 
