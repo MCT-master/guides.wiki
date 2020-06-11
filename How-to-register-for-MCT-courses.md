@@ -8,7 +8,7 @@ The main tasks are:
 1. Pay the semester fee to the correct institution (UiO or NTNU).
 2. Sign up to the correct courses at the correct institutions (UiO or NTNU).
 
-## Semester Fee
+# Semester Fee
 
 All students who attend university in Norway must pay a semester fee at the beginning of each semester, regardless of how many student credits they sign up for. However, since our master's program is done cross-campus it can be confusing to know who to pay to.
 
@@ -33,13 +33,9 @@ Deadline spring semester: **February 1st.** <br/>
 * Fill out [this form](https://www.uio.no/english/studies/registrations/semester-fee/external-payment.html). <br/>
 Deadline semester fee form: **September 1st**(!!) <br/>
 
-## Course registration
+# Course registration
 
-As mentioned above, MCT courses are held at both UiO and NTNU which means that *all students* must register to the UiO courses through UiOs stundetweb and NTNU courses at NTNUs studentweb. In short, *everyone* has to register for courses at both UiO and NTNU. To make this as easy as possible, we have created a "system" that illustrates which courses are affiliated with what institution, and color-coded each course based on **when** it is held.
-
-**IMPORTANT** - Note the third header below labeled "Joint courses". These courses should be registered at the studentweb of the institution (UiO or NTNU) you are attending. <br/>
-> `For example; I'm an MCT student at UiO currently enrolling for third-semester courses. This means I'm supposed to sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and(!) MCT4023 (a joint course) through UiO's stundetweb. If I was attending NTNU I would enroll for MCT4023 through NTNU's studentweb.`  
-![uio studentweb](assets/gif/sw-enrollment.gif) <br/>
+As mentioned above, MCT courses are held at both UiO and NTNU which means that *all students* must register to the UiO courses through UiO's stundetweb and NTNU courses at NTNU's studentweb. In short, *everyone* has to register for courses at both UiO and NTNU for each semester. To make this as easy as possible, we have created a "system" that illustrates which courses are affiliated with what institution, and color-coded each course based on **when** it is held. <br/>
 
 **Color-coding the for MCT course list:** <br/>
 ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) = `first semester courses` <br/>
@@ -76,6 +72,12 @@ Registration deadline NTNU spring semester: **February 1st.** <br/>
 ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) MCT4022 – Physical-virtual communication and music 2 (5 ECTS) <br/>
 ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) MCT4023 – Physical-virtual communication and music 3 (5 ECTS) <br/>
 ![black](https://via.placeholder.com/15/000000/FFFFFF/?text=+) MCT4090 – Master thesis (30 ECTS) <br/>
+<br/>
+
+**IMPORTANT** - Note the last header above labeled "Joint courses". These courses should be registered at the studentweb of the institution (UiO or NTNU) you are attending. <br/>
+<br/>
+> `For example; I'm an MCT student at UiO currently enrolling for third-semester courses. This means I'm supposed to sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and(!) MCT4023 (a joint course) through UiO's stundetweb. If I was attending NTNU I would enroll for MCT4023 through NTNU's studentweb.`  
+![uio studentweb](assets/gif/sw-enrollment.gif) <br/>
  
 ## Helpful Links
 
