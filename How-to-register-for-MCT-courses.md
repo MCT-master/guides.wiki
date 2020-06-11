@@ -38,7 +38,7 @@ Deadline semester fee form: **September 1st**(!!) <br/>
 As mentioned above, MCT courses are held at both UiO and NTNU which means that *all students* must register to the UiO courses through UiOs stundetweb and NTNU courses at NTNUs studentweb. In short, *everyone* has to register for courses at both UiO and NTNU. To make this as easy as possible, we have created a "system" that illustrates which courses are affiliated with what institution, and color-coded each course based on **when** it is held.
 
 **IMPORTANT** - Note the third header below labeled "Joint courses". These courses should be registered at the studentweb of the institution (UiO or NTNU) you are attending. <br/>
-> `For example; I'm an MCT student at UiO currently enrolling for third-semester courses. This means I'm supposed to sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and(!) MCT4023 (a joint course) through UiO's stundetweb. If I was attending NTNU I would enroll for MCT4023 through NTNU's studentweb.` 
+> `For example; I'm an MCT student at UiO currently enrolling for third-semester courses. This means I'm supposed to sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and(!) MCT4023 (a joint course) through UiO's stundetweb. If I was attending NTNU I would enroll for MCT4023 through NTNU's studentweb.`  
 ![uio studentweb](assets/gif/sw-enrollment.gif) <br/>
 
 **Color-coding the for MCT course list:** <br/>
