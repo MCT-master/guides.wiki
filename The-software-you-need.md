@@ -1,7 +1,7 @@
 # Getting started
 [[/assets/img/mct-banner.png|Banner]]
 
-In the MCT programme we make a use of a variety of software and platforms. Our policy prioritize systems that are open-source or free, cross-platform and widely used in academia and/or in the industry. The software listed below are used in different courses throughout the programme. Installing and testing them in advance will save you precious time later on. All recommended software do not require any paid license, and they works on all common operating systems such as Windows, MacOSX and Linux. Moreover you can also consider starting to get familiar with them by following the basic video tutorials we recommend.
+In the MCT programme we make a use of a variety of software and platforms. Our policy prioritize systems that are open-source or free, cross-platform and widely used in academia and/or in the industry. The software listed below are used in different courses throughout the programme. Installing and testing them in advance will save you precious time later on. All recommended software do not require any paid license, and they works on all common operating systems such as Windows, MacOSX and Linux. Moreover you can also consider starting to get familiar with them by following the basic video tutorials we recommend. The list also includes a few accounts that you should create to access resources relevant to the programme. 
 
 # Software
 
@@ -28,35 +28,37 @@ In the MCT programme we make a use of a variety of software and platforms. Our p
 ### Audacity
 [Audacity](https://www.audacityteam.org/download/) is a free and open-source digital audio editor and recording application software. Within the MCT programme, we will record and edit audio very frequently, therefore having a dedicated and easy to use software will be very handy. If you already have your own favorite audio editor, you can use that instead of Atom.
 
+
 ### DaVinci Resolve
 [DaVinci Resolve](https://www.blackmagicdesign.com/no/products/davinciresolve/) is a free non-linear video editing software. At various point of the MCT programme you will need do some basic video editing or merge together some audio and video material. If you already have your own favorite video editor, you can use that instead of Atom.
+
 
 ### Zotero
 [Zotero](https://www.zotero.org/download/) is a free and open-source reference management software to manage bibliographic data and related research materials. Moreover, Zotero drastically simplifies the process of includign citations and references in your documents, such as papers and theses. You should consider to install as well a connector for your preferred browser and plugins for your preferred word processor. It is also recommended that you create an account in Zotero to synchronize and backup your library (enter account info under preferences, sync). To get familiar with Zotero, you can follow this short [video tutorial](https://youtu.be/Hm0TboOcAuM).
 
+
 ### Zoom
 [Zoom](https://zoom.us/download) is the official videoconferencing system used in both UiO and NTNU. When working outside the MCT Portal (the special room featuring a variety high-end telecommunication systems) we usually connect via Zoom. Once you get your UiO and NTNU account, you can log in to Zoom using one of them (select Sign In with SSO) and you will get a PRO account, which has ore features than the basic free account. When joining MCT  activities via Zoom you should always use your UiO or NTNU Zoom accounts.
 
-### NTNU VPN
 
+### Overleaf
+[Overleaf](https://www.overleaf.com/) is an easy to use, online, collaborative LaTeX editor. LaTeX is a document preparation system which uses plain text as opposed to the formatted text found in "What You See Is What You Get" word processors (e.g. Microsoft Word, LibreOffice Writer and Apple Pages). TeX editors are commonly used in academia as it simplifies the management of formatting even in long and/or complex documents. Overleaf is an online tool, hence there is nothing to download or install. However we recommend you to create a personal free account. 
 
 ### G Suite
 
 
 ### Discord
+what is it? what is the purpose?? desktop app??? Mobile app??
 
 
-### Zotero
-Zotero
-plugins
+### NTNU VPN
+The [NTNU VPN](https://innsida.ntnu.no/wiki/-/wiki/English/Install+VPN) (virtual private network) allows MCT students sitting in Oslo and Trondheim exchange data and control messages (such as Open Sound Control) between their computers as if are connect to the same network. This will be very useful at different points of the MCT programme. Follow the instruction to install and configure the NTNU VPN. You will not be able to connect until you get a NTNU account.
 
 
-### Zoom
-account use associated UiO and or NTNU
+### Jekyllrb
+https://jekyllrb.com/ Do we need it? Can we find a better alternative or a way for working without it?
 
-### Overleaf
 
-check other guidelines in MCT4000 last year
 
 Regarding the student resources you were talking about, I only found these links. You might have come across them already. Still nothing on how to generate premium accounts at various sites though..
 https://www.uio.no/english/services/it/computer/
