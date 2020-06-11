@@ -14,7 +14,7 @@ Topics:
 * [How to register for MCT courses](https://github.com/MCT-master/Guides/wiki/How-to-register-for-MCT-courses)
 * [How to make Canvas your friend](https://github.com/MCT-master/Guides/wiki/Setting-up-Canvas)
 
-If you have any further questions on these matters, do not hesitate to contact us at <br/>
+If you have any further questions on these matters, do not hesitate to contact us at: <br/>
 teaching-support@imv.uio.no <br/>
 
 **Reminder** <br/>
