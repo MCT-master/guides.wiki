@@ -14,29 +14,30 @@ All students who attend university in Norway must pay a semester fee at the begi
 
 The rule is that students should *pay the semester fee to the institution they are attending*. Easy! However, there are a few more details to consider in our case.
 
-**For stundents attending UiO**:
+**For students attending UiO**:
 
 * Generate an invoice and pay the semester fee at UiO`s studentweb, like so:
 
 ![uio studentweb](assets/gif/uio-sw.gif)
+Deadline autumn semester: **September 1st.**
+
+Deadline spring semester: **February 1st.**
 
 * Send an email to *stundetweb@adm.ntnu.no* and attach documentation (receipt) showing that you have paid the semester fee at UiO. 
 
-Deadline autumn semester: **September 1st.**
-Deadline spring semester: **February 1st.**
 
 For more information about the UiO semester fee, please click [here](https://www.uio.no/english/studies/registrations/semester-fee/).
 
-## For students attending NTNU:
+**For students attending NTNU:**
 
 * Generate an invoice and pay the semester fee at NTNU`s studentweb, similar to the above.
+Deadline autumn semester: **September 15st.**
+Deadline spring semester: **February 1st.**
 
 * Fill out [this form](https://www.uio.no/english/studies/registrations/semester-fee/external-payment.html).
-
-
-Deadline autumn semester: **September 15st.**
 Deadline semester fee form: **September 1st**(!!)
-Deadline spring semester: **February 1st.**
+
+
 
 For more information about the NTNU semester fee, please click [here](https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration).
 
