@@ -30,7 +30,7 @@ Deadline spring semester: **February 1st.**
 
 ## For students attending NTNU
 
-* Generate an invoice and pay the semester fee at NTNU`s studentweb page (as the gif above shows). <br/>
+* Generate an invoice and pay the semester fee at NTNU`s studentweb page (as shown in the gif above). <br/>
 Deadline autumn semester: **September 15st.** <br/>
 Deadline spring semester: **February 1st.** <br/>
 
