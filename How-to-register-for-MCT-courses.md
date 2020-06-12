@@ -44,7 +44,30 @@ Deadline semester fee form: **September 1st**(!!) <br/>
 
 # Course registration
 
-After you have paid the semester fee you can start registering for MCT courses.
+After you have paid the semester fee you can start registering for MCT courses. The programme structure is as follows: <br/>
+
+<table>
+  <tr>
+    <td colspan="2">Year 1</td>
+    <td colspan="2">Year 2</td>
+  </tr>
+  <tr>
+    <td>1st semester</td>
+    <td>2nd semester</td>
+    <td>3rd semester</td>
+    <td>4th semester</td>
+  </tr>
+  </tr>
+    <td> MCT4021 <br/> MCT4015 <br/> MCT4010 <br/> MCT4000 </td>
+    <td> MCT4022 <br/> MCT4031 <br/> Electives: <br/> MCT4043 <br/> 
+         MCT4046 <br/> MCT4048 </td>
+    <td> MCT4023 <br/> MCT4032 <br/> Electives: <br/> MCT4045 <br/> 
+         MCT4044 <br/> MCT4047 </td>
+    <td> MCT4090 </td>
+</table>
+More details on MCT's programme structure here: <br/>
+[UiO MCT programme structure](https://www.uio.no/english/studies/programmes/mct-master/structure/) <br/>
+[NTNU MCT program structure](https://www.ntnu.edu/studies/mmct/programme-components) <br/> 
 
 
 As briefly mentioned above, MCT courses are held at both UiO and NTNU. This means that **all students must register to UiO courses through UiO's stundetweb and NTNU courses through NTNU's studentweb**. In short, everyone has to register for courses at both UiO and NTNU for each semester. To make this easy, below there is a summary of the courses' affiliation, where the color-coding represents the semester in which you should register to the course. <br/>
@@ -92,31 +115,6 @@ Registration deadline NTNU spring semester: **February 1st.** <br/>
 ![uio studentweb](assets/gif/sw-enrollment.gif) <br/>
 <br/>
 
-***
-
-<table>
-  <tr>
-    <td colspan="2">Year 1</td>
-    <td colspan="2">Year 2</td>
-  </tr>
-  <tr>
-    <td>1st semester</td>
-    <td>2nd semester</td>
-    <td>3rd semester</td>
-    <td>4th semester</td>
-  </tr>
-  </tr>
-    <td> MCT4021 <br/> MCT4015 <br/> MCT4010 <br/> MCT4000 </td>
-    <td> MCT4022 <br/> MCT4031 <br/> Electives: <br/> MCT4043 <br/> 
-         MCT4046 <br/> MCT4048 </td>
-    <td> MCT4023 <br/> MCT4032 <br/> Electives: <br/> MCT4045 <br/> 
-         MCT4044 <br/> MCT4047 </td>
-    <td> MCT4090 </td>
-</table>
-
-More details on MCT's programme structure here: <br/>
-[UiO MCT programme structure](https://www.uio.no/english/studies/programmes/mct-master/structure/) <br/>
-[NTNU MCT program structure](https://www.ntnu.edu/studies/mmct/programme-components) <br/> 
 
 # Contact
 
