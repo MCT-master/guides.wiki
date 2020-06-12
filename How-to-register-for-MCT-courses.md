@@ -67,8 +67,8 @@ After you have paid the semester fee you can start registering for MCT courses. 
 </table>
 
 > For more details on MCT's programme structure, please see 
-[UiO's MCT programme structure](https://www.uio.no/english/studies/programmes/mct-master/structure/) or
-[NTNU's MCT programme structure](https://www.ntnu.edu/studies/mmct/programme-components) <br/> 
+[UiO's MCT programme structure page](https://www.uio.no/english/studies/programmes/mct-master/structure/) or
+[NTNU's MCT programme structure page](https://www.ntnu.edu/studies/mmct/programme-components) <br/> 
 <br/>
 
 As briefly mentioned above, MCT courses are held at both UiO and NTNU. This means that **all students must register to UiO courses through UiO's stundetweb and NTNU courses through NTNU's studentweb**. In short, everyone has to register for courses at both UiO and NTNU for each semester. To make this easy, below there is a summary of the courses' affiliation, where the color-coding represents the semester in which you should register to the course. <br/>
