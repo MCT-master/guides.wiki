@@ -95,5 +95,5 @@ Registration deadline NTNU spring semester: **February 1st.** <br/>
 # Contact
 
 If you have any question regarding the registration process, don't hesitate to contact us at: <br/>
-teaching-support@imv.uio.no <br/>
-
+UiO - studieinfo@imv.uio.no <br/>
+NTNU - https://www.ntnu.edu/studies/mmct/contact <br/>
