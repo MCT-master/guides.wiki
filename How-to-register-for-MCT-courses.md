@@ -92,6 +92,32 @@ Registration deadline NTNU spring semester: **February 1st.** <br/>
 ![uio studentweb](assets/gif/sw-enrollment.gif) <br/>
 <br/>
 
+***
+
+<table>
+  <tr>
+    <td colspan="2">Year 1</td>
+    <td colspan="2">Year 2</td>
+  </tr>
+  <tr>
+    <td>1st semester</td>
+    <td>2nd semester</td>
+    <td>3rd semester</td>
+    <td>4th semester</td>
+  </tr>
+  </tr>
+    <td> MCT4021 <br/> MCT4015 <br/> MCT4010 <br/> MCT4000 </td>
+    <td> MCT4022 <br/> MCT4031 <br/> Electives: <br/> MCT4043 <br/> 
+         MCT4046 <br/> MCT4048 </td>
+    <td> MCT4023 <br/> MCT4032 <br/> Electives: <br/> MCT4045 <br/> 
+         MCT4044 <br/> MCT4047 </td>
+    <td> MCT4090 </td>
+</table>
+
+More details on MCT's programme structure here: <br/>
+[UiO MCT programme structure](https://www.uio.no/english/studies/programmes/mct-master/structure/) <br/>
+[NTNU MCT program structure](https://www.ntnu.edu/studies/mmct/programme-components) <br/> 
+
 # Contact
 
 If you have any question regarding the registration process, don't hesitate to contact us at: <br/>
