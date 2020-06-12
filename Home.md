@@ -15,8 +15,10 @@ Topics:
 * [How to make Canvas your friend](https://github.com/MCT-master/Guides/wiki/Setting-up-Canvas)
 
 If you have any further questions on these matters, do not hesitate to contact us: <br/>
-[UiO](studieinfo@imv.uio.no)
-[NTNU](https://www.ntnu.edu/studies/mmct/contact)
+UiO - studieinfo@imv.uio.no <br/>
+NTNU - https://www.ntnu.edu/studies/mmct/contact
 
 **Reminder** <br/>
-If you are a student with special needs (dyslexia, medical conditions or other disabilities) you are entitled to special needs provisions for your everyday study situation. For more information, please these sites at [UiO](https://www.uio.no/english/studies/special-needs-leave-part-time/study-situation.html) and [NTNU](https://innsida.ntnu.no/wiki/-/wiki/tag/special+needs).
+If you are a student with special needs (dyslexia, medical conditions or other disabilities) you are entitled to special needs provisions for your everyday study situation. For more information, have a look at these links:
+UiO - https://www.uio.no/english/studies/special-needs-leave-part-time/study-situation.html <br/>
+NTNU - https://innsida.ntnu.no/wiki/-/wiki/tag/special+needs
