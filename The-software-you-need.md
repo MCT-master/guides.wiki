@@ -2,21 +2,21 @@
 
 In the MCT programme we make use of a variety of software and platforms. Our policy prioritizes systems that are open-source or free, cross-platform and widely used in academia and/or in the industry. The software listed below are used in different courses throughout the programme. Installing and testing them in advance will save you precious time later on. All recommended software do not require any paid license, and they work on all common operating systems such as Windows, MacOSX and Linux. Moreover, you can also consider starting to get familiar with them by following the basic video tutorials we recommend. The list also includes a few accounts that you should create to access resources relevant to the programme. 
 
-**These list includes the following Softwares, platform and accounts**:
-* [Atom](atom) (text/code editor)
-* GitHub (open-source version control system)
-* Canvas (our learning management system)
-* UiO G Suite (content storage)
-* Discord (general communication between students)
-* Zoom (video-conferencing tool)
-* Overleaf (online collaborative LaTex editor)
-* Anaconda (a free and open-source distribution of Python)
-* Zotero (open-source reference management software to manage bibliographic data and related research materials)
-* Reaper (DAW particularly well suited to work with multichannel audio)
-* Csound (a domain-specific computer programming language for audio programming)
-* Audacity (a free and open-source digital audio editor)
-* DaVinci Resolve (a free non-linear video editing software)
-* NTNU VPN (allows MCT students sitting in Oslo and Trondheim exchange data and control messages)
+**The softwares, platforms and accounts listed are as follows**:
+* [Atom](#atom) (text/code editor)
+* [GitHub](#github) (open-source version control system)
+* [Canvas](#canvas) (our learning management system)
+* [UiO G Suite](#uio-g-suite) (content storage)
+* [Discord](#discord) (general communication between students)
+* [Zoom](#zoom) (video-conferencing tool)
+* [Overleaf](#overleaf) (online collaborative LaTex editor)
+* [Anaconda](#anaconda) (a free and open-source distribution of Python)
+* [Zotero](#zotero) (open-source reference management software to manage bibliographic data and related research materials)
+* [Reaper](#reaper) (DAW particularly well suited to work with multichannel audio)
+* [Csound](#csound) (a domain-specific computer programming language for audio programming)
+* [Audacity](#audacity) (a free and open-source digital audio editor)
+* [DaVinci Resolve](#davinci-resolve) (a free non-linear video editing software)
+* [NTNU VPN](#ntnu-vpn) (allows MCT students sitting in Oslo and Trondheim exchange data and control messages)
 
 ### Atom
 [Atom](https://atom.io/) is a free and open-source text and source-code editor. This is needed when writing text which must follow a specific syntax, such as a computer program or a webpage. There is a large number of [packages](https://atom.io/packages) for Atom, which allows you to do more, such as compiling and programs. You can consider installing packages for the programming languages we use in the MCT programme (i.e. Python and Csound). For an introduction to Atom you can follow this series of [video tutorials](https://youtu.be/EyG20hhON6E) or refer to the [online manual](https://flight-manual.atom.io/). If you already have your own favorite text editor, you can use that instead of Atom.
