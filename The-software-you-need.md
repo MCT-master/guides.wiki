@@ -1,38 +1,41 @@
 [[/assets/img/mct-banner.png|Banner]]
 
-In the MCT programme we make a use of a variety of software and platforms. Our policy prioritize systems that are open-source or free, cross-platform and widely used in academia and/or in the industry. The software listed below are used in different courses throughout the programme. Installing and testing them in advance will save you precious time later on. All recommended software do not require any paid license, and they works on all common operating systems such as Windows, MacOSX and Linux. Moreover you can also consider starting to get familiar with them by following the basic video tutorials we recommend. The list also includes a few accounts that you should create to access resources relevant to the programme. 
+In the MCT programme we make use of a variety of software and platforms. Our policy prioritizes systems that are open-source or free, cross-platform and widely used in academia and/or in the industry. The software listed below are used in different courses throughout the programme. Installing and testing them in advance will save you precious time later on. All recommended software do not require any paid license, and they work on all common operating systems such as Windows, MacOSX and Linux. Moreover, you can also consider starting to get familiar with them by following the basic video tutorials we recommend. The list also includes a few accounts that you should create to access resources relevant to the programme. 
 
+**These list includes the following Softwares, platform and accounts**:
+* Atom (text/code editor)
+* GitHub (open-source version control system)
+* Canvas (our learning management system)
+* UiO G Suite (content storage)
+* Discord (general communication between students)
+* Zoom (video-conferencing tool)
+* Overleaf (online collaborative LaTex editor)
+* Anaconda (a free and open-source distribution of Python)
+* Zotero (open-source reference management software to manage bibliographic data and related research materials)
+* Reaper (DAW particularly well suited to work with multichannel audio)
+* Csound (a domain-specific computer programming language for audio programming)
+* Audacity (a free and open-source digital audio editor)
+* DaVinci Resolve (a free non-linear video editing software)
+* NTNU VPN (allows MCT students sitting in Oslo and Trondheim exchange data and control messages)
 
 ### Atom
 [Atom](https://atom.io/) is a free and open-source text and source-code editor. This is needed when writing text which must follow a specific syntax, such as a computer program or a webpage. There is a large number of [packages](https://atom.io/packages) for Atom, which allows you to do more, such as compiling and programs. You can consider installing packages for the programming languages we use in the MCT programme (i.e. Python and Csound). For an introduction to Atom you can follow this series of [video tutorials](https://youtu.be/EyG20hhON6E) or refer to the [online manual](https://flight-manual.atom.io/). If you already have your own favorite text editor, you can use that instead of Atom.
 
 
 ### Github
-[Github Desktop](https://desktop.github.com/) provides friendly graphical interface to manage [Github](https://github.com/) repositories. Github provides hosting for Git repositories and Git is an open-source version control system. Github provides more features than just version control, such as wiki pages (like the one you are reading) and webpages. The [MCT Blog](https://mct-master.github.io/) is based on a Github repository, and you will use this extensively throughout the programme. Moreover using Github repositories may be convenient for various projects you will carry out in the programme. You can follow this short [video tutorial](https://youtu.be/77W2JSL7-r8) on Github Desktop. More specific instruction are be provided in the MCT Blog guide on this wiki. If you are already familiar with Github and you are used to manage repositories though the command line interface, you can skip the installation of Github Desktop. In order to use the get access to the MCT Github repository you first create an account, and then send your account details (username, associated email) to the [administrator](mailto:stefano.fasciani@imv.uio.no?subject=Access%20to%20MCT%20Github). If you do not have yet a Github account, you can consider creating an [education account](https://education.github.com/), which provides extra features at no cost.
+[Github Desktop](https://desktop.github.com/) provides a friendly graphical interface to manage [Github](https://github.com/) repositories. Github provides hosting for Git repositories and Git is an open-source version control system. Github provides more features than just version control, such as wiki pages (like the one you are reading) and webpages. The [MCT Blog](https://mct-master.github.io/) is based on a Github repository, and you will use this extensively throughout the programme. Moreover using Github repositories may be convenient for various projects you will carry out in the programme. You can follow this short [video tutorial](https://youtu.be/77W2JSL7-r8) on Github Desktop. More specific instruction are be provided in the MCT Blog guide on this wiki. If you are already familiar with Github and you are used to manage repositories though the command line interface, you can skip the installation of Github Desktop. In order to use the get access to the MCT Github repository you first create an account, and then send your account details (username, associated email) to the [administrator](mailto:stefano.fasciani@imv.uio.no?subject=Access%20to%20MCT%20Github). If you do not have yet a Github account, you can consider creating an [education account](https://education.github.com/), which provides extra features at no cost.
 
 
-### Reaper
-[Reaper](https://www.reaper.fm/) is a Digital Audio Workstation (DAW), which is particularly well suited to work with multichannel audio since the earliest versions. Reaper is not free. However the duration of the evaluation period is sufficient to carry out all related activities. If you like Reaper, you should consider getting a discounted license. Although you may already be familiar with other DAW, we require you to use Reaper. If you want to get familiar with Reaper, we recommend this series of [video tutorials](https://youtu.be/bepxGZ-ZXGE).
+### Canvas
+[Canvas](https://www.uio.no/english/services/it/education/canvas/) is the Learning Management System (LMS) of UiO, which you can access using your UiO account, and which is used to host the sites of all MCT Courses. You will access canvas from the browser. However we recommend installing Canvas Student, a mobile application for [Android](https://play.google.com/store/apps/details?id=com.instructure.candroid&hl=en) and [iOS](https://apps.apple.com/us/app/canvas-student/id480883488). Besides accessing the teaching material from your mobile, and communicating with teachers and fellow students, the application allows you to receive push notification related to announcements, assignments, tasks and other events. This requires you to customize the notification settings in your canvas account (for this, refer to the Canvas guide in this wiki).
 
 
-### Anaconda
-[Anaconda](https://www.anaconda.com/products/individual) is a free and open-source distribution of Python which aims to simplify package management and deployment. We recommend to download and install the graphical installer for Python 3.7 (at the very bottom of the page). Anaconda includes Python, a large collection of python packages for scientific computing, conda - a package manager, development utilities such as the Jupiter Notebook and Spyder, and Anaconda Navigator which provides access to all the through an easy to use graphical user interface. Python is the general purpose programming language we use in the MCT programme.
+### UiO G Suite
+The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuite/) is a special Google account linked to UiO's accounts which specific services including Google Drive, Docs, Sheets, Slides, Forms and Hangouts (there is no mail). UiO G Suite ensure that data us stored according to GDPR, which is not the case for your private Google account. This invisible difference is very important when it comes to storing data we record and produce in the MCT programme. Indeed we use the UiO G Suite Drive to store large files such as audio and video recordings, including those we share publicly through the MCT Blog. As soon as you get a UiO account, you should enable your UiO G Suite following these [instructions](https://www.uio.no/english/services/it/store-collaborate/gsuite/help/how-to-get-account.html), including the important step of giving [consent](https://www.uio.no/english/services/it/store-collaborate/gsuite/help/terms.html). Check that your account has been activated by logging in from [here](https://www.uio.no/english/services/it/store-collaborate/gsuite/). Then you can request access to the  MCT shared G Drive by sending your UiO username via email to the [administrator](mailto:stefano.fasciani@imv.uio.no?subject=Access%20to%20MCT%20Drive). Refer to the readme files in the MCT shared G Drive for more details on the folder organization.
 
 
-### Csound
-[Csound](https://csound.com/download.html) is a domain-specific computer programming language for audio programming we use in the MCT programme. You should only download and install the binaries of Csound (do not download or install CsoundQT), later we will run Csound programs from the command line of from Atom. We also recommend installing also this Atom [package](https://atom.io/packages/language-csound). 
-
-
-### Audacity
-[Audacity](https://www.audacityteam.org/download/) is a free and open-source digital audio editor and recording application software. Within the MCT programme, we will record and edit audio very frequently, therefore having a dedicated and easy to use software will be very handy. If you already have your own favorite audio editor, you can use that instead of Atom.
-
-
-### DaVinci Resolve
-[DaVinci Resolve](https://www.blackmagicdesign.com/no/products/davinciresolve/) is a free non-linear video editing software. At various point of the MCT programme you will need do some basic video editing or merge together some audio and video material. If you already have your own favorite video editor, you can use that instead of Atom.
-
-
-### Zotero
-[Zotero](https://www.zotero.org/download/) is a free and open-source reference management software to manage bibliographic data and related research materials. Moreover, Zotero drastically simplifies the process of includign citations and references in your documents, such as papers and theses. You should consider to install as well a connector for your preferred browser and plugins for your preferred word processor. It is also recommended that you create an account in Zotero to synchronize and backup your library (enter account info under preferences, sync). To get familiar with Zotero, you can follow this short [video tutorial](https://youtu.be/Hm0TboOcAuM).
+### Discord
+[Discord](https://discord.com/) is a free communications application that MCT students use to chat with each other. Discord is especially helpful in our cross-campus context and is used to collaborate on course assignments, share inspirational content, troubleshoot and to socialize in general. Discord also lets you communicate via video and/or sound and has a good interface that is easy to work with. As an MCT student myself, I would say that Discord is the most widely used software in the course so be sure to download the application and follow [this link](https://discord.gg/QAppS24) which will invite you to the MCT Discord platform. 
 
 
 ### Zoom
@@ -43,20 +46,32 @@ In the MCT programme we make a use of a variety of software and platforms. Our p
 [Overleaf](https://www.overleaf.com/) is an easy to use, online, collaborative LaTeX editor. LaTeX is a document preparation system which uses plain text as opposed to the formatted text found in "What You See Is What You Get" word processors (e.g. Microsoft Word, LibreOffice Writer and Apple Pages). TeX editors are commonly used in academia as it simplifies the management of formatting even in long and/or complex documents. Overleaf is an online tool, hence there is nothing to download or install. However we recommend you to create a personal free account. 
 
 
+### Anaconda
+[Anaconda](https://www.anaconda.com/products/individual) is a free and open-source distribution of Python which aims to simplify package management and deployment. We recommend to download and install the graphical installer for Python 3.7 (at the very bottom of the page). Anaconda includes Python, a large collection of python packages for scientific computing, conda - a package manager, development utilities such as the Jupiter Notebook and Spyder, and Anaconda Navigator which provides access to all the through an easy to use graphical user interface. Python is the general purpose programming language we use in the MCT programme.
+
+
+### Zotero
+[Zotero](https://www.zotero.org/download/) is a free and open-source reference management software to manage bibliographic data and related research materials. Moreover, Zotero drastically simplifies the process of includign citations and references in your documents, such as papers and theses. You should consider to install as well a connector for your preferred browser and plugins for your preferred word processor. It is also recommended that you create an account in Zotero to synchronize and backup your library (enter account info under preferences, sync). To get familiar with Zotero, you can follow this short [video tutorial](https://youtu.be/Hm0TboOcAuM).
+
+
+### Reaper
+[Reaper](https://www.reaper.fm/) is a Digital Audio Workstation (DAW), which is particularly well suited to work with multichannel audio since the earliest versions. Reaper is not free. However, the duration of the evaluation period is sufficient to carry out all related activities. If you like Reaper, you should consider getting a discounted license. Although you may already be familiar with other DAW, we require you to use Reaper. If you want to get familiar with Reaper, we recommend this series of [video tutorials](https://youtu.be/bepxGZ-ZXGE).
+
+
+### Csound
+[Csound](https://csound.com/download.html) is a domain-specific computer programming language for audio programming we use in the MCT programme. You should only download and install the binaries of Csound (do not download or install CsoundQT), later we will run Csound programs from the command line of from Atom. We also recommend installing also this Atom [package](https://atom.io/packages/language-csound). 
+
+
+### Audacity
+[Audacity](https://www.audacityteam.org/download/) is a free and open-source digital audio editor and recording application software. Within the MCT programme, we will record and edit audio very frequently, therefore having a dedicated and easy to use software will be very handy. If you already have your own favorite audio editor, you can use that instead of Atom.
+ 
+
+### DaVinci Resolve
+[DaVinci Resolve](https://www.blackmagicdesign.com/no/products/davinciresolve/) is a free non-linear video editing software. At various point of the MCT programme you will need do some basic video editing or merge together some audio and video material. If you already have your own favorite video editor, you can use that instead of DaVinci.
+
+
 ### NTNU VPN
 The [NTNU VPN](https://innsida.ntnu.no/wiki/-/wiki/English/Install+VPN) (virtual private network) allows MCT students sitting in Oslo and Trondheim exchange data and control messages (such as Open Sound Control) between their computers as if are connect to the same network. This will be very useful at different points of the MCT programme. Follow the instruction to install and configure the NTNU VPN. You will not be able to connect until you get a NTNU account.
-
-
-### UiO G Suite
-The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuite/) is a special Google account linked to UiO's accounts which specific services including Google Drive, Docs, Sheets, Slides, Forms and Hangouts (there is no mail). UiO G Suite ensure that data us stored according to GDPR, which is not the case for your private Google account. This invisible difference is very important when it comes to storing data we record and produce in the MCT programme. Indeed we use the UiO G Suite Drive to store large files such as audio and video recordings, including those we share publicly through the MCT Blog. As soon as you get a UiO account, you should enable your UiO G Suite following these [instructions](https://www.uio.no/english/services/it/store-collaborate/gsuite/help/how-to-get-account.html), including the important step of giving [consent](https://www.uio.no/english/services/it/store-collaborate/gsuite/help/terms.html). Check that your account has been activated by logging in from [here](https://www.uio.no/english/services/it/store-collaborate/gsuite/). Then you can request access to the  MCT shared G Drive by sending your UiO username via email to the [administrator](mailto:stefano.fasciani@imv.uio.no?subject=Access%20to%20MCT%20Drive). Refer to the readme files in the MCT shared G Drive for more details on the folder organization.
-
-
-### Canvas
-[Canvas](https://www.uio.no/english/services/it/education/canvas/) is the Learning Management System (LMS) of UiO, which you can access using your UiO account, and which is used to host the sites of all MCT Courses. You will access canvas from the browser. However we recommend installing Canvas Student, a mobile application for [Android](https://play.google.com/store/apps/details?id=com.instructure.candroid&hl=en) and [iOS](https://apps.apple.com/us/app/canvas-student/id480883488). Besides accessing the teaching material from your mobile, and communicating with teachers and fellow students, the application allows you to receive push notification related to announcements, assignments, tasks and other events. This requires you to customize the notification settings in your canvas account (for this, refer to the Canvas guide in this wiki).
-
-
-### Discord
-what is it? what is the purpose?? desktop app??? Mobile app?? need any special account or permission to get in the channel?
 
 
 ### Jekyllrb
