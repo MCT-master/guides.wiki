@@ -35,7 +35,7 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 
 
 ### Discord
-[Discord](https://discord.com/) is a free communications application that MCT students use to chat with each other. Discord is especially helpful in our cross-campus context and is used to collaborate on course assignments, share inspirational content, troubleshoot and to socialize in general. Discord also lets you communicate via video and/or sound and has a good interface that is easy to work with. As an MCT student myself, I would say that Discord is the most widely used software in the course so be sure to download the application and follow [this link](https://discord.gg/QAppS24) which will invite you to the MCT Discord platform. 
+[Discord](https://discord.com/) is a free communications application that MCT students use to chat with each other. Discord is especially helpful in our cross-campus context and is used to collaborate on course assignments, share inspirational content, troubleshoot and to socialize in general. Discord also lets you communicate via video and/or sound and has a good interface that is easy to work with. Discord is among the most frequently used  platform in the course so be sure to download the application and follow [this link](https://discord.gg/QAppS24) which will invite you to the MCT Discord platform. 
 
 
 ### Zoom
