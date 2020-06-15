@@ -16,7 +16,7 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 * [Csound](#csound) (a domain-specific computer programming language for audio programming)
 * [Audacity](#audacity) (a free and open-source digital audio editor)
 * [DaVinci Resolve](#davinci-resolve) (a free non-linear video editing software)
-* [NTNU VPN](#ntnu-vpn) (allows students to exchange data and messages across the campuses)
+* [NTNU VPN](#ntnu-vpn) (allows to exchange data and control messages across the campuses)
 
 ### Atom
 [Atom](https://atom.io/) is a free and open-source text and source-code editor. This is needed when writing text which must follow a specific syntax, such as a computer program or a webpage. There is a large number of [packages](https://atom.io/packages) for Atom, which allows you to do more, such as compiling and programs. You can consider installing packages for the programming languages we use in the MCT programme (i.e. Python and Csound). For an introduction to Atom you can follow this series of [video tutorials](https://youtu.be/EyG20hhON6E) or refer to the [online manual](https://flight-manual.atom.io/). If you already have your own favorite text editor, you can use that instead of Atom.
