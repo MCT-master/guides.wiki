@@ -118,7 +118,7 @@ Registration deadline NTNU spring semester: **February 1st.** <br/>
 
 ## Additional registration info
 
-After the first semester, all the MCT courses will be a part of a "study programme" section where the educational plan is available and preset to the MCT course. However, you still need to register for each course every semester after paying the semester fee, as discussed. <br/>
+After the first semester, your MCT educational plan should be located in a "study programme" under the "studies" section. However, you still need to register for each course every semester after paying the semester fee, as discussed above. <br/>
 
 ![image](assets/img/mct-study-programme.jpg) 
 
