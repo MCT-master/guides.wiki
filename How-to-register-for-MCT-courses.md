@@ -8,8 +8,8 @@ Registering for MCT-courses is a relatively complex matter due to its cross-camp
 
 **There are two specific registration tasks you have to do:**
 
-1. Pay the semester fee to the correct institution (UiO or NTNU).
-2. Sign up for the correct courses at the correct institutions (UiO or NTNU).
+1. [Pay the semester fee to the correct institution (UiO or NTNU)](#semester-fee).
+2. [Sign up for the correct courses at the correct institutions (UiO or NTNU)](#course-registration).
 <br/>
 
 # Semester Fee
@@ -122,11 +122,11 @@ After the first semester, your MCT educational plan should be located in a "stud
 
 ![image](assets/img/mct-study-programme.jpg) 
 
-When you have completed your registration you will be added to Canvas (UiO's learning management system) after approximately a week. **If this does not occur, please contact us**. We will look more in detail at Canvas in another wiki entry. <br/>
+When you have completed your registration you will be added to Canvas (UiO's learning management system) after approximately a week. **If this does not occur, please [contact us](#contact)**. We will look more in detail at Canvas in another wiki entry. <br/>
 
 ## More helpful links
 
-Finally, if you are still struggling with the studentweb registration process, please visit the various links below for more information. If they do not shed light on your issue, then contact us for more assistance. <br/>
+Finally, if you are still struggling with the studentweb registration process, please visit the various links below for more information. If they do not shed light on your issue, then [contact us](#contact) for more assistance. <br/>
 
 NTNU studentweb guide PDF: <br/>
 * https://innsida.ntnu.no/c/wiki/get_page_attachment?p_l_id=22780&nodeId=24646&title=Student+Web&fileName=New_Studentweb_NTNU.pdf <br/>
