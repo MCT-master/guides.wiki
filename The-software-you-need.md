@@ -72,7 +72,3 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 
 ### NTNU VPN
 The [NTNU VPN](https://innsida.ntnu.no/wiki/-/wiki/English/Install+VPN) (virtual private network) allows MCT students sitting in Oslo and Trondheim exchange data and control messages (such as Open Sound Control) between their computers as if are connect to the same network. This will be very useful at different points of the MCT programme. Follow the instruction to install and configure the NTNU VPN. You will not be able to connect until you get a NTNU account.
-
-
-### Jekyllrb
-Do we need it? Can we find a better alternative or a way for working without it?
