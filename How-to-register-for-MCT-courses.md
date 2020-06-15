@@ -120,7 +120,7 @@ Registration deadline NTNU spring semester: **February 1st.** <br/>
 
 After the first semester, all the MCT courses will be a part of a "study programme" section where the educational plan is available and preset to the MCT course. However, you still need to register for each course every semester after paying the semester fee, as discussed. <br/>
 
-[image]() 
+[image](assets/img/mct-study-programme.jpg) 
 
 When you have completed your registration you will be added to Canvas (UiO's learning management system) after approximately a week. **If this does not occur, please contact us**. We will look more in detail at Canvas in another wiki entry. <br/>
 
