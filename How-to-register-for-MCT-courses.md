@@ -30,7 +30,7 @@ Deadline spring semester: **February 1st.**
 
 ![uio studentweb](assets/gif/uio-sw.gif)<br/>
 
-* after the fee is paid, all students **must** send an email to *stundetweb@adm.ntnu.no* and attach documentation (receipt) showing that you have paid the semester fee at UiO. Also, write a quick sentence that you are attending the MCT program and provide your student-ID (if you have it available).  
+* after the fee is paid, all students **must** send an email to studentweb@adm.ntnu.no and attach documentation (receipt) showing that you have paid the semester fee at UiO. Also, write a quick sentence that you are attending the MCT program and provide your student-ID (if you have it available).  
 
 ## For students attending NTNU
 
