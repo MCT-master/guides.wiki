@@ -124,7 +124,9 @@ After the first semester, your MCT educational plan should be located in a "stud
 
 When you have completed your registration you will be added to Canvas (UiO's learning management system) after approximately a week. **If this does not occur, please contact us**. We will look more in detail at Canvas in another wiki entry. <br/>
 
-Finally, if you are still struggling with the studentweb registration process, please visit the various links below. If they do not shed light on your issue, then contact us for more assistance. <br/>
+## More helpful links
+
+Finally, if you are still struggling with the studentweb registration process, please visit the various links below for more information. If they do not shed light on your issue, then contact us for more assistance. <br/>
 
 NTNU studentweb guide PDF: <br/>
 * https://innsida.ntnu.no/c/wiki/get_page_attachment?p_l_id=22780&nodeId=24646&title=Student+Web&fileName=New_Studentweb_NTNU.pdf <br/>
