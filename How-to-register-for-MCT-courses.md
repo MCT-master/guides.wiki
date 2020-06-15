@@ -113,8 +113,36 @@ Registration deadline NTNU spring semester: **February 1st.** <br/>
 <br/> 
 
 > Example - I'm an MCT student at UiO currently enrolling for ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) third-semester courses. This means I will sign up for MCT4032 and MCT4044 through NTNU's studentweb, as well as MCT4045, MCT4047 and **MCT4023**(a joint course) through UiO's studentweb. If I was attending NTNU I would enroll in MCT4023 through NTNU's studentweb. <br/>
-<!-- [uio studentweb](assets/gif/sw-enrollment.gif) --> <br/>
+[uio studentweb](assets/gif/sw-enrollment.gif) <br/>
 <br/>
+
+## Additional registration info
+
+After the first semester, all the MCT courses will be a part of a "study programme" section where the educational plan is available and preset to the MCT course. However, you still need to register for each course every semester after paying the semester fee, as discussed. <br/>
+
+[image]() 
+
+When you have completed your registration you will be added to the correct Canvas sites (UiO's learning management system), after approximately a week. We will look more in detail at Canvas in another wiki entry. <br/>
+
+If you are still struggling with the studentweb registration process, please visit the various links below. If they do not shed light on your issue, then contact us for more assistance. <br/>
+
+New NTNU studentweb guide (English): <br/>
+* https://innsida.ntnu.no/c/wiki/get_page_attachment?p_l_id=22780&nodeId=24646&title=Student+Web&fileName=New_Studentweb_NTNU.pdf <br/>
+
+NTNU about Studentweb (English): <br/>
+* https://innsida.ntnu.no/wiki/-/wiki/English/Student+Web <br/>
+
+NTNU semester fee and registration info (English): <br/>
+* https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration <br/>
+
+UiO about Studentweb (English): <br/>
+* https://www.uio.no/english/studies/registrations/studentweb/ <br/>
+
+UiO registrations, deadlines and student card info (English): <br/>
+* https://www.uio.no/english/studies/registrations/ <br/>
+
+UiO registration and documents for exchange students (English): <br/>
+* https://www.uio.no/english/studies/registrations/exchange-students/index.html <br/>
 
 
 # Contact
