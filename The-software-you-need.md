@@ -35,11 +35,11 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 
 
 ### Discord
-[Discord](https://discord.com/) is a free communications application that MCT students use to chat with each other. Discord is especially helpful in our cross-campus context and is used to collaborate on course assignments, share inspirational content, troubleshoot and to socialize in general. Discord also lets you communicate via video and/or sound and has a good interface that is easy to work with. Discord is among the most frequently used  platform in the course so be sure to download the application and follow [this link](https://discord.gg/QAppS24) which will invite you to the MCT Discord platform. 
+[Discord](https://discord.com/) is a free communications application that MCT students use to chat with each other. Discord is especially helpful in our cross-campus context and is used to collaborate on course assignments, share inspirational content, troubleshoot and to socialize in general. Discord also lets you communicate via video and/or sound and has a good interface that is easy to work with. Discord is among the most frequently used platform in the course so be sure to [download](https://discord.com/download) the application, either on your desktop and/or on you mobile (preferably both), and follow [this link](https://discord.gg/QAppS24) which will invite you to the MCT Discord platform. 
 
 
 ### Zoom
-[Zoom](https://zoom.us/download) is the official videoconferencing system used in both UiO and NTNU. When working outside the MCT Portal (the special room featuring a variety high-end telecommunication systems) we usually connect via Zoom. Once you get your UiO and NTNU account, you can log in to Zoom using one of them (select Sign In with SSO and then enter uio.zoom.us or ntnu.zoom.us) and you will get a PRO account, which has ore features than the basic free account. When joining MCT  activities via Zoom you should always use your UiO or NTNU Zoom accounts.
+[Zoom](https://zoom.us/download) is the official video-conferencing system used in both UiO and NTNU. When working outside the MCT Portal (the special room featuring a variety high-end telecommunication systems) we usually connect via Zoom. Once you get your UiO and NTNU account, you can log in to Zoom using one of them (select Sign In with SSO and then enter uio.zoom.us or ntnu.zoom.us) and you will get a PRO account, which has more features than the basic free account. When joining MCT  activities via Zoom you should always use your UiO or NTNU Zoom accounts.
 
 
 ### Overleaf
