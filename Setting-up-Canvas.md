@@ -8,7 +8,7 @@
 
 * Subscribe to the calendar
 
-[![Alternate Text]({assets/img/mct-banner.jpeg})]({https://drive.google.com/file/d/1KUodlOrqJxHMgMVfSz8KYd5L07GFG36k/view?usp=sharing} "test")
+[![Hello]({assets/img/mct-banner.jpeg})]({https://www.youtube.com/watch?v=PZRI1IfStY0} "test")
 
 https://drive.google.com/file/d/1KUodlOrqJxHMgMVfSz8KYd5L07GFG36k/view?usp=sharing
 
