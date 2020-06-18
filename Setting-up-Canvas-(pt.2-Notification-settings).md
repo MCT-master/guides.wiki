@@ -9,7 +9,7 @@ Changing the notification settings in Canvas is fairly simple. However, it's imp
 
 ---
 
-## Step 2: Customize your settings.
+## Step 2: Personalize your settings.
 
 As seen in the image below, **we can have different notification settings for different platforms**. We can also configure which e-mail address to use and the urgency (importance) of each notification by selecting if we want to be notified immediately, weekly, or monthly. However, this is only the case for **email notifications**. On **mobile devices**, we have the option to either push or not to push. Note that depending on which device you are using, you might have to enable "notification pushing" to allow the Canvas app to push notifications.
 
