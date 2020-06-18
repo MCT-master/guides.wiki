@@ -3,12 +3,13 @@
 [[/assets/img/mct-banner.png|Banner]]
 
 blabla Canvas is our main edu ....
+Canvas is primarily a UiO platform. This means you have to have your UiO account before you can access Canvas. **Where do they contact if not??**
 
 [Access Canvas](https://www.uio.no/tjenester/it/utdanning/canvas/)
 
 ## Login and language
 
-Canvas is primarily a UiO platform. This means you have to have your UiO account before you can access Canvas. **Where do they contact if not??** Additionally, Canvas defaults to Norwegian upon first glance which means you have to configure the language settings first. Because we understand that this can be difficult for non-Norwegian speakers we have made a small tutorial on **[How to login and configure language settings in Canvas from Norwegian to English](https://github.com/MCT-master/Guides/wiki/Setting-up-Canvas-(pt.1--login-and-configure-language))**.
+However unfortunate, Canvas defaults to Norwegian upon first glance. This means you have to configure the language settings Canvas when first accessing it. Because we understand that this can be difficult for non-Norwegian speakers we have made a small tutorial on **[How to login and configure language settings in Canvas from Norwegian to English](https://github.com/MCT-master/Guides/wiki/Setting-up-Canvas-(pt.1--login-and-configure-language))**.
 
 ## Important settings 
 
