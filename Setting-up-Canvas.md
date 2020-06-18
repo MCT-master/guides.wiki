@@ -13,7 +13,7 @@ However unfortunate, **Canvas does default to Norwegian upon first load**. This 
 
 ## Important settings 
 
-When using Canvas, it's important that you are notified when important changes or announcements are made. Therefore, it's vital that you configure the necessary notification settings from the very start.
+When using Canvas, it's important that you are notified when important changes or announcements are made. Therefore, **it's vital that you configure the necessary notification settings** from the very start.
 
 * Check out his tutorial on **[How to configure notification settings in Canvas]().**    
 
