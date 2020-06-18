@@ -27,3 +27,4 @@ Another great feature in Canvas is its calendar. All MCT lectures, workshops, an
 
 # Additional links
 
+If you have more questions about how to use Canvas, we suggest you [visit this webpage](https://community.canvaslms.com/docs/DOC-10701) for more in-depth information about its various features. 
