@@ -5,19 +5,19 @@
 Canvas is our main education platform and learning management system. Moreover, Canvas is primarily a UiO platform which means that **you need your UiO account before you can access it.** Once you have your UiO account, you can [access Canvas from this page](https://www.uio.no/tjenester/it/utdanning/canvas/).
 
 
-Since Canvas is likely to be a new platform for most MCT students, we have made a few quick tutorials on how to configure basic settings in Canvas.  
+Since Canvas is likely to be a new platform for most MCT students, we have made **three quick tutorials** on how to configure basic settings in Canvas.  
 
-## Login and language
+## Part 1: Login and language
 
 However unfortunate, **Canvas does default to Norwegian upon first load**. This means you have to configure the language settings Canvas when first accessing it. Because we understand that this can be difficult for non-Norwegian speakers we have made a small tutorial on **[How to login and configure language settings in Canvas from Norwegian to English](https://github.com/MCT-master/Guides/wiki/Setting-up-Canvas-(pt.1--login-and-configure-language))**.
 
-## Important settings 
+## Part 2: Important settings 
 
 When using Canvas, it's important that you are notified when important changes or announcements are made. Therefore, **it's vital that you configure the necessary notification settings** from the very start.
 
 * Check out his tutorial on **[How to configure notification settings in Canvas](https://github.com/MCT-master/Guides/wiki/Setting-up-Canvas-(pt.2-Notification-settings)).**    
 
-## Calendar subscription and viewing 
+## Part 3: Calendar subscription and viewing 
 
 Another great feature in Canvas is its calendar. All MCT lectures, workshops, and seminars are automatically added to the Canvas calendar which makes it a great and necessary resource for us to use.
 
