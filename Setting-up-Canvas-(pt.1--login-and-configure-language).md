@@ -31,3 +31,5 @@ Unfortunately, Canvas defaults to Norwegian. Luckily, changing the language sett
 ## Step 4: Lastly, click the "oppdater instillinger" to save your newly configured settings.
 [[/assets/img/canvas1/5-oppdater-instillinger.jpg|optinst]]
 <br/>
+
+### [< Back to "How to Use Canvas"](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)
