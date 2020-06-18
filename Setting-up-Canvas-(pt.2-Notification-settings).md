@@ -4,7 +4,7 @@ To change the notifications settings in Canvas is fairly simple. However, it's i
 
 ## Step 1: access the notification settings by clicking "Account" and "Notifications".
 
-[[/assets/img/canvas1/1-login-language.jpg|login]]
+[[/assets/img/canvas2/1-notif.jpg|notif]]
 <br/>
 
 ---
