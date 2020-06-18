@@ -4,7 +4,7 @@
 
 [[/assets/img/mct-banner.png|Banner]]
 
-Canvas is our main education platform and learning management system. Moreover, Canvas is primarily a UiO platform which means that **you need your UiO account before you can access it.** Once you have your UiO account, you can [access Canvas from this page](https://www.uio.no/tjenester/it/utdanning/canvas/).
+Canvas is our main education platform and learning management system. Moreover, Canvas is primarily a UiO system which means that **you need your UiO account before you can access it.** Once you have your UiO account, you can [access Canvas from this page](https://www.uio.no/tjenester/it/utdanning/canvas/).
 
 
 Since Canvas is likely to be a new platform for most MCT students, we have made **three quick tutorials** on how to configure basic settings in Canvas.  
