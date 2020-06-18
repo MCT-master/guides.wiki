@@ -30,6 +30,6 @@ Here's a list of settings which should be labeled **immediate** on either your d
 * Submission comment
 * Invitation
 
-That being said, you are free to personalize the notification as you like.
+However, you are completely free to personalize the notification as you like.
 
 **[< Back to "How to Use Canvas"](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)**
