@@ -1,14 +1,31 @@
-# Notification settings in Canvas
+Changing the notification settings in Canvas is fairly simple. However, it's important we understand how we can customize notifications in Canvas to our own liking, as well as understand which notifications are more essential than others.
 
-To change the notifications settings in Canvas is fairly simple. However, it's important we consider which notifications are more important than other. 
+## Step 1: Access the notification settings by clicking "Account" and "Notifications".
 
-## Step 1: access the notification settings by clicking "Account" and "Notifications".
-
-[[/assets/img/canvas1/1-login-language.jpg|login]]
+[[/assets/img/canvas2/1-notif.jpg|notif]]
 <br/>
 
 ---
 
-## Step 2: Customize your Mobile and Desktop notification settings.
+## Step 2: Customize your settings.
 
-As seen below, we can add devices and have different notification settings for different devices. 
+As seen in the image below, **we can have different notification settings for different platforms**. We can also configure which e-mail address to use and the urgency (importance) of each notification by selecting if we want to be notified immediately, weekly, or monthly. However, this is only the case for **email notifications**. On **mobile devices**, we have the option to either push or not to push. Note that depending on which device you are using, you might have to enable "notification pushing" to allow the Canvas app to push notifications.
+
+
+[[/assets/img/canvas2/2-notif-page.jpg|notifpage]]
+
+
+---
+
+
+From experience, a few important **immediate** notifications (to have on your device or email settings) are as follows:
+* Due Date
+* **Announcements**
+* Global announcements
+* Added To Conversation (messaging)
+* Conversation Message
+* Calendar
+* Submission comment
+* Invitation
+
+That being said, you are free to configure the notification as you like.
