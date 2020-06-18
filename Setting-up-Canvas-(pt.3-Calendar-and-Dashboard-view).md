@@ -1,5 +1,3 @@
-### [< Back to "How to Use Canvas"]()
-
 ## Step 1: Add/remove courses from the calendar
 
 In the canvas section called "calendar" we can actively select which courses we want to view in our calendar. Make sure you have selected all the courses you will attend. 
@@ -28,4 +26,4 @@ Lastly, when you have configured your Canvas calendar you can also choose to vie
 [[/assets/img/canvas3/4-dashboard2.jpg|login]]
 <br/>
 
-
+### [< Back to "How to Use Canvas"](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)
