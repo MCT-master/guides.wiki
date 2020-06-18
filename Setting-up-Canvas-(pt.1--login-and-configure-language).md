@@ -28,6 +28,6 @@ Unfortunately, Canvas defaults to Norwegian. Luckily, changing the language sett
 
 ---
 
-## Step 4: Lastly, click the "oppdater instillinger" to save the newly configure settings.
+## Step 4: Lastly, click the "oppdater instillinger" to save your newly configured settings.
 [[/assets/img/canvas1/5-oppdater-instillinger.jpg|optinst]]
 <br/>
