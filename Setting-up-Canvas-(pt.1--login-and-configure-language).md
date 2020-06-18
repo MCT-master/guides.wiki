@@ -1,3 +1,5 @@
+**[< Back to "How to Use Canvas"](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)**
+
 # 1. Login 
 
 Once you have your UiO account ready you can [access Canvas through this website](https://www.uio.no/tjenester/it/utdanning/canvas/). It will lead you to a login page where you have to provide your account information to log in. Note that there is already an option to change language settings in the upper left corner.
@@ -32,4 +34,4 @@ Unfortunately, Canvas defaults to Norwegian. Luckily, changing the language sett
 [[/assets/img/canvas1/5-oppdater-instillinger.jpg|optinst]]
 <br/>
 
-### [< Back to "How to Use Canvas"](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)
+**[< Back to "How to Use Canvas"](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)**
