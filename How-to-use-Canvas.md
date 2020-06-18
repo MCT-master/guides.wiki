@@ -36,7 +36,7 @@ If you have more questions about how to use Canvas, we suggest you visit these p
 
 # Contact
 
-UiO - studieinfo@imv.uio.no
-NTNU - https://www.ntnu.edu/studies/mmct/contact
+UiO - studieinfo@imv.uio.no <br/>
+NTNU - https://www.ntnu.edu/studies/mmct/contact <br/>
 
 **[< Back to "Home"](https://github.com/MCT-master/Guides/wiki)**
