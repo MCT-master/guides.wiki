@@ -6,6 +6,8 @@ Once you have your UiO account ready you can [access Canvas through this website
 [[/assets/img/canvas1/1-login-language.jpg|login]]
 <br/>
 
+---
+
 
 # 2. Language settings
 Unfortunately, Canvas defaults to Norwegian. Luckily, changing the language setting is pretty simple.
