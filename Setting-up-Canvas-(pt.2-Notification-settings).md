@@ -29,3 +29,5 @@ From experience, a few important **immediate** notifications (to have on your de
 * Invitation
 
 That being said, you are free to configure the notification as you like.
+
+### [< Back to "How to Use Canvas"](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)
