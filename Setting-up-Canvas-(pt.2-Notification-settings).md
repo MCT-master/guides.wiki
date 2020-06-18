@@ -20,7 +20,7 @@ As seen in the image below, **we can have different notification settings for di
 ---
 
 
-From experience, a few important **immediate** notifications (to have on your device or email settings) are as follows:
+Here's a list of settings which should be labeled **immediate** on either your device or email:
 * Due Date
 * **Announcements**
 * Global announcements
@@ -30,6 +30,6 @@ From experience, a few important **immediate** notifications (to have on your de
 * Submission comment
 * Invitation
 
-That being said, you are free to configure the notification as you like.
+That being said, you are free to personalize the notification as you like.
 
 **[< Back to "How to Use Canvas"](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)**
