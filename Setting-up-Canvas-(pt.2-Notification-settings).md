@@ -17,6 +17,7 @@ As seen below in the image below, **we can have different notification settings 
 [[/assets/img/canvas2/2-notif-page.jpg|notifpage]]
 
 
+---
 
 
 From experience, a few important **immediate** notifications (to be pushed to either your device or your e-mail) are as follows:
