@@ -19,7 +19,7 @@ However unfortunate, **Canvas does default to Norwegian upon first load**. This 
 
 When using Canvas, it's important that you are notified when important changes or announcements are made. Therefore, **it's vital that you configure the necessary notification settings** at the very start of the MCT programme.
 
-* Check out his tutorial on **[How to configure notification settings in Canvas](https://github.com/MCT-master/Guides/wiki/Setting-up-Canvas-(pt.2-Notification-settings)).**    
+* Check out this tutorial on **[How to configure notification settings in Canvas](https://github.com/MCT-master/Guides/wiki/Setting-up-Canvas-(pt.2-Notification-settings)).**    
 
 ## Part 3: Calendar subscription and viewing 
 
