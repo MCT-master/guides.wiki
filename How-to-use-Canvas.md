@@ -36,7 +36,6 @@ If you have more questions about how to use Canvas, we suggest you visit these p
 
 # Contact
 
-If you have any further questions on these matters, do not hesitate to contact us:
 UiO - studieinfo@imv.uio.no
 NTNU - https://www.ntnu.edu/studies/mmct/contact
 
