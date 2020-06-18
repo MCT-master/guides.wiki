@@ -20,6 +20,10 @@ Unfortunately, Canvas defaults to Norwegian. Luckily, changing the language sett
 
 
 **step 3: Now click on the "språk" menu and select your preferred language.**
-[[/assets/img/canvas1/4-språk.jpg|lang]]
+[[/assets/img/canvas1/4-sprak.jpg|lang]]
 <br/>
 
+
+**step 3: Lastly, click the "oppdater instillinger" to save the newly configure settings.**
+[[/assets/img/canvas1/5-oppdater-instillinger.jpg|optinst]]
+<br/>
