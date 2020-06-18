@@ -1,3 +1,5 @@
+**[< Back to "How to Use Canvas"](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)**
+
 Changing the notification settings in Canvas is fairly simple. However, it's important we understand how we can customize notifications in Canvas to our own liking, as well as understand which notifications are more essential than others.
 
 ## Step 1: Access the notification settings by clicking "Account" and "Notifications".
@@ -30,4 +32,4 @@ From experience, a few important **immediate** notifications (to have on your de
 
 That being said, you are free to configure the notification as you like.
 
-### [< Back to "How to Use Canvas"](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)
+**[< Back to "How to Use Canvas"](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)**
