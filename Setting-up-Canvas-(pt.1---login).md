@@ -4,5 +4,5 @@
 ## 1. login 
 Once you have your UiO account ready you can [access Canvas through this website](https://www.uio.no/tjenester/it/utdanning/canvas/). It will lead you to a login page where you have to provide your account information to log in. Note that there is already an option to change language settings in the upper left corner.
 
-![login language](assets/img/canvas-part-1/1-login-language.jpg)
+![login](/assets/img/canvas-part-1/1-login-language.jpg)
 
