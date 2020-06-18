@@ -9,21 +9,24 @@ Once you have your UiO account ready you can [access Canvas through this website
 ## 2. Language settings
 Unfortunately, Canvas defaults to Norwegian. Luckily, changing the language setting is pretty simple.
 
-**step 1: Click "konto" and select "instillinger".**
+**Step 1: Click "konto" and select "instillinger".**
 [[/assets/img/canvas1/2-instillinger.jpg|inst1]]
 <br/>
 
+---
 
-**step 2: in the "instillinger" page, click select "rediger instillinger".**
+**Step 2: in the "instillinger" page, click select "rediger instillinger".**
 [[/assets/img/canvas1/3-rediger-instillinger.jpg|inst]]
 <br/>
 
+---
 
-**step 3: Now click on the "språk" menu and select your preferred language.**
+**Step 3: Now click on the "språk" menu and select your preferred language.**
 [[/assets/img/canvas1/4-sprak.jpg|lang]]
 <br/>
 
+---
 
-**step 3: Lastly, click the "oppdater instillinger" to save the newly configure settings.**
+**Step 4: Lastly, click the "oppdater instillinger" to save the newly configure settings.**
 [[/assets/img/canvas1/5-oppdater-instillinger.jpg|optinst]]
 <br/>
