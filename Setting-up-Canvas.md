@@ -9,14 +9,14 @@ Canvas is primarily a UiO platform. This means you have to have your UiO account
 
 ## Login and language
 
-However unfortunate, Canvas defaults to Norwegian upon first glance. This means you have to configure the language settings Canvas when first accessing it. Because we understand that this can be difficult for non-Norwegian speakers we have made a small tutorial on **[How to login and configure language settings in Canvas from Norwegian to English](https://github.com/MCT-master/Guides/wiki/Setting-up-Canvas-(pt.1--login-and-configure-language))**.
+However unfortunate, **Canvas does default to Norwegian upon first load**. This means you have to configure the language settings Canvas when first accessing it. Because we understand that this can be difficult for non-Norwegian speakers we have made a small tutorial on **[How to login and configure language settings in Canvas from Norwegian to English](https://github.com/MCT-master/Guides/wiki/Setting-up-Canvas-(pt.1--login-and-configure-language))**.
 
 ## Important settings 
 
-When using Canvas as our main educational platform, its important that you are notified when important changes or announcements are made. Therefore, it's vital that you configure the necessary notification settings from the very start.
+When using Canvas, it's important that you are notified when important changes or announcements are made. Therefore, it's vital that you configure the necessary notification settings from the very start.
 
 * Check out his tutorial on **[How to configure notification settings in Canvas]().**    
 
-## Calender and dashboard view
+## Calendar and dashboard view
 
-subscribe to calender and also list-view the dashboard!
+subscribe to calendar and also list-view the dashboard!
