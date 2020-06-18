@@ -33,3 +33,5 @@ If you have more questions about how to use Canvas, we suggest you visit these p
 
 * [UiO's official "Canvas or Students" page](https://www.uio.no/english/services/it/education/canvas/help/student/)
 * [Canvas student guide](https://community.canvaslms.com/docs/DOC-10701)
+
+**[< Back to "Home"](https://github.com/MCT-master/Guides/wiki)**
