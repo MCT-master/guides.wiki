@@ -12,7 +12,7 @@ Topics:
 * [The software you need](https://github.com/MCT-master/Guides/wiki/The-software-you-need)
 * [How to use the MCT Blog](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)
 * [How to register for MCT courses](https://github.com/MCT-master/Guides/wiki/How-to-register-for-MCT-courses)
-* [Setting up Canvas](https://github.com/MCT-master/Guides/wiki/Setting-up-Canvas)
+* [How to use Canvas](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)
 
 If you have any further questions on these matters, do not hesitate to contact us: <br/>
 UiO - studieinfo@imv.uio.no <br/>
