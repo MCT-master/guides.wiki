@@ -1,3 +1,5 @@
+### [< Back to "How to Use Canvas"]()
+
 ## Step 1: Add/remove courses from the calendar
 
 In the canvas section called "calendar" we can actively select which courses we want to view in our calendar. Make sure you have selected all the courses you will attend. 
