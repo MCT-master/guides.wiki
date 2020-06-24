@@ -1,6 +1,6 @@
 [[/assets/img/mct-banner.png|Banner]]
 
-Every year, new MCT students and their tutors formulate a set of principles (code of conduct) and values that should be maintained and upheld by everyone. This is important not only because it creates a necessary ethical and moral framework, but because it gives students a chance to actively discuss and reflect on these matters together.
+Every year, new MCT students and their tutors formulate a set of principles (code of conduct) and values that should be maintained and upheld by everyone. This is important not only because it creates a necessary ethical and moral framework, but because it gives students a unique chance to collectively discuss and reflect on these matters as well as influence the programme's general conduct. 
 
 ## Code of Conduct
 * COMMUNICATE clearly
