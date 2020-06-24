@@ -13,6 +13,7 @@ Topics:
 * [How to use the MCT Blog](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)
 * [How to register for MCT courses](https://github.com/MCT-master/Guides/wiki/How-to-register-for-MCT-courses)
 * [How to use Canvas](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)
+* [MCT Code of Conduct](https://github.com/MCT-master/Guides/wiki/MCT-code-of-conduct)
 
 If you have any further questions on these matters, do not hesitate to contact us: <br/>
 UiO - studieinfo@imv.uio.no <br/>
