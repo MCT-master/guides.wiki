@@ -1,3 +1,5 @@
+[[/assets/img/mct-banner.png|Banner]]
+
 Values:
 •	open-mindedness 
 •	respectfulness 
