@@ -1,36 +1,37 @@
 [[/assets/img/mct-banner.png|Banner]]
 
-Values:
-•	open-mindedness 
-•	respectfulness 
-•	inclusion 
-•	critical approach 
-•	creativity 
-•	teamwork 
-•	communication 
+Every year, new MCT students and their tutors formulate a set of principles (code of conduct) and values that should be maintained and upheld by everyone. This is important not only because it creates a necessary ethical and moral framework, but because it gives students a chance to actively discuss and reflect on these matters together.
 
-Code of conduct:
-•	COMMUNICATE clearly
-•	LISTEN to others
-•	SHARE your knowledge
-•	INCLUDE everyone
-•	RESPECT the others
-•	EMBRACE diversity
-•	ASK for consent
-•	EAGER to explore
-•	WILLINGNESS to change
-•	COME on time (or before)
-•	NOTIFY if you are not coming to class
+## Code of Conduct
+* COMMUNICATE clearly
+* LISTEN to others
+* SHARE your knowledge
+* INCLUDE everyone
+* RESPECT the others
+* EMBRACE diversity
+* ASK for consent
+* EAGER to explore
+* WILLINGNESS to change
+* COME on time (or before)
+* NOTIFY if you are not coming to class
 
-At the bottom of the page we may also include this (feel free to explain it or elaborate it a bit more)
 
-GDPR
-•	Notification form NSD (Links to an external site.)
-•	Research Data Management UiO (Links to an external site.)
-•	Data storage guide UiO (Links to an external site.)
+## Values
+* open-mindedness 
+* respectfulness 
+* inclusion 
+* critical approach 
+* creativity 
+* teamwork 
+* communication 
 
-Consent
-Always ask recognizable people about written consent before sharing.
+## Consent
+During the course, you will most likely interact with, photograph, film and/or record other people. In these cases, we should **always** ask any recognizable people about written consent before sharing that content.
 
-Copyright
-We favour open licenses (Links to an external site.), when possible.
+## Copyright
+We favor [open licenses](https://creativecommons.org/licenses/) when possible.
+
+## GDPR
+* [Notification form NSD](https://nsd.no/personvernombud/en/notify/meldeskjema?eng)
+* [Research Data Management UiO](https://www.uio.no/english/for-employees/support/research/research-data-management/index.html)
+* [Data storage guide UiO](https://www.uio.no/english/services/it/security/lsis/storage-guide.html)
