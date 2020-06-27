@@ -6,7 +6,7 @@ Starting as an MCT student can be an overwhelming experience, meaning that you a
 
 In light of this, we have made a guide featuring step-by-step instructions, video tutorials, general tips and other valuable information on a range of topics designed to make the [MCT](https://www.uio.no/english/studies/programmes/mct-master/) experience as smooth as possible. We therefore recommend all new students go through each topic and do the necessary preparatory work before the semester starts, or to access these guides when necessary.
 
-Topics:
+Guides:
 
 * [How to prepare for the MCT masters program](https://github.com/MCT-master/Guides/wiki/How-to-prepare-for-the-MCT-masters-program)
 * [The software you need](https://github.com/MCT-master/Guides/wiki/The-software-you-need)
