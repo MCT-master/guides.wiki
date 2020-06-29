@@ -6,20 +6,21 @@
 In the MCT programme we make use of a variety of software and platforms. Our policy prioritizes systems that are open-source or free, cross-platform and widely used in academia and/or in the industry. The software listed below are used in different courses throughout the programme. Installing and testing them in advance will save you precious time later on. All recommended software do not require any paid license, and they work on all common operating systems such as Windows, MacOSX and Linux. Moreover, you can also consider starting to get familiar with them by following the basic video tutorials we recommend. The list also includes a few accounts that you should create to access resources relevant to the programme. 
 
 **The software, platforms and accounts**:
-* [Atom](#atom) (text/code editor)
-* [GitHub](#github) (open-source version control system)
-* [Canvas](#canvas) (our learning management system)
+* [Atom](#atom) (text editor)
+* [GitHub](#github) (version control system)
+* [Canvas](#canvas) (UiO learning management system)
 * [UiO G Suite](#uio-g-suite) (content storage)
-* [Discord](#discord) (general communication between students)
+* [Discord](#discord) (student communication platform)
 * [Zoom](#zoom) (video-conferencing tool)
-* [Overleaf](#overleaf) (online collaborative LaTex editor)
-* [Anaconda](#anaconda) (a free and open-source distribution of Python)
-* [Zotero](#zotero) (open-source reference management software for bibliographic and research data)
-* [Reaper](#reaper) (DAW particularly well suited to work with multichannel audio)
-* [Csound](#csound) (a domain-specific computer programming language for audio programming)
-* [Audacity](#audacity) (a free and open-source digital audio editor)
-* [DaVinci Resolve](#davinci-resolve) (a free non-linear video editing software)
-* [NTNU VPN](#ntnu-vpn) (allows to exchange data and control messages across the campuses)
+* [Overleaf](#overleaf) (online LaTex editor)
+* [Anaconda](#anaconda) (distribution and package manager for Python)
+* [Zotero](#zotero) (reference management software)
+* [Reaper](#reaper) (digital audio workstation)
+* [Csound](#csound) (audio-specific programming language)
+* [Audacity](#audacity) (digital audio editor)
+* [GIMP](#GIMP) (image editor)
+* [DaVinci Resolve](#davinci-resolve) (video editor)
+* [NTNU VPN](#ntnu-vpn) (virtual private network)
 
 ### Atom
 [Atom](https://atom.io/) is a free and open-source text and source-code editor. This is needed when writing text which must follow a specific syntax, such as a computer program or a webpage. There is a large number of [packages](https://atom.io/packages) for Atom, which allows you to do more, such as compiling and run programs. You can consider installing the following packages for [Writing Markdown](https://atom.io/packages/markdown-writer), [Previewing Markdown](https://atom.io/packages/markdown-preview-enhanced), [Python](https://atom.io/packages/ide-python) and [Csound](https://atom.io/packages/language-csound). For an introduction to Atom you can follow this series of [video tutorials](https://youtu.be/EyG20hhON6E) or refer to the [online manual](https://flight-manual.atom.io/). If you already have your own favorite text editor, you can use that instead of Atom.
@@ -66,14 +67,20 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 
 
 ### Audacity
-[Audacity](https://www.audacityteam.org/download/) is a free and open-source digital audio editor and recording application software. Within the MCT programme, we will record and edit audio very frequently, therefore having a dedicated and easy to use software will be very handy. If you already have your own favorite audio editor, you can use that instead of Atom.
- 
+[Audacity](https://www.audacityteam.org/download/) is a free and open-source digital audio editor and recording application software. Within the MCT programme, we will record and edit audio very frequently, therefore having a dedicated and easy to use software will be very handy. If you already have your own favorite audio editor, you can use that instead of Audacity.
+
+### GIMP
+[GIMP](https://www.gimp.org/downloads/) is a free and open-source raster graphics editor used for image retouching and editing, free-form drawing, converting between different image formats. Editing, manipulating, and converting images is a task that 
+  If you already have your own favorite image editor, you can use that instead of GIMP.
 
 ### DaVinci Resolve
 [DaVinci Resolve](https://www.blackmagicdesign.com/no/products/davinciresolve/) is a free non-linear video editing software. At various point of the MCT programme you will need do some basic video editing or merge together some audio and video material. If you already have your own favorite video editor, you can use that instead of DaVinci.
 
+### Jekyll
+[Jekyll](https://jekyllrb.com/docs/installation/) is a ...
 
 ### NTNU VPN
 The [NTNU VPN](https://innsida.ntnu.no/wiki/-/wiki/English/Install+VPN) (virtual private network) allows MCT students sitting in Oslo and Trondheim exchange data and control messages (such as Open Sound Control) between their computers as if are connect to the same network. This will be very useful at different points of the MCT programme. Follow the instruction to install and configure the NTNU VPN. You will not be able to connect until you get a NTNU account.
+
 
 **[< Back to "Home"](https://github.com/MCT-master/Guides/wiki)**
