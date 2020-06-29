@@ -6,7 +6,7 @@ Starting as an MCT student can be an overwhelming experience, meaning that you a
 
 In light of this, we have made a guide featuring step-by-step instructions, video tutorials, general tips and other valuable information on a range of topics designed to make the [MCT](https://www.uio.no/english/studies/programmes/mct-master/) experience as smooth as possible. We therefore recommend all new students go through each topic and do the necessary preparatory work before the semester starts, or to access these guides when necessary.
 
-**Guides** <br/>
+**Guides**
 * [How to prepare for the MCT program](https://github.com/MCT-master/Guides/wiki/How-to-prepare-for-the-MCT-program) (coming soon...)
 * [The software you need](https://github.com/MCT-master/Guides/wiki/The-software-you-need)
 * [How to use the MCT Blog](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog) (coming soon...)
@@ -14,11 +14,11 @@ In light of this, we have made a guide featuring step-by-step instructions, vide
 * [How to use Canvas](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)
 * [MCT Code of Conduct](https://github.com/MCT-master/Guides/wiki/MCT-code-of-conduct)
 
-If you have any further questions on these matters, do not hesitate to contact us: <br/>
-UiO - studieinfo@imv.uio.no <br/>
+If you have any further questions on these matters, do not hesitate to contact us:
+UiO - studieinfo@imv.uio.no
 NTNU - https://www.ntnu.edu/studies/mmct/contact
 
-**Reminder** <br/>
-If you are a student with special needs (dyslexia, medical conditions or other disabilities) you are entitled to special needs provisions for your everyday study situation. For more information, have a look at these links: <br/>
-UiO - https://www.uio.no/english/studies/special-needs-leave-part-time/study-situation.html <br/>
+**Reminder**
+If you are a student with special needs (dyslexia, medical conditions or other disabilities) you are entitled to special needs provisions for your everyday study situation. For more information, have a look at these links:
+UiO - https://www.uio.no/english/studies/special-needs-leave-part-time/study-situation.html
 NTNU - https://innsida.ntnu.no/wiki/-/wiki/tag/special+needs
