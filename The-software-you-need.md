@@ -68,12 +68,11 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 
 
 ### Audacity
-[Audacity](https://www.audacityteam.org/download/) is a free and open-source digital audio editor and recording application software. Within the MCT programme, we will record and edit audio very frequently, therefore having a dedicated and easy to use software will be very handy. If you already have your own favorite audio editor, you can use that instead of Audacity.
+[Audacity](https://www.audacityteam.org/download/) is a free and open-source digital audio editor and recording application software. Within the MCT programme, we will record and edit audio quite frequently, therefore having a dedicated and easy to use software will be very handy. If you already have your own favorite audio editor, you can use that instead of Audacity.
 
 
 ### GIMP
-[GIMP](https://www.gimp.org/downloads/) is a free and open-source raster graphics editor used for image retouching and editing, free-form drawing, converting between different image formats. Editing, manipulating, and converting images is a task that 
-  If you already have your own favorite image editor, you can use that instead of GIMP.
+[GIMP](https://www.gimp.org/downloads/) is a free and open-source raster graphics editor used for image retouching and editing, free-form drawing, converting between different image formats. Editing, manipulating, and converting images is something you will do quite regularly in the MCT programme. If you already have your own favorite image editor, you can use that instead of GIMP.
 
 
 ### DaVinci Resolve
@@ -81,7 +80,7 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 
 
 ### Jekyll
-[Jekyll](https://jekyllrb.com/docs/installation/) is a ...s a simple, blog-aware, static site generator for personal, project, or organization sites. Written in Ruby by Tom Preston-Werner, GitHub's co-founder, it is distributed under the open source MIT license. 
+[Jekyll](https://jekyllrb.com/docs/installation/) is a simple, blog-aware, static site generator for personal. Jekyll is useful tool to preview new contents and changes you make to your local copy of the MCT Blog before uploading these to the online repository. Jekyll is a command line tool and it does not have a graphical user interface. The installation may be a little more complex than other software tools we use in the programme. It is recommended that you carefully follow the instructions for your specific operating system type and version.
 
 
 ### NTNU VPN
