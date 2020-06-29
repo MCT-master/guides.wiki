@@ -20,6 +20,7 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 * [Audacity](#audacity) (digital audio editor)
 * [GIMP](#GIMP) (image editor)
 * [DaVinci Resolve](#davinci-resolve) (video editor)
+* [Jekyll](#Jekyll) (static site generator)
 * [NTNU VPN](#ntnu-vpn) (virtual private network)
 
 ### Atom
@@ -69,15 +70,19 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 ### Audacity
 [Audacity](https://www.audacityteam.org/download/) is a free and open-source digital audio editor and recording application software. Within the MCT programme, we will record and edit audio very frequently, therefore having a dedicated and easy to use software will be very handy. If you already have your own favorite audio editor, you can use that instead of Audacity.
 
+
 ### GIMP
 [GIMP](https://www.gimp.org/downloads/) is a free and open-source raster graphics editor used for image retouching and editing, free-form drawing, converting between different image formats. Editing, manipulating, and converting images is a task that 
   If you already have your own favorite image editor, you can use that instead of GIMP.
 
+
 ### DaVinci Resolve
 [DaVinci Resolve](https://www.blackmagicdesign.com/no/products/davinciresolve/) is a free non-linear video editing software. At various point of the MCT programme you will need do some basic video editing or merge together some audio and video material. If you already have your own favorite video editor, you can use that instead of DaVinci.
 
+
 ### Jekyll
-[Jekyll](https://jekyllrb.com/docs/installation/) is a ...
+[Jekyll](https://jekyllrb.com/docs/installation/) is a ...s a simple, blog-aware, static site generator for personal, project, or organization sites. Written in Ruby by Tom Preston-Werner, GitHub's co-founder, it is distributed under the open source MIT license. 
+
 
 ### NTNU VPN
 The [NTNU VPN](https://innsida.ntnu.no/wiki/-/wiki/English/Install+VPN) (virtual private network) allows MCT students sitting in Oslo and Trondheim exchange data and control messages (such as Open Sound Control) between their computers as if are connect to the same network. This will be very useful at different points of the MCT programme. Follow the instruction to install and configure the NTNU VPN. You will not be able to connect until you get a NTNU account.
