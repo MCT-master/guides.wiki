@@ -1,4 +1,4 @@
-**[< Back to "Home"](https://github.com/MCT-master/Guides/wiki)**
+**[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
 
 [[/assets/img/mct-banner.png|Banner]]
 
@@ -154,4 +154,4 @@ If you have any question regarding the registration process, don't hesitate to c
 UiO - studieinfo@imv.uio.no <br/>
 NTNU - https://www.ntnu.edu/studies/mmct/contact <br/>
 
-**[< Back to "Home"](https://github.com/MCT-master/Guides/wiki)**
+**[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
