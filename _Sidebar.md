@@ -2,7 +2,7 @@
 
 **[Home](https://github.com/MCT-master/Guides/wiki)**
 
-**[How to prepare for the MCT masters program](https://github.com/MCT-master/Guides/wiki/How-to-prepare-for-the-MCT-masters-program)**
+**[How to prepare for the MCT programme](https://github.com/MCT-master/Guides/wiki/How-to-prepare-for-the-MCT-masters-program)**
 
 **[The software you need](https://github.com/MCT-master/Guides/wiki/The-software-you-need)**
 
