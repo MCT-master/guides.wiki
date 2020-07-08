@@ -28,7 +28,7 @@ MCT students and teachers have formulated a set of principles and values that sh
 * communication 
 
 ## Consent
-During the course, you will most likely interact with, photograph, film and/or record other people. In these cases, we should **always** ask any recognizable people about written consent before sharing that content.
+During the programme, you will most likely deal with photograph, filming and recording of other people. In these cases, we should **always** ask any recognizable people a written consent before sharing that content.
 
 ## Copyright
 We favor [open licenses](https://creativecommons.org/licenses/) when possible.
