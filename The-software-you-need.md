@@ -52,7 +52,7 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 
 
 ### Anaconda
-[Anaconda](https://www.anaconda.com/products/individual) is a free and open-source distribution of Python which aims to simplify package management and deployment. We recommend to download and install the graphical installer for Python 3.7 (at the very bottom of the page). Anaconda includes Python, a large collection of python packages for scientific computing, conda - a package manager, development utilities such as the Jupiter Notebook and Spyder, and Anaconda Navigator which provides access to all the through an easy to use graphical user interface. Python is the general purpose programming language we use in the MCT programme.
+[Anaconda](https://www.anaconda.com/products/individual) is a free and open-source distribution of [Python](https://www.python.org/) which aims to simplify package management and deployment. We recommend to download and install the graphical installer for Python 3.7 (at the very bottom of the page). Anaconda includes Python, a large collection of python packages for scientific computing, conda - a package manager, development utilities such as the Jupiter Notebook and Spyder, and Anaconda Navigator which provides access to all the through an easy to use graphical user interface. Python is the general purpose programming language we use in the MCT programme.
 
 
 ### Zotero
