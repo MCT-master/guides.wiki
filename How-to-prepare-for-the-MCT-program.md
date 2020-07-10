@@ -10,33 +10,15 @@ A good starting point is the list of [software](https://github.com/MCT-master/Gu
 
 ## Programming Languages
 
-In the MCT programme we use two programming language: [Python](https://www.python.org/) and Csound.
+In the MCT programme we use two programming language:
+* [Python](https://www.python.org/): a general purpose programming language
+* [Csound](https://csound.com/): an audio-specific programming language
 
-and if your coding skills are limited, it's advised to have a look at some basic principles of programming.
-
-<h3 id="Python">Programming in Python</h3>
-
-Python is the go-to language for machine learning and a useful tool for data analysis and statistics.
-
+Having a little background knowledge of Python will definitely help you. Compared to a software application, it will take you a little longer to get used to a new programming languages. If you are new to programming or new to Python we strongly recommend you to follow this online course in preparation to the beginning of the MCT programme. Python is a beginner friendly and easy to learn language. The course is 6 hours long but you can learn most important basic concepts just by watching the first two hours. If you want to gain a deeper knowledge of Python language you can watch the first four hours. 
 
 [![PythonTutorial](http://img.youtube.com/vi/_uQrJ0TkZlc/0.jpg)](http://www.youtube.com/watch?v=_uQrJ0TkZlc "PythonTutorial")
 
-
-* The video below is a good place to start learning Python. The full video is 6 hours long, but you'll learn many of the important concepts by watching only the first couple of hours.
-* <a href="https://www.learnpython.org">https://www.learnpython.org</a> is a another place to start, with coding examples directly in the browser.
-
-
-<iframe width="480" height="300" src="https://www.youtube.com/embed/_uQrJ0TkZlc" frameborder="0" allow="picture-in-picture" allowfullscreen></iframe><br>
-
-There are several possible approaches to installing Python on your own computer. Some more cumbersome than others. In MCT, we will install the <a href="https://www.anaconda.com/distribution/#download-section">Python 3 Anaconda Distribution</a>.
-
-<br>
-<hr />
-<br>
-
-
-
-
+PThere are several possible approaches to installing Python on your own computer. Some more cumbersome than others. In MCT, we will install the <a href="https://www.anaconda.com/distribution/#download-section">Python 3 Anaconda Distribution</a>.
 
 
 
