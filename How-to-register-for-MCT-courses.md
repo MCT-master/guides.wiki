@@ -129,23 +129,17 @@ When you have completed your registration you will be added to Canvas (UiO's lea
 
 Finally, if you are still struggling with the studentweb registration process, please visit the various links below for more information. If they do not shed light on your issue, then [contact us](#contact) for more assistance. <br/>
 
-NTNU studentweb guide PDF: <br/>
-* https://innsida.ntnu.no/c/wiki/get_page_attachment?p_l_id=22780&nodeId=24646&title=Student+Web&fileName=New_Studentweb_NTNU.pdf <br/>
+* [NTNU studentweb guide PDF](https://innsida.ntnu.no/c/wiki/get_page_attachment?p_l_id=22780&nodeId=24646&title=Student+Web&fileName=New_Studentweb_NTNU.pdf) <br/>
 
-NTNU about Studentweb: <br/>
-* https://innsida.ntnu.no/wiki/-/wiki/English/Student+Web <br/>
+* [NTNU about Studentweb](https://innsida.ntnu.no/wiki/-/wiki/English/Student+Web) <br/>
 
-NTNU semester fee and registration info: <br/>
-* https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration <br/>
+* [NTNU semester fee and registration info](https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration) <br/>
 
-UiO about Studentweb: <br/>
-* https://www.uio.no/english/studies/registrations/studentweb/ <br/>
+* [UiO about Studentweb](https://www.uio.no/english/studies/registrations/studentweb/) <br/>
 
-UiO registrations, deadlines and student card info: <br/>
-* https://www.uio.no/english/studies/registrations/ <br/>
+* [UiO registrations, deadlines and student card info](https://www.uio.no/english/studies/registrations/) <br/>
 
-UiO registration and documents for exchange students: <br/>
-* https://www.uio.no/english/studies/registrations/exchange-students/index.html <br/>
+* [UiO registration and documents for exchange students](https://www.uio.no/english/studies/registrations/exchange-students/index.html ) <br/>
 
 
 # Contact
