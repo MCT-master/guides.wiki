@@ -1,4 +1,4 @@
-# MCT student guides
+# MCT Student Guides
 
 ![mct-banner](assets/img/mct-banner.png)
 
@@ -12,7 +12,7 @@ In light of this, we have prepared a collection of guides featuring step-by-step
 * [How to use the MCT Blog](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog) (coming soon...)
 * [How to register for MCT courses](https://github.com/MCT-master/Guides/wiki/How-to-register-for-MCT-courses)
 * [How to use Canvas](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)
-* [MCT Code of Conduct](https://github.com/MCT-master/Guides/wiki/MCT-code-of-conduct)
+* [MCT code of conduct](https://github.com/MCT-master/Guides/wiki/MCT-code-of-conduct)
 
 If you have any further questions on these matters, do not hesitate to contact us: <br/>
 UiO - studieinfo@imv.uio.no <br/>
