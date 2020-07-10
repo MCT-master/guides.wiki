@@ -20,7 +20,7 @@ Compared to a software application, it will take you a little longer to get used
 
 This Python online course is based on [PyCharm](https://www.jetbrains.com/pycharm/), which is an easy to use Python IDE (Integrated Development Environment). We recommend you to install and use PyCharm for ease of reference.
 
-In the MCT programme, we will often run Python programs in the [Jupiter Notebook](https://jupyter.org/) which you will get after installing [Anaconda](https://www.anaconda.com/products/individual) as described in the list of [software](https://github.com/MCT-master/Guides/wiki/The-software-you-need) page.
+In the MCT programme, we will often run Python programs in the [Jupiter Notebook](https://jupyter.org/) which you will get by installing [Anaconda](https://www.anaconda.com/products/individual) as described in the list of [software](https://github.com/MCT-master/Guides/wiki/The-software-you-need).
 
 
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
