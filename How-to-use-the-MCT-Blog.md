@@ -29,7 +29,7 @@ Text
 
 Text
 
-## Part 6: If Something Goes Wrong 
+## Part 6: When Things Goes Wrong
 
 Text
 
