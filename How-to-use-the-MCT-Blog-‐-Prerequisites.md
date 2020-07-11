@@ -3,13 +3,13 @@
 In order to work on the MCT Blog you need the following:
 * a GitHub account and request access to the [MCT-master](https://github.com/MCT-master) repositories
 * a UiO account to enable the UiO G Suite and request access to the MCT Shared Drive
-* install Github Desktop
+* install GitHub Desktop
 * install Atom and the Markdown Preview Enhanced package
 * install Jekyll
 
 For detailed instruction on the above, refer to the guide [The software you need](https://github.com/MCT-master/Guides/wiki/The-software-you-need/_edit).
 
-If you are familiar with the command line version of Git and you prefer to use that, you should be able to easily replicate all the steps of this guide involving Github Desktop. Similarly, if you have your own preferred text editor, you should be able to replicate all the steps involving Atom.
+If you are familiar with the command line version of Git and you prefer to use that, you should be able to easily replicate all the steps of this guide involving GitHub Desktop. Similarly, if you have your own preferred text editor, you should be able to replicate all the steps involving Atom.
 
 Blog posts are written in [Markdown](https://en.wikipedia.org/wiki/Markdown), which is a simple plain text formatting syntax aimed at making writing for the internet easier. Here you find an details on the [basic Markdown syntax](https://www.markdownguide.org/basic-syntax/). If you want to experiment and try out writing Markdown, you can try this [demo](https://markdown-it.github.io/).
 
