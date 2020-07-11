@@ -9,13 +9,17 @@ In order to work on the MCT Blog you need the following:
 
 For detailed instruction on the above, refer to the guide [The software you need](https://github.com/MCT-master/Guides/wiki/The-software-you-need/_edit).
 
-If you are familiar with the command line version of Git and you prefer to use that, you should be able to easily replicate all the steps of this guide involving Github Desktop. Similarly, if you have another preferred text editor, you should be able to replicate all the steps involving Atom.
+If you are familiar with the command line version of Git and you prefer to use that, you should be able to easily replicate all the steps of this guide involving Github Desktop. Similarly, if you have your own preferred text editor, you should be able to replicate all the steps involving Atom.
+
+Blog posts are written in [Markdown](https://en.wikipedia.org/wiki/Markdown), which is a simple plain text formatting syntax aimed at making writing for the internet easier. Here you find an details on the [basic Markdown syntax](https://www.markdownguide.org/basic-syntax/). If you want to experiment and try out writing Markdown, you can try this [demo](https://markdown-it.github.io/).
+
+In the MCT Blog, the markdown files are automatically converted into HTML by [kramdown](https://kramdown.gettalong.org/), which is a Markdown superset converter, which supports also HTML language. Therefore, to improve the aspect of the blog posts, or to integrate multimedia material other than images, we often use short snippets of HTML code, which are provided and explained in the [Embedding and Storage of Files](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Embedding-and-Storage-of-Files).
+
+If you need more guidance with Markdown, you can follow this short crash course.
+
+[![MarkdownTutorial](http://img.youtube.com/vi/HUBNt18RFbo/0.jpg)](http://www.youtube.com/watch?v=HUBNt18RFbo "MarkdownTutorial")
 
 
-Markdown
-
-
-NOTEALEKSANDER
 
 
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
