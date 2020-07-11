@@ -15,26 +15,26 @@ This guide will help you at the beginning with getting started with the MCT Blog
 
 ## Part 1: Prerequisites
 
-Text 
+The **[Prerequisites](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Prerequisites)** guide describes the software and accounts you need to have in order to use the MCT Blog for posting, maintenance or development. 
 
 ## Part 2: Creating a Blog Post
 
-Text
+The **[Creating a Blog Post](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Creating-a-Blog-Post)** guide walks through all the necessary steps to create a new blog post from scratch. The guide also includes the template for blog posts, the list of post categories, and instructions for editing existing blog posts.
 
 ## Part 3: Embedding and Storage of Files 
 
-Text
+The **[Embedding and Storage of Files](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Embedding-and-Storage-of-Files)** guide provides detailed information on how to name and where to store files (images, audio, video, code, documents, etc.) that are embedded in the blog posts or linked for download. The guide also provide code snippets, examples, and suggestions for embedding multimedia files in blog posts.
 
 ## Part 4: Author's Page 
 
-Text 
+The **[Author's Page](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Author's-Page)** guide includes information how how to create and customize your personalized author page on the blog, which lists all posts you have authored.
 
 ## Part 5: Blog Maintenance and Development 
 
-Text
+The **[Blog Maintenance and Development](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Blog-Maintenance-and-Development)** g through all the necessary steps to create a new blog post from scratch. The guide also includes the template for blog posts, the list of post categories, and instructions for editing existing blog posts.
 
 ## Part 6: When Things Goes Wrong
 
-Text
+The **[When Things Goes Wrong](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-When-Things-Goes-Wrong)** walks through all the necessary steps to create a new blog post from scratch. The guide also includes the template for blog posts, the list of post categories, and instructions for editing existing blog posts.
 
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
