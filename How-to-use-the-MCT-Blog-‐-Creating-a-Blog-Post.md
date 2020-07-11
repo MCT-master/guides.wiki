@@ -38,14 +38,55 @@ This step is necessary only the the first time you use the blog, or when you use
 **NOTEALEKSANDER** include here, one of more screenshots for this sub-step **NOTEALEKSANDER**
 
 
+## Step 2 - Including the frontmatter
 
+The `YYYY-MM-DD-short-version-of-title.md` file you created in Step 1 is nothing more than a plain text file you can edit and save in Atom. The top part of the text file must include the frontmatter. The frontmatter includes important information related to your blog post. This is not visualized in the the markdown preview, but these information are used when the associated webpage and list of blog post are automatically generated. In the frontmatter, you should include all the field as in the following template.
 
+```markdown
+---
+layout: post
+title: "Title of the blog post"
+date: YYYY-MM-DD HH:MM:SS Z
+categories: category-name
+author: Name1 Surname1, Name2 Surname2 
+image: /assets/image/featured_image.jpg 
+keywords: comma, separated, list, of, keywords
+excerpt: "A short summary, typically copy-pasting the first paragraph of the blog post."
+---
+```
 
+- layout:
+- title:
+- date:
+- categories: 
+   - applied-project
+   - audio-programming
+   - digital-audio
+   - entrepreneurship
+   - human-computer-interaction
+   - interactive-music-systems
+   - machine-learning
+   - masters-thesis
+   - miscellaneous
+   - music-cognition
+   - motion-tracking
+   - other
+   - people
+   - physical-computing
+   - portal
+   - research-methods
+   - scientific-computing
+   - sonification
+   - spatial-audio
+- author: https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Author's-Page
+- image:
+- keywords:
+- excerpt:
 
+Comma, double quotes, direction slashed, space, comma separated.
 
-## Step 2 - Adding the blog post header
-
-
++0200
+/assets/image/date_username_name_of_file.jpg OR https://drive.google.com/uc?export=view&amp;id=G_DRIVE_FILENAME
 
 
 check previous posts
