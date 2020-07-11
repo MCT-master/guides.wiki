@@ -35,31 +35,26 @@ This step is necessary only the the first time you use the blog, or when you use
       - Green - new, i.e. will be added to the repository when pushing the committed changes
       - Orange - modified, i.e. repository will be updated when pushing the committed changes
 
-
-
 **NOTEALEKSANDER** include here, one of more screenshots for this sub-step **NOTEALEKSANDER**
 
-/masters-thesis/2020/06/23/harmonic-interaction-Guy_Sion.html
 
 
-Atom is capable of color coding
-Do not add or delete any volder file, unless what is specified in next guide.
 
 
-all these concepts, look at blog posts in browser and the 
+
 
 ## Step 2 - Adding the blog post header
 
 
+
+
 check previous posts
 
-everything you did so far exist only
+everything you did so far exist only on local machine
 
+Do not add or delete any volder file, unless what is specified in next guide.
 
-
-(coming soon)
-
-
+all these concepts, look at blog posts in browser and the 
 
 
 teletype
