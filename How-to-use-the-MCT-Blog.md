@@ -17,7 +17,7 @@ Text
 
 Text
 
-## Part 3: Storage and Embedding of Large Files 
+## Part 3: Embedding and Storage of Files 
 
 Text
 
@@ -25,9 +25,8 @@ Text
 
 Text 
 
-## Part 5: Blog Infrastructure Maintenance and Development 
+## Part 5: Blog Maintenance and Development 
 
-(file size, wrong name, wrong posts, drafts, do not overpost, etc...).
 Text
 
 ## Part 6: If Something Goes Wrong 
