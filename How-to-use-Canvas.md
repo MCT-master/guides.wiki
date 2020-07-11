@@ -11,19 +11,19 @@ Since Canvas is likely to be a new platform for most MCT students, we have made 
 
 However unfortunate, **Canvas does default to Norwegian upon first load**. This means you have to configure the language settings Canvas when first accessing it. 
 
-* Because we understand that this can be difficult for non-Norwegian speakers we have made a small tutorial on **[How to login and configure language settings in Canvas from Norwegian to English](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas-%E2%80%90-Login-and-Change-the-Language))**.
+* Because we understand that this can be difficult for non-Norwegian speakers we have made a small tutorial on **[How to login and configure language settings in Canvas from Norwegian to English](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas-%E2%80%90-Login-and-Change-the-Language)**.
 
 ## Part 2: Important settings 
 
 When using Canvas, it's important that you are notified when important changes or announcements are made. Therefore, **it's vital that you configure the necessary notification settings** at the very start of the MCT programme.
 
-* Check out this tutorial on **[How to configure notification settings in Canvas](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas-%E2%80%90-Notification-Settings)).**    
+* Check out this tutorial on **[How to configure notification settings in Canvas](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas-%E2%80%90-Notification-Settings).**    
 
 ## Part 3: Calendar subscription and viewing 
 
 Another great feature in Canvas is its calendar. All MCT lectures, workshops, and seminars are automatically added to the Canvas calendar which makes it a great and necessary resource for us to use.
 
-* **[This quick tutorial illustrates how we can configure and subscribe to our own Canvas calendar.](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas-%E2%80%90-Calendar-and-Dashboard))**
+* **[This quick tutorial illustrates how we can configure and subscribe to our own Canvas calendar.](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas-%E2%80%90-Calendar-and-Dashboard)**
 
 # Additional links
 
