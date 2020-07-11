@@ -31,10 +31,10 @@ The **[Author's Page](https://github.com/MCT-master/Guides/wiki/How-to-use-the-M
 
 ## Part 5: Blog Maintenance and Development 
 
-The **[Blog Maintenance and Development](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Blog-Maintenance-and-Development)** g through all the necessary steps to create a new blog post from scratch. The guide also includes the template for blog posts, the list of post categories, and instructions for editing existing blog posts.
+The **[Blog Maintenance and Development](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Blog-Maintenance-and-Development)** guide includes information on the blog infrastructure for development of new features and for maintenance ensuring long-term sustainability.
 
 ## Part 6: When Things Goes Wrong
 
-The **[When Things Goes Wrong](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-When-Things-Goes-Wrong)** walks through all the necessary steps to create a new blog post from scratch. The guide also includes the template for blog posts, the list of post categories, and instructions for editing existing blog posts.
+A person who makes few mistakes makes little progress. A great feature of the infrastructure we use for the blog is that we can easily roll back time and to our mistakes. The **[When Things Goes Wrong](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-When-Things-Goes-Wrong)** provides guidance on how to do this.
 
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
