@@ -128,26 +128,29 @@ For a better understanding of the frontmatter, you can explore the contents of M
 
 4. After verifying the editing you made, you can commit and push the changes to the repository following the instructions in Step 4.
 
-You should avoid to commit too many times or too often, as this, on the long term, will affect the sustainability of the blog and it will make the process of eventually rolling back specific changes more difficult. Consolidate all the changes you want to make and file you want to add in a single commit and then push it to the repository (the problem is not the frequency of pushing rather the the commits, as these create an new entry in the repository history). Ideally each new blog post should correspond to a single commit, you should not use the repository as a place to save your incomplete drafts, unless you are collaborating with others on the same blog post. This does not mean that if you find a small typo in your post you should not commit such a small change. However, you are recommended to proof read your posts, and to check as much as possible with the previewing tools before publishing new posts or committing edits to existing posts.
+You should avoid to commit too many times or too often, as this, on the long term, will affect the sustainability of the blog repository (unnecessary grow in size) and it will make the process of rolling back specific changes more difficult. Consolidate all the changes you want to make and file you want to add in a single commit and then push it to the repository (the problem is not the frequency of pushing rather the the commits, as these create an new entry in the repository history). Ideally each new blog post should correspond to a single commit, you should not use the repository as a place to save your incomplete drafts, unless you are collaborating with others on the same blog post. This does not mean that if you find a small typo in your post you should not commit such a small change. However, you are recommended to proof read your posts, and to check as much as possible with the previewing tools before publishing new posts or committing edits to existing posts.
 
 
 ## When something goes wrong
 
 A person who makes few mistakes makes little progress. When something goes wrong (no matter how careful you are, it can be mathematically proven that this will happen) you should learn how to roll back time using the infrastructure behind the MCT Blog.
 
-. The **[When Things Goes Wrong](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-When-Things-Goes-Wrong)** provides guidance on how to do this.
+https://ohshitgit.com/ (not available from the GUI of GitHub Desktop
 
-Troubleshooting. 
+Not yet committed.
+
+Committed but not yet pushed
+
+Pushed
+
+Delete a blog post (will still exist, eradicate a bit more complex and out of the scope)
 delete file or remove the commit.
-
-Sooner or later you will make a mistake and you should learn how to roll back time using the infrastructure behind the MCT Blog.
 
 Discard a changes
 
 Roll back a change
 
 How to safely remove repo (do not throw all files and commit).
-Remove repo
 
 
 
