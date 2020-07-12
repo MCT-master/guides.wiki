@@ -85,24 +85,29 @@ excerpt: "A short summary, typically copy-pasting the first paragraph of the blo
 - keywords: this field includes a list of comma separated keywords associated to the post. At the moment there is no functionality in the blog associated to keywords, but this may be added in the near future. A single keyword should not contain spaces, therefore use an hyphen for composite keywords, such as *artificial-intelligence*.
 - excerpt: this field included the excerpt, which is a short paragraph that shows only in the list of posts, such as in the [homepage](https://mct-master.github.io/). The excerpt must be between double quotes (i.e. `" "`) and it can contain spaces and punctuation. The excerpt should be a a short summary of your post, or you can copy the first paragraph of the post. The excerpt should have a length of approximately 100 words to look good in the pages including a list of posts.
 
+When you are done with the frontmatter, it is recommended that you shave the file on your computer (at this stage there is no need to commit this change in thee repository, more on this later). Frequent errors in the frontmatter are related to the improper use of spaces, commas, quotes, slashes and hyphens. When compiling the frontmatter you should pay a particular attention. Just an extra comma or a missing space mat determine the improper visualization of your blog post, and figuring out why this is happening may take a lot of time.
+
+
+For a better understanding of the frontmatter, you can explore the contents of markdown files (perhaps the recent ones) in the repository folder *_posts* against the associated contents in the [MCT Blog](https://mct-master.github.io/) both as posts and in the entries in the post list. If you are searching for specific matching contents (text), on the blog you can use the [Search](https://mct-master.github.io/search/) page, and on Atom you can use the Find -> Find in Project functionality.
+
 **NOTEALEKSANDER** include here, one of more screenshots for this sub-step - this can be a screenshot of atom showing the frontmatter in one of your blog posts **NOTEALEKSANDER**
 
+## Step 3 - Developing and previewing the post
 
-Comma, double quotes, direction slashed, space, comma separated.
-
-/assets/image/date_username_name_of_file.jpg OR https://drive.google.com/uc?export=view&amp;id=G_DRIVE_FILENAME
+After the front `YYYY-MM-DD-short-version-of-title.md` file you created in Step 1 is nothing more than a plain text file you can edit and save in Atom. The top part of the text file must include the frontmatter. The frontmatter includes important information related to your blog post. This is 
 
 
-check previous posts, search project ATOM, search blog
+
+
 
 everything you did so far exist only on local machine
 
-Do not add or delete any volder file, unless what is specified in next guide.
 
 all these concepts, look at blog posts in browser and the 
 
-
 jekyull before committing (posyt, layout, list)
+
+commit, only accidentally changed. check list of commit.
 
 teletype - collaboarative - save draft
 
