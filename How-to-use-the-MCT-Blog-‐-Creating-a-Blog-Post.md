@@ -22,12 +22,12 @@ This step is necessary only the the first time you use the blog, or when you use
 
 **NOTEALEKSANDER** include here, one of more screenshots for this sub-step **NOTEALEKSANDER**
 
-2. Open the repository in Atom selecting File -> Open... and select the folder mct-master.github.io in the dialog window (this should be in the Local Path you selected in step 0.2).
+2. Open the repository in Atom selecting File -> Open... and select the folder `mct-master.github.io` in the dialog window (this should be in the Local Path you selected in step 0.2).
    - Alternatively from GitHub, after selecting the mct-master.github.io in the top-left menu you can click on the Open in Atom button (or select Repository -> Open in Atom).
 
 **NOTEALEKSANDER** include here, one of more screenshots for this sub-step **NOTEALEKSANDER**
 
-3. In the Project panel of Atom, right click on the folder _*_post_drafts* and select New File (alternatively left click on folder and select File -> New File). The file must be named `YYYY-MM-DD-short-version-of-title.md` where YYYY is the year of the post, MM is the month of the post, and DD the day of the post, *.md* represents the Markdown file extension. MM and DD should always be two digits (i.e. do not use *2020-1-1-title.md* for the first of January 2020, but *2020-01-01-title.md*). The *short-version-of-title* must not contain spaces (use hyphens), because this name determines the URL of your blog post, i.e. https://mct-master.github.io/category/YYYY/MM/DD/short-version-of-title.html (more on category later). If you named the file properly, this will appear in the Project panel in green color.
+3. In the Project panel of Atom, right click on the folder `_post_drafts` and select New File (alternatively left click on folder and select File -> New File). The file must be named `YYYY-MM-DD-short-version-of-title.md` where YYYY is the year of the post, MM is the month of the post, and DD the day of the post, *.md* represents the Markdown file extension. MM and DD should always be two digits (i.e. do not use *2020-1-1-title.md* for the first of January 2020, but *2020-01-01-title.md*). The *short-version-of-title* must not contain spaces (use hyphens), because this name determines the URL of your blog post, i.e. https://mct-master.github.io/category/YYYY/MM/DD/short-version-of-title.html (more on category later). If you named the file properly, this will appear in the Project panel in green color.
    - files with names not aligned with the format described above will not be saved in the repository and associated posts will not be visible in the blog.
    - Atom is able to understand the content of a GitHub repository and in the Project panel files and folders are color coded accordingly:
       - Light gray - local copy identical to the repository
@@ -81,14 +81,14 @@ excerpt: "A short summary, typically copy-pasting the first paragraph of the blo
    - `sonification`
    - `spatial-audio`
 - author: this field includes the list of author. For posts with a single author this field should be set to `FirstName LastName` (i.e. there is a space in the between). For posts with multiple authors, the names should be comma separates, such as `FirstName1 LastName1, FirstName2 LastName2, FirstName3 LastName3`. Do not use "&" or "and" to separate the last author in the list. It is very important that author names are consistent throughout the blog (i.e. never use abbreviations or nicknames) because posts are linked and listed to individual author pages. For more information on this, check the [Author's Page](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Author's-Page) guide.
-- image: this field is the relative path and file name to the featured image, which is shown only in the post list on the right side of the post excerpt. The featured can be one of the images included in the blog post, but it can also be something else, perhaps a more catchy image more representative of the overall contents. In order to look good in the post list, the featured image must have a landscape orientation (i.e. width bigger than the height). Featured images must be stored in the repository sub-folder /assets/image/ and should be named according to a specific format, have specific extension, and size limit. Guidelines and details are included in the guide [Embedding and Storage of Files](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Embedding-and-Storage-of-Files) which you should read next. If your post has no image you can use the default `/assets/image/2018_08_01_stefanof_mct-master-630.jpg`
+- image: this field is the relative path and file name to the featured image, which is shown only in the post list on the right side of the post excerpt. The featured can be one of the images included in the blog post, but it can also be something else, perhaps a more catchy image more representative of the overall contents. In order to look good in the post list, the featured image must have a landscape orientation (i.e. width bigger than the height). Featured images must be stored in the repository sub-folder `/assets/image/` and should be named according to a specific format, have specific extension, and size limit. Guidelines and details are included in the guide [Embedding and Storage of Files](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Embedding-and-Storage-of-Files) which you should read next. If your post has no image you can use the default `/assets/image/2018_08_01_stefanof_mct-master-630.jpg`
 - keywords: this field includes a list of comma separated keywords associated to the post. At the moment there is no functionality in the blog associated to keywords, but this may be added in the near future. A single keyword should not contain spaces, therefore use an hyphen for composite keywords, such as *artificial-intelligence*.
 - excerpt: this field included the excerpt, which is a short paragraph that shows only in the list of posts, such as in the [homepage](https://mct-master.github.io/). The excerpt must be between double quotes (i.e. `" "`) and it can contain spaces and punctuation. The excerpt should be a a short summary of your post, or you can copy the first paragraph of the post. The excerpt should have a length of approximately 100 words to look good in the pages including a list of posts.
 
 When you are done with the frontmatter, it is recommended that you shave the file on your computer (at this stage there is no need to commit this change in thee repository, more on this later). Frequent errors in the frontmatter are related to the improper use of spaces, commas, quotes, slashes and hyphens. When compiling the frontmatter you should pay a particular attention. Just an extra comma or a missing space mat determine the improper visualization of your blog post, and figuring out why this is happening may take a lot of time.
 
 
-For a better understanding of the frontmatter, you can explore the contents of Markdown files .md (perhaps the recent ones) in the repository folder *_posts* against the associated contents in the [MCT Blog](https://mct-master.github.io/) both as posts and in the entries in the post list. If you are searching for specific matching contents (text), on the blog you can use the [Search](https://mct-master.github.io/search/) page, and on Atom you can use the Find -> Find in Project functionality.
+For a better understanding of the frontmatter, you can explore the contents of Markdown files .md (perhaps the recent ones) in the repository folder `_posts` against the associated contents in the [MCT Blog](https://mct-master.github.io/) both as posts and in the entries in the post list. If you are searching for specific matching contents (text), on the blog you can use the [Search](https://mct-master.github.io/search/) page, and on Atom you can use the Find -> Find in Project functionality.
 
 **NOTEALEKSANDER** include here, one of more screenshots for this sub-step - this can be a screenshot of atom showing the frontmatter in one of your blog posts **NOTEALEKSANDER**
 
@@ -101,20 +101,15 @@ For a better understanding of the frontmatter, you can explore the contents of M
    - the footer of the blog, which includes contact information, social media links, and description
    - the text of the post headings will appear black instead of purple (current blog theme main color)
    - the text will appear right aligned instead of justified
-   - there may be minor differences in how line break are handled (useful clarification on line break in Markdown available here [here](https://gist.github.com/shaunlebron/746476e6e7a4d698b373))
+   - there may be minor differences in how line break are handled (useful clarification on line break in Markdown are available here [here](https://gist.github.com/shaunlebron/746476e6e7a4d698b373))
+
+If one or more HTML `<iframe>` are included, the live preview will keep refreshing (this is a bug of the current version, but the browser preview works well).
+
+3. When you think that you blog post if ready (likely after iterating a few times between steps 3.1 and 3.2) you can check out how it would look like when published in the blog. First of all, you need to move your file.md from the folder `_posts_draft` to the folder `_posts`. You can do this in the Project panel of Atom just by dragging the file across the folders. Then open the command line terminal, and change directory (use the command *cd*) to your local copy of the blog repository. The name of the folder is `mct-master.github.io` and you should find it in the Local Path you specified in Step 0. They enter the command `bundle exec jekyll serve`, and wait until you get the message *Server running...*. Then open your browser and enter the following address `http://127.0.0.1:4000/`. This will open your local copy of the MCT blog statically generated by Jekyll, where you can check the how preview of your blog post looks like in the post list (if it is a new post, likely it would be the first in the Latest list), the layout of the excerpt and of the featured image, the authors, if the post shows up in the right category, and how the contents in the blog post itself looks like. If you find anything wrong, you can modify the file.md and save it. Jekyll will automatically detect that a file has changed and in a few seconds it will re generate the static blog. Reload the page in your browser and   short while it will regenerate the associated pages does it look when accessing the actual post.
 
 
 
 
- the post headings will appear black instead of purple (current blog theme main color)
- as  footer of the blog, which includes contact information, social media links, and description
- of the blog post (on 
-
-
-
-
-new line, iframe
- This guide is not meant to explain how to are  the frontmatter you can ent After the froAfter the forntmatter markdown
 
 example other posts or prerequisites
 
