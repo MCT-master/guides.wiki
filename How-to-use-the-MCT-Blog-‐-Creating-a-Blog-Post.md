@@ -1,5 +1,6 @@
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
 
+
 ## Step 0 - Cloning the mct-master.github.io repository
 
 This step is necessary only the the first time you use the blog, or when you use a different computer, or if you have previously deleted yout local copy of the repository.
@@ -85,6 +86,7 @@ For a better understanding of the frontmatter, you can explore the contents of M
 
 **NOTEALEKSANDER** include here, one VIDEO showing step by step how to do Step 2 - start creating a new dummy blog post, use the fratured image /assets/image/2018_08_01_stefanof_mct-master-630.jpg in this guide we have not covered yet how to add multimedia files **NOTEALEKSANDER**
 
+
 ## Step 3 - Developing and previewing the post
 
 1. After the frontmatter, the file.md should include the actual contents of the blog post (text and multimedia)in Markdown writing format. This guide is only focused on the overall workflow to produce a blog post. This guide does not explain how to develop and organize the contents of the blog post,. More details on Markdown syntax are in the [Prerequisites](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Prerequisites) guide, while guidelines for embedding multimedia files are included in the guide [Embedding and Storage of Files](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Embedding-and-Storage-of-Files). In addition you can investigate the Markdown of existing blog posts to understand how certain contents are coded.
@@ -115,7 +117,8 @@ For a better understanding of the frontmatter, you can explore the contents of M
 
 **NOTEALEKSANDER** include here, one VIDEO showing step by step how to do Step 4 - continue publishing the dummy blog post, later in another video we will remove it **NOTEALEKSANDER**
 
-## Step 5 - Editing an published post
+
+## Step 5 - Editing a published post
 
 1. In GitHub Desktop, update your local repository by selecting the mct-master.github.io in the Current Repository top-left menu of GitHub Dedktop and then click on the Fetch origin (or select Repository -> Pull).
 
@@ -127,9 +130,10 @@ For a better understanding of the frontmatter, you can explore the contents of M
 
 You should avoid to commit too many times or too often, as this, on the long term, will affect the sustainability of the blog and it will make the process of eventually rolling back specific changes more difficult. Consolidate all the changes you want to make and file you want to add in a single commit and then push it to the repository (the problem is not the frequency of pushing rather the the commits, as these create an new entry in the repository history). Ideally each new blog post should correspond to a single commit, you should not use the repository as a place to save your incomplete drafts, unless you are collaborating with others on the same blog post. This does not mean that if you find a small typo in your post you should not commit such a small change. However, you are recommended to proof read your posts, and to check as much as possible with the previewing tools before publishing new posts or committing edits to existing posts.
 
+
 ## When something goes wrong
 
-A person who makes few mistakes makes little progress. Sooner or later you will make a mistake and you should learn how to roll back time using the infrastructure behind the MCT Blog.
+A person who makes few mistakes makes little progress. When something goes wrong (no matter how careful you are, it can be mathematically proven that this will happen) you should learn how to roll back time using the infrastructure behind the MCT Blog.
 
 . The **[When Things Goes Wrong](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-When-Things-Goes-Wrong)** provides guidance on how to do this.
 
@@ -147,19 +151,20 @@ Remove repo
 
 
 
-
-
-## Skipping steps
-
-When getting familiar with the MCT blogging tools, it is likely that you will start to follow your own workflow for creating and editing blog posts, which may be more practical, and which better aligns with your personal preferences and background. The guidelines in Steps 0 to 5 are not meant to be an absolute must. They are meant to be a straight forward list of steps to get you started with the MCT Blog. However a faster workflow should not come at the expenses of the sustainability of the blog, which means using different naming structures for the files and images, creating files where they are not supposed to be, uploading files exceeding the size limit, flooding the repository with multiple commits that could had been merged. The guidelines stated in this guide and in the Embedding and Storage of Files](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Embedding-and-Storage-of-Files) guide must be followed at **all times**. Posts on the MCT Blog are often part of the assessment in a course or in a module. Be aware that as described in the guide [Blog Maintenance and Development](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Blog-Maintenance-and-Development), posts and files not compliant with the guidelines are periodically removed (either manually or automatically).
-
-
 ## Strategies for collaborative blogging
 When to commit
 Synchronous, asynchronous
  and collaboration
 teletype - collaboarative - save draft
 branch and merge, may be an overkill
+
+
+## Skipping steps
+
+When getting familiar with the MCT blogging tools, it is likely that you will start to follow your own workflow for creating and editing blog posts, which may be more practical, and which better aligns with your personal preferences and background. The guidelines in Steps 0 to 5 are not meant to be an absolute must. They are meant to be a straight forward list of steps to get you started with the MCT Blog. However a faster workflow should not come at the expenses of the sustainability of the blog, which means using different naming structures for the files and images, creating files where they are not supposed to be, uploading files exceeding the size limit, flooding the repository with multiple commits that could had been merged. The guidelines stated in this guide and in the [Embedding and Storage of Files](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Embedding-and-Storage-of-Files) guide must be followed at **all times**. Posts on the MCT Blog are often part of the assessment in a course or in a module. Be aware that as described in the guide [Blog Maintenance and Development](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Blog-Maintenance-and-Development), posts and files not compliant with the guidelines are periodically removed (either manually or automatically).
+
+
+
 
 
 
