@@ -94,7 +94,27 @@ For a better understanding of the frontmatter, you can explore the contents of m
 
 ## Step 3 - Developing and previewing the post
 
-After the front `YYYY-MM-DD-short-version-of-title.md` file you created in Step 1 is nothing more than a plain text file you can edit and save in Atom. The top part of the text file must include the frontmatter. The frontmatter includes important information related to your blog post. This is 
+After the forntmatter markdown
+
+example other posts or prerequisites
+
+this guide no image audio video (refer to next guide), here only workflow
+
+Prefew in markdown preview enhanced (no title, heading are black intead of blog theme color, iframe flickering).
+
+Save and open in browser.
+
+move to posts
+
+Check out in jekyll (cd command, and command)
+
+If fail, iterate a few times be tween step 2 and 3
+
+## Step 4 - Publishing the post
+
+Commit and push 
+
+front `YYYY-MM-DD-short-version-of-title.md` file you created in Step 1 is nothing more than a plain text file you can edit and save in Atom. The top part of the text file must include the frontmatter. The frontmatter includes important information related to your blog post. This is 
 
 
 
