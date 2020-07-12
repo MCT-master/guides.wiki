@@ -10,6 +10,8 @@ reduce size
 
 type of files, extensions.
 
+/assets/image/date_username_name_of_file.jpg OR https://drive.google.com/uc?export=view&amp;id=G_DRIVE_FILENAME
+
 HTML guide
 
 Issue with Iframe
