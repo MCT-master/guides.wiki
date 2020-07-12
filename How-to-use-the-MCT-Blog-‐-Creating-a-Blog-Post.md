@@ -9,7 +9,7 @@ This step is necessary only the the first time you use the blog, or when you use
 **NOTEALEKSANDER** include here, one of more screenshots for this sub-step **NOTEALEKSANDER**
 
 2. In GitHub Desktop, select File -> Clone Repository... and select MCT-master/mct-master.github.io from the GitHub.com tab (you should find it there if you completed correctly step 0.1 and the Prerequisites). In the same dialog window, select the Local Path (i.e. in which local folder you want to store the a copy of the repository). 
-   - Alternatively, you can enter the URL https://github.com/MCT-master/mct-master.github.io.git. Another method is to open the [mct-master.github.io repository](https://github.com/MCT-master/mct-master.github.io) in the browser, click on the green button Code, and select Open with GitHub Desktop.
+   - Alternatively, you can enter the URL `https://github.com/MCT-master/mct-master.github.io.git`. Another method is to open the [mct-master.github.io repository](https://github.com/MCT-master/mct-master.github.io) in the browser, click on the green button Code, and select Open with GitHub Desktop.
    - Cloning the repository it will take some time. If your computer displays hidden files and folders, you should never manually edit or move the hidden subfolder .git (this contains the history of the repository, and it may have a significant size).
 
 **NOTEALEKSANDER** include here, one of more screenshots for this sub-step **NOTEALEKSANDER**
@@ -34,6 +34,8 @@ This step is necessary only the the first time you use the blog, or when you use
       - Dark gray - ignored, i.e. will not be considered when committing changes
       - Green - new, i.e. will be added to the repository when pushing the committed changes
       - Orange - modified, i.e. repository will be updated when pushing the committed changes
+      - Mind that renaming a file is equivalent to delete a file (red but this is not shown in Atom) and adding a new one (green).
+
 
 **NOTEALEKSANDER** include here, one of more screenshots for this sub-step **NOTEALEKSANDER**
 
@@ -55,37 +57,37 @@ excerpt: "A short summary, typically copy-pasting the first paragraph of the blo
 ---
 ```
 
-- layout:
-- title:
-- date:
-- categories: 
-   - applied-project
-   - audio-programming
-   - digital-audio
-   - entrepreneurship
-   - human-computer-interaction
-   - interactive-music-systems
-   - machine-learning
-   - masters-thesis
-   - miscellaneous
-   - music-cognition
-   - motion-tracking
-   - other
-   - people
-   - physical-computing
-   - portal
-   - research-methods
-   - scientific-computing
-   - sonification
-   - spatial-audio
-- author: https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Author's-Page
+- layout: this must be set to `post`
+- title: the title must be between double quotes (i.e. `" "`) and it can contain spaces. This title till be displayed on top of your post page and on the post list. The title can be longer and more articulated than the short version of the title you used to name your markdown file.md. However, it recommended to avoid extremely long titles.
+- date: it should follow exactly this format `YYYY-MM-DD HH:MM:SS Z` (mind the single space between the three fields). `Z` represents the timezone with respect to the GMT. For instance if you are posting from Oslo or Trondheim, use `+0200`. Time and time zone can be omitted.
+- categories: only the following categories are allowed. There is one category for each course or module of the MCT programme, plus a few others. The category will be displayed only on top of the post title in pages including list of posts from different categories (such as the [homepage](https://mct-master.github.io/)). The category will now show elsewhere, but it will determine in which specific list the post will be shown. Using more than one category is possible, they must be separated by space. However, this is not a common practice in the MCT blog. The following is a list of categories allowed in the blog (mind that there is no spacing between words but an hyphen).
+   - `applied-project`
+   - `audio-programming`
+   - `digital-audio`
+   - `entrepreneurship`
+   - `human-computer-interaction`
+   - `interactive-music-systems`
+   - `machine-learning`
+   - `masters-thesis`
+   - `miscellaneous`
+   - `music-cognition`
+   - `motion-tracking`
+   - `other`
+   - `people`
+   - `physical-computing`
+   - `portal`
+   - `research-methods`
+   - `scientific-computing`
+   - `sonification`
+   - `spatial-audio`
+- author: [Author](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Author's-Page) guide.
 - image:
 - keywords:
 - excerpt:
+the title must be between double quotes (i.e. `" "`) and it can contain spaces. This title till be displayed on top of your post page and on the post list. The title can be longer and more articulated than the short version of the title you used to name your markdown file.md. However, it recommended to avoid extremely long titles.
 
 Comma, double quotes, direction slashed, space, comma separated.
 
-+0200
 /assets/image/date_username_name_of_file.jpg OR https://drive.google.com/uc?export=view&amp;id=G_DRIVE_FILENAME
 
 
