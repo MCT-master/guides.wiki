@@ -27,7 +27,7 @@ This step is necessary only the the first time you use the blog, or when you use
 
 **NOTEALEKSANDER** include here, one of more screenshots for this sub-step **NOTEALEKSANDER**
 
-3. In the Project panel of Atom, right click on the folder _*_post_drafts* and select New File (alternatively left click on folder and select File -> New File). The file must be named `YYYY-MM-DD-short-version-of-title.md` where YYYY is the year of the post, MM is the month of the post, and DD the day of the post, *.md* represents the Markdown file extension. MM and DD should always be two digits (i.e. do not use 2020-1-1-title.md for the first of January 2020, but 2020-01-01-title.md). The *short-version-of-title* must not contain spaces (use hyphens), because this name determines the URL of your blog post, i.e. https://mct-master.github.io/category/YYYY/MM/DD/short-version-of-title.html (more on category later). If you named the file properly, this will appear in the Project panel in green color.
+3. In the Project panel of Atom, right click on the folder _*_post_drafts* and select New File (alternatively left click on folder and select File -> New File). The file must be named `YYYY-MM-DD-short-version-of-title.md` where YYYY is the year of the post, MM is the month of the post, and DD the day of the post, *.md* represents the Markdown file extension. MM and DD should always be two digits (i.e. do not use *2020-1-1-title.md* for the first of January 2020, but *2020-01-01-title.md*). The *short-version-of-title* must not contain spaces (use hyphens), because this name determines the URL of your blog post, i.e. https://mct-master.github.io/category/YYYY/MM/DD/short-version-of-title.html (more on category later). If you named the file properly, this will appear in the Project panel in green color.
    - files with names not aligned with the format described above will not be saved in the repository and associated posts will not be visible in the blog.
    - Atom is able to understand the content of a GitHub repository and in the Project panel files and folders are color coded accordingly:
       - Light gray - local copy identical to the repository
@@ -60,7 +60,7 @@ excerpt: "A short summary, typically copy-pasting the first paragraph of the blo
 - layout: this must be set to `post`
 - title: the title must be between double quotes (i.e. `" "`) and it can contain spaces. This title till be displayed on top of your post page and on the post list. The title can be longer and more articulated than the short version of the title you used to name your markdown file.md. However, it recommended to avoid extremely long titles.
 - date: it should follow exactly this format `YYYY-MM-DD HH:MM:SS Z` (mind the single space between the three fields). `Z` represents the timezone with respect to the GMT. For instance if you are posting from Oslo or Trondheim, use `+0200`. Time and time zone can be omitted.
-- categories: only the following categories are allowed. There is one category for each course or module of the MCT programme, plus a few others. The category will be displayed only on top of the post title in pages including list of posts from different categories (such as the [homepage](https://mct-master.github.io/)). The category will now show elsewhere, but it will determine in which specific list the post will be shown. Using more than one category is possible, they must be separated by space. However, this is not a common practice in the MCT blog. The following is a list of categories allowed in the blog (mind that there is no spacing between words but an hyphen).
+- categories: only the following categories are allowed. There is one category for each course or module of the MCT programme, plus a few others. The category will be displayed only on top of the post title in pages including list of posts from different categories (such as the [homepage](https://mct-master.github.io/)). The category will now show elsewhere, but it will determine in which specific list the post will be shown. Using more than one category is possible, they must be separated by space. However, this is not a common practice in the MCT blog (the associated post will show up on both lists). The following is a list of categories allowed in the posts (mind that there is no spacing between words but an hyphen). In the blog there is a list of associated post for each category (available through the menu on the blog header).
    - `applied-project`
    - `audio-programming`
    - `digital-audio`
@@ -80,18 +80,18 @@ excerpt: "A short summary, typically copy-pasting the first paragraph of the blo
    - `scientific-computing`
    - `sonification`
    - `spatial-audio`
-- author: [Author](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Author's-Page) guide.
-- image:
-- keywords:
-- excerpt:
-the title must be between double quotes (i.e. `" "`) and it can contain spaces. This title till be displayed on top of your post page and on the post list. The title can be longer and more articulated than the short version of the title you used to name your markdown file.md. However, it recommended to avoid extremely long titles.
+- author: this is a list of [Author](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Author's-Page) guide.
+- image: this is a path to the featured image, which will be shown in the post list on the right side of the post excerpt. The featured can be one of the images included in the blog post, but it can also be something else, perhaps a more catchy image more representative of the overall contents. In order to look good in the post list, the featured image must have a landscape orientation (i.e. width bigger than the height). Featured images must be stored in the repository sub-folder /assets/image/ and should be named according to a specific format, have specific extension, and size limit. Guidelines and details are included in the guide [Embedding and Storage of Files](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Embedding-and-Storage-of-Files) which you should read next. If your post has no image you can use the default `/assets/image/2018_08_01_stefanof_mct-master-630.jpg`
+- keywords: it is possible to add a list of comma separated keywords associated to each post. At the moment there is no functionality in the blog associated to keywords, but this may be added in the near future. A single keyword should not contain spaces, therefore use an hyphen for composite keywords, such as *artificial-intelligence*.
+- excerpt: the excerpt is a short paragraph that will show only in the list of posts, such as in the [homepage](https://mct-master.github.io/). The excerpt must be between double quotes (i.e. `" "`) and it can contain spaces and punctuation. The excerpt should be a a short summary of your post, or you can copy the first paragraph of the post. The excerpt should have a length of approximately 100 words to look good in the pages including a list of posts.
+
 
 Comma, double quotes, direction slashed, space, comma separated.
 
 /assets/image/date_username_name_of_file.jpg OR https://drive.google.com/uc?export=view&amp;id=G_DRIVE_FILENAME
 
 
-check previous posts
+check previous posts, search project ATOM, search blog
 
 everything you did so far exist only on local machine
 
@@ -100,7 +100,9 @@ Do not add or delete any volder file, unless what is specified in next guide.
 all these concepts, look at blog posts in browser and the 
 
 
-teletype
+jekyull before committing (posyt, layout, list)
+
+teletype - collaboarative - save draft
 
 workflow
 
