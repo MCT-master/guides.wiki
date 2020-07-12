@@ -6,13 +6,11 @@ This step is necessary only the the first time you use the blog, or when you use
 
 1. Open GitHub Desktop, under Preferences -> Accounts click on Sign In and enter your GitHub.com credentials.
 
-**NOTEALEKSANDER** include here, one of more screenshots for this sub-step **NOTEALEKSANDER**
-
 2. In GitHub Desktop, select File -> Clone Repository... and select MCT-master/mct-master.github.io from the GitHub.com tab (you should find it there if you completed correctly step 0.1 and the Prerequisites). In the same dialog window, select the Local Path (i.e. in which local folder you want to store the a copy of the repository). 
    - Alternatively, you can enter the URL `https://github.com/MCT-master/mct-master.github.io.git`. Another method is to open the [mct-master.github.io repository](https://github.com/MCT-master/mct-master.github.io) in the browser, click on the green button Code, and select Open with GitHub Desktop.
    - Cloning the repository it will take some time. If your computer displays hidden files and folders, you should never manually edit or move the hidden subfolder .git (this contains the history of the repository, and it may have a significant size).
 
-**NOTEALEKSANDER** include here, one of more screenshots for this sub-step **NOTEALEKSANDER**
+**NOTEALEKSANDER** include here, one VIDEO showing step by step how to do Step 0 **NOTEALEKSANDER**
 
 
 ## Step 1 - Adding a new post file
@@ -20,12 +18,8 @@ This step is necessary only the the first time you use the blog, or when you use
 1. Update your local repository by selecting the mct-master.github.io in the Current Repository top-left menu of GitHub Dedktop and then click on the Fetch origin (or select Repository -> Pull).
    - It is a very good practice to update your local repository before you start working on it.
 
-**NOTEALEKSANDER** include here, one of more screenshots for this sub-step **NOTEALEKSANDER**
-
 2. Open the repository in Atom selecting File -> Open... and select the folder `mct-master.github.io` in the dialog window (this should be in the Local Path you selected in step 0.2).
    - Alternatively from GitHub, after selecting the mct-master.github.io in the top-left menu you can click on the Open in Atom button (or select Repository -> Open in Atom).
-
-**NOTEALEKSANDER** include here, one of more screenshots for this sub-step **NOTEALEKSANDER**
 
 3. In the Project panel of Atom, right click on the folder `_post_drafts` and select New File (alternatively left click on folder and select File -> New File). The file must be named `YYYY-MM-DD-short-version-of-title.md` where YYYY is the year of the post, MM is the month of the post, and DD the day of the post, *.md* represents the Markdown file extension. MM and DD should always be two digits (i.e. do not use *2020-1-1-title.md* for the first of January 2020, but *2020-01-01-title.md*). The *short-version-of-title* must not contain spaces (use hyphens), because this name determines the URL of your blog post, i.e. https://mct-master.github.io/category/YYYY/MM/DD/short-version-of-title.html (more on category later). If you named the file properly, this will appear in the Project panel in green color.
    - files with names not aligned with the format described above will not be saved in the repository and associated posts will not be visible in the blog.
@@ -36,8 +30,7 @@ This step is necessary only the the first time you use the blog, or when you use
       - Orange - modified, i.e. repository will be updated when pushing the committed changes
       - Mind that renaming a file is equivalent to delete a file (red but this is not shown in Atom) and adding a new one (green).
 
-
-**NOTEALEKSANDER** include here, one of more screenshots for this sub-step **NOTEALEKSANDER**
+**NOTEALEKSANDER** include here, one VIDEO showing step by step how to do Step 1 **NOTEALEKSANDER**
 
 
 ## Step 2 - Including the frontmatter
@@ -90,7 +83,7 @@ When you are done with the frontmatter, it is recommended that you shave the fil
 
 For a better understanding of the frontmatter, you can explore the contents of Markdown files .md (perhaps the recent ones) in the repository folder `_posts` against the associated contents in the [MCT Blog](https://mct-master.github.io/) both as posts and in the entries in the post list. If you are searching for specific matching contents (text), on the blog you can use the [Search](https://mct-master.github.io/search/) page, and on Atom you can use the Find -> Find in Project functionality.
 
-**NOTEALEKSANDER** include here, one of more screenshots for this sub-step - this can be a screenshot of atom showing the frontmatter in one of your blog posts **NOTEALEKSANDER**
+**NOTEALEKSANDER** include here, one VIDEO showing step by step how to do Step 2 - start creating a new dummy blog post, use the fratured image /assets/image/2018_08_01_stefanof_mct-master-630.jpg in this guide we have not covered yet how to add multimedia files **NOTEALEKSANDER**
 
 ## Step 3 - Developing and previewing the post
 
@@ -107,7 +100,8 @@ For a better understanding of the frontmatter, you can explore the contents of M
 
 3. When you think that you blog post if ready (likely after iterating a few times between steps 3.1 and 3.2) you can check out how it would look like when published in the blog. First of all, you need to move your file.md from the folder `_posts_draft` to the folder `_posts`. You can do this in the Project panel of Atom just by dragging the file across the folders. Then open the command line terminal, and change directory (use the command *cd*) to your local copy of the blog repository. The name of the folder is `mct-master.github.io` and you should find it in the Local Path you specified in Step 0. Then enter the command `bundle exec jekyll serve`, and wait until you get the message *Server running...*. Then open your browser and enter the following address `http://127.0.0.1:4000/`. This will open your local copy of the MCT blog statically generated by Jekyll, where you can check the how preview of your blog post looks like in the post list (if it is a new post, likely it would be the first in the Latest list), the layout of the excerpt and of the featured image, the authors, if the post shows up in the right category, and how the contents in the blog post itself looks like. If you find anything wrong, you can modify the file.md and save it. Jekyll will automatically detect that a file has changed and in a few seconds it will re generate the static blog. Reload the page in your browser and   short while it will regenerate the associated pages does it look when accessing the actual post.
 
-**NOTEALEKSANDER** include here, one of more screenshots for this sub-step - this can be one of your completed blog post, likely the same you used to show the front matter. **NOTEALEKSANDER**
+**NOTEALEKSANDER** include here, one VIDEO showing step by step how to do Step 3 - continue creating a new dummy blog post, put in some contents **NOTEALEKSANDER**
+
 
 ## Step 4 - Publishing the post
 
@@ -117,33 +111,49 @@ For a better understanding of the frontmatter, you can explore the contents of M
 
 3. In the Changes tab on the left you will see a summary of the changes you have done. Remember that these are color coded, where green represents a new file, orange a modified file, and red a deleted file. If you are dealing with text files (such as the file.md associated with a blog post), by selecting the file in the Changes tab, the main window of GitHub Desktop will show you what changes has been done (white background unmodified, red background, deleted, green background added). Carefully review all files that appear in the Changes tab. These should be those that you have created, added, or modified when working on your blog post. If other files appear, which you may had inadvertently changed or created, you must uncheck them.
 
-4. After reviewing the list of changes and selecting only what you want to update in the online blog repository, enter a meaningful name to your commit (in the field Summary) and optionally include a very brief description (these are useful in case we have to roll back the changes). Then clock on the blue button Commit to master. This create another entry in the history timeline of the repository (you can check that in the History tab), but this entry and the new/modified files still only exist on your computer. You will notice that not what the Fetch origin button has changed to Push origin. Click that button to push your changes in the repository and publish your blog post (or select Repository -> Push). It will take a short while until the changes are visible in the [MCT blog](https://mct-master.github.io/), because Jekyll running on the GitHub server has to re-generate the static version of the blog.   
+4. After reviewing the list of changes and selecting only what you want to update in the online blog repository, enter a meaningful name to your commit (in the field Summary) and optionally include a very brief description (these are useful in case we have to roll back the changes). Then clock on the blue button Commit to master. This create another entry in the history timeline of the repository (you can check that in the History tab), but this entry and the new/modified files still only exist on your computer. You will notice that not what the Fetch origin button has changed to Push origin. Click that button to push your changes in the repository and publish your blog post (or select Repository -> Push). It will take a short while until the changes are visible in the [MCT Blog](https://mct-master.github.io/), because Jekyll running on the GitHub server has to re-generate the static version of the blog.   
 
- you are ready to  in the by restoring the latest .  of GitHub Dedktop and then click on the Fetch Origin (or select Repository -> Pull).
+**NOTEALEKSANDER** include here, one VIDEO showing step by step how to do Step 4 - continue publishing the dummy blog post, later in another video we will remove it **NOTEALEKSANDER**
 
-Commit and push 
+## Step 5 - Editing an published post
 
-everything you did so far exist only on local machine
-
-commit, only accidentally changed. check list of commit.
+do not overcommit, lot of changes then commit, do not clutter with many changes. if you find a single typo in the post and you wish to fix is a legitimate change.
 
 
+### skip steps (draft)
+or merging
 
+### Strategies for collaborative blogging
 When to commit
-
-no need branch and merge
-
+Synchronous, asynchronous
+ and collaboration
 teletype - collaboarative - save draft
+branch and merge, may be an overkill
+
+
+### When something goes wrong
+
+A person who makes few mistakes makes little progress. Sooner or later you will make a mistake and you should learn how to roll back time using the infrastructure behind the MCT Blog.
+
+. The **[When Things Goes Wrong](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-When-Things-Goes-Wrong)** provides guidance on how to do this.
+
+Troubleshooting. 
+delete file or remove the commit.
+
 
 Discard a changes
 
 Roll back a change
 
-skip steps (draft)
-
+How to safely remove repo (do not throw all files and commit).
 Remove repo
 
-Edit a post
+
+
+
+
+
+
 
 
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
