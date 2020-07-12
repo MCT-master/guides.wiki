@@ -15,7 +15,7 @@ This step is necessary only the the first time you use the blog, or when you use
 
 ## Step 1 - Adding a new post file
 
-1. Update your local repository by selecting the mct-master.github.io in the Current Repository top-left menu of GitHub Dedktop and then click on the Fetch origin (or select Repository -> Pull).
+1. In GitHub Desktop, update your local repository by selecting the mct-master.github.io in the Current Repository top-left menu of GitHub Dedktop and then click on the Fetch origin (or select Repository -> Pull).
    - It is a very good practice to update your local repository before you start working on it.
 
 2. Open the repository in Atom selecting File -> Open... and select the folder `mct-master.github.io` in the dialog window (this should be in the Local Path you selected in step 0.2).
@@ -117,6 +117,17 @@ For a better understanding of the frontmatter, you can explore the contents of M
 
 ## Step 5 - Editing an published post
 
+1. In GitHub Desktop, update your local repository by selecting the mct-master.github.io in the Current Repository top-left menu of GitHub Dedktop and then click on the Fetch origin (or select Repository -> Pull).
+
+2. In Atom, expand the folder `_posts` in the Project panel, and open the file.md associated to the blog post you want to edit.
+
+3. Implement the required changes and preview them as Step 3. The extent to which you want to check preview depends on how confident you are with the MCT blogging tools and the degree of the changes. If you have to fix a typo you may skip previewing the post. If changing something within the body of the post, checking it out with Markdown preview Enhanced Fixing is usually sufficient. If you are changing anything in the frontmatter or if you are doing find adjustments to the layout (especially to embedded files), you may want to double check the changes building the static blog with Jekyll.
+
+4. After verifying the editing you made, you can commit and push the changes to the repository following the instructions in Step 4.
+
+It is important that you 
+
+ in theps 
 do not overcommit, lot of changes then commit, do not clutter with many changes. if you find a single typo in the post and you wish to fix is a legitimate change.
 
 
