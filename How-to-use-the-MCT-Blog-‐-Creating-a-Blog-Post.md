@@ -42,7 +42,7 @@ This step is necessary only the the first time you use the blog, or when you use
 
 ## Step 2 - Including the frontmatter
 
-The `YYYY-MM-DD-short-version-of-title.md` file you created in Step 1 is nothing more than a plain text file you can edit and save in Atom. The top part of the text file must include the frontmatter. The frontmatter includes important information related to your blog post. This is not visualized in the the markdown preview, but these information are used when the associated webpage and list of blog post are automatically generated. In the frontmatter, you should include all the field as in the following template.
+The `YYYY-MM-DD-short-version-of-title.md` file you created in Step 1 is nothing more than a plain text file you can edit and save in Atom. The top part of the text file must include the frontmatter. The frontmatter includes important information related to your blog post. This is not visualized in the the Markdown preview, but these information are used when the associated webpage and list of blog post are automatically generated. In the frontmatter, you should include all the field as in the following template.
 
 ```markdown
 ---
@@ -58,7 +58,7 @@ excerpt: "A short summary, typically copy-pasting the first paragraph of the blo
 ```
 
 - layout: this must be set to `post`
-- title: this field includes the post title and must be between double quotes (i.e. `" "`) and it can contain spaces. This title till be displayed on top of your post page and on the post list. The title can be longer and more articulated than the short version of the title you used to name your markdown file.md. However, it recommended to avoid extremely long titles.
+- title: this field includes the post title and must be between double quotes (i.e. `" "`) and it can contain spaces. This title till be displayed on top of your post page and on the post list. The title can be longer and more articulated than the short version of the title you used to name your Markdown file.md. However, it recommended to avoid extremely long titles.
 - date: this field indicates the date of the post and it should follow exactly this format `YYYY-MM-DD HH:MM:SS Z` (mind the single space between the three fields). `Z` represents the timezone with respect to the GMT. For instance if you are posting from Oslo or Trondheim, use `+0200`. Time and time zone can be omitted.
 - categories: this field specifies the category to which the post belongs. There is one category for each course or module of the MCT programme, plus a few others. The category will be displayed only on top of the post title in pages including list of posts from different categories (such as the [homepage](https://mct-master.github.io/)). The category will now show elsewhere, but it will determine in which specific list the post will be shown. Using more than one category is possible, they must be separated by space. However, this is not a common practice in the MCT blog (the associated post will show up on both lists). The following is a list of categories allowed in the posts (mind that there is no spacing between words but an hyphen). In the blog there is a list of associated post for each category (available through the menu on the blog header).
    - `applied-project`
@@ -88,13 +88,33 @@ excerpt: "A short summary, typically copy-pasting the first paragraph of the blo
 When you are done with the frontmatter, it is recommended that you shave the file on your computer (at this stage there is no need to commit this change in thee repository, more on this later). Frequent errors in the frontmatter are related to the improper use of spaces, commas, quotes, slashes and hyphens. When compiling the frontmatter you should pay a particular attention. Just an extra comma or a missing space mat determine the improper visualization of your blog post, and figuring out why this is happening may take a lot of time.
 
 
-For a better understanding of the frontmatter, you can explore the contents of markdown files (perhaps the recent ones) in the repository folder *_posts* against the associated contents in the [MCT Blog](https://mct-master.github.io/) both as posts and in the entries in the post list. If you are searching for specific matching contents (text), on the blog you can use the [Search](https://mct-master.github.io/search/) page, and on Atom you can use the Find -> Find in Project functionality.
+For a better understanding of the frontmatter, you can explore the contents of Markdown files .md (perhaps the recent ones) in the repository folder *_posts* against the associated contents in the [MCT Blog](https://mct-master.github.io/) both as posts and in the entries in the post list. If you are searching for specific matching contents (text), on the blog you can use the [Search](https://mct-master.github.io/search/) page, and on Atom you can use the Find -> Find in Project functionality.
 
 **NOTEALEKSANDER** include here, one of more screenshots for this sub-step - this can be a screenshot of atom showing the frontmatter in one of your blog posts **NOTEALEKSANDER**
 
 ## Step 3 - Developing and previewing the post
 
-After the forntmatter markdown
+1. After the frontmatter, the file.md should include the actual contents of the blog post (text and multimedia)in Markdown writing format. This guide is only focused on the overall workflow to produce a blog post. This guide does not explain how to develop and organize the contents of the blog post,. More details on Markdown syntax are in the [Prerequisites](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Prerequisites) guide, while guidelines for embedding multimedia files are included in the guide [Embedding and Storage of Files](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Embedding-and-Storage-of-Files). In addition you can investigate the Markdown of existing blog posts to understand how certain contents are coded.
+
+2. While developing the contents of the blog post you can use the the Markdown Preview Enhanced package of Atom to have a preliminary look at how your post will look like once published. In Atom, ensure that the cursor is on the file.md that you are editing, then select Packages -> Markdown Preview Enhanced -> Toggle Preview. This will open a side window with a live preview of your post (i.e. updated while you type). If you want to visualize that in the browser, save the file (i.e. not a live preview), right click on the preview window and select Open in Browser. Mind that this is a plain preview of the Markdown contents (it will render also the HTML needed to embed certain multimedia files). The previewer is not able to interpret the frontmatter, and it does not know anything about the styles used in the blog. Therefore the following will not be visible:
+   - the header of the blog post, which includes title, author, and date
+   - the footer of the blog, which includes contact information, social media links, and description
+   - the text of the post headings will appear black instead of purple (current blog theme main color)
+   - the text will appear right aligned instead of justified
+   - there may be minor differences in how line break are handled (useful clarification on line break in Markdown available here [here](https://gist.github.com/shaunlebron/746476e6e7a4d698b373))
+
+
+
+
+ the post headings will appear black instead of purple (current blog theme main color)
+ as  footer of the blog, which includes contact information, social media links, and description
+ of the blog post (on 
+
+
+
+
+new line, iframe
+ This guide is not meant to explain how to are  the frontmatter you can ent After the froAfter the forntmatter markdown
 
 example other posts or prerequisites
 
@@ -117,7 +137,7 @@ Commit and push
 front `YYYY-MM-DD-short-version-of-title.md` file you created in Step 1 is nothing more than a plain text file you can edit and save in Atom. The top part of the text file must include the frontmatter. The frontmatter includes important information related to your blog post. This is 
 
 
-
+discard all changes
 
 
 everything you did so far exist only on local machine
