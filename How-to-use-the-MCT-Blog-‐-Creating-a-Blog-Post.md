@@ -125,24 +125,9 @@ For a better understanding of the frontmatter, you can explore the contents of M
 
 4. After verifying the editing you made, you can commit and push the changes to the repository following the instructions in Step 4.
 
-It is important that you 
+You should avoid to commit too many times or too often, as this, on the long term, will affect the sustainability of the blog and it will make the process of eventually rolling back specific changes more difficult. Consolidate all the changes you want to make and file you want to add in a single commit and then push it to the repository (the problem is not the frequency of pushing rather the the commits, as these create an new entry in the repository history). Ideally each new blog post should correspond to a single commit, you should not use the repository as a place to save your incomplete drafts, unless you are collaborating with others on the same blog post. This does not mean that if you find a small typo in your post you should not commit such a small change. However, you are recommended to proof read your posts, and to check as much as possible with the previewing tools before publishing new posts or committing edits to existing posts.
 
- in theps 
-do not overcommit, lot of changes then commit, do not clutter with many changes. if you find a single typo in the post and you wish to fix is a legitimate change.
-
-
-### skip steps (draft)
-or merging
-
-### Strategies for collaborative blogging
-When to commit
-Synchronous, asynchronous
- and collaboration
-teletype - collaboarative - save draft
-branch and merge, may be an overkill
-
-
-### When something goes wrong
+## When something goes wrong
 
 A person who makes few mistakes makes little progress. Sooner or later you will make a mistake and you should learn how to roll back time using the infrastructure behind the MCT Blog.
 
@@ -162,6 +147,18 @@ Remove repo
 
 
 
+
+## Skipping steps
+or merging
+ no overcommit.
+
+
+## Strategies for collaborative blogging
+When to commit
+Synchronous, asynchronous
+ and collaboration
+teletype - collaboarative - save draft
+branch and merge, may be an overkill
 
 
 
