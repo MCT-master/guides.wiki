@@ -109,7 +109,7 @@ For a better understanding of the frontmatter, you can explore the contents of M
 
 1. Everything you did so far, until Step 3, exists only on your computer. When your post is ready and looks good, is time to publish it. Save and close all files you edited in Atom.
 
-2. Open GitHub Desktop and select the mct-master.github.io in the Current Repository top-left menu. Do not click on Fetch origin or Repository -> Pull at this time, this will destroy everything you've done so far (because it will restore your local repository to the latest version available online). 
+2. Open GitHub Desktop and select the mct-master.github.io in the Current Repository top-left menu.
 
 3. In the Changes tab on the left you will see a summary of the changes you have done. Remember that these are color coded, where green represents a new file, orange a modified file, and red a deleted file. If you are dealing with text files (such as the file.md associated with a blog post), by selecting the file in the Changes tab, the main window of GitHub Desktop will show you what changes has been done (white background unmodified, red background, deleted, green background added). Carefully review all files that appear in the Changes tab. These should be those that you have created, added, or modified when working on your blog post. If other files appear, which you may had inadvertently changed or created, you must uncheck them.
 
@@ -133,22 +133,27 @@ You should avoid to commit too many times or too often, as this, on the long ter
 
 ## When something goes wrong
 
-A person who makes few mistakes makes little progress. When something goes wrong (no matter how careful you are, it can be mathematically proven that this will happen) you should learn how to roll back time using the infrastructure behind the MCT Blog (i.e. Git repository).
+A person who makes few mistakes makes little progress. When something goes wrong (no matter how careful you are, it can be mathematically proven that this will happen) you should learn how to roll back time using the infrastructure behind the MCT Blog (i.e. Git repository). To start, a good reading is [Oh Shit, Git!?!](https://ohshitgit.com/), which describes how Git can help you to fix mistakes in several scenarios. The page refers to the command line version of Git, but the same functionalities are available through the GUI of GitHub Desktop.
 
-https://ohshitgit.com/ (not available from the GUI of GitHub Desktop
+   - **Undo changes not yet committed with Atom** - If you have not yet committed your changes you can simply Undo your changes in Atom, even after you saved the files (this will not work if you close Atom after saving the files, and then you open it again). In Atom files containing changes not yet saved are marked with a blue circle next to the file name in the top bar. As described in Step 1.3, Atom is able to understand the content of a GitHub repository and in the Project panel files and folders are color coded accordingly. Therefore you can look for modified files (orange) and Undo the changes, and/or at new files you added (green) and eventually delete them (be careful with green folders as they represent both new folders as well as existing folders containing many files but only one is new). With this approach it is hard to undo and check out files that you may have deleted.  
 
-Not yet committed.
+   - **Undo changes not yet committed with GitHub Desktop** - If you have not yet committed your changes you can open GitHib Desktop, which will show you a summary f the changes in the Changes tab. To undo all changes, simply tick all the changes and then select Branch -> Discard All Changes... . To discard individual changes, simply right click on the change and and select Discard Change... in the pop-up menu. This will undo your changes whatever they are (deleted files will be restored in your local repository, newly created files will be deleted from your local repository, changes to existing files will be rolled back).
 
-Committed but not yet pushed
+   - **Undo changes committed but not yet pushed with GitHub Desktop** - If you have committed your changes but not yet pushed (GitHub Desktop will suggest you to Push origin) you will find an Undo button with the name of your latest commit below the blue button Commit to master. Simply click the Undo button and all the associated changes will re-re appear in the Changes tab. To discard uncommitted changes, refer to the instructions above. If you have committed changes multiple times in your local repository (not yet pushed to the online repository), you can still undo them one at the time starting from the most recent one (using the same Undo button). Since undoing a commit does not discard the changes, this is also a good strategy to merge multiple local commit into a single one before pushing to the online repository.
 
-Pushed
+   - **Undo changes committed and pushed with GitHub Desktop** - Changes pushed to the online repository can be reverted. However this should be a common practice but rather something you do in exceptional circumstances. Before pushing one or more commit, you must be absolutely confident with the changes you did. To undo changes in pushed in the repository, open the History tab in GitHub Desktop, find the commit you want to revert, right click on it and select Revert this Commit in the pop-up menu. Then click on Push origin or select Repository -> Push. Reverting a pushed commit leave some trace in the repository. Indeed the procedure just described creates an additional entry in the history of the repository in which the changes are complementary of those of the reverted commit (everything you added will be removed and viceversa). Indeed to further extend this concept, it will be possible in future to revert the reverting of a pushed commit. However, reverting a commit is not recommended, especially if the commit is not very recent. Indeed other users may had started developing upon the changes you made, and reverting them may create conflict when trying to push their changes (GitHub will guide you in resolving existing conflicts).
 
-Delete a blog post (will still exist, eradicate a bit more complex and out of the scope)
+
+
+
+
+
+
+Delete a blog post (will still exist, eradicate a bit more complex and out of the scope), delete associated files.
+
 delete file or remove the commit.
 
-Discard a changes
 
-Roll back a change
 
 How to safely remove repo (do not throw all files and commit).
 
