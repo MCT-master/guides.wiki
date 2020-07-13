@@ -152,7 +152,7 @@ Roll back a change
 
 How to safely remove repo (do not throw all files and commit).
 
-
+**NOTEALEKSANDER** include here, one VIDEO showing all the described way of rolling back changes (feel free to create a wrong blog post in te repository and then remove it, just for demonstrative purposes), **NOTEALEKSANDER**
 
 ## Strategies for collaborative blogging
 
@@ -166,11 +166,6 @@ When a team is working **asynchronously** (i.e. at different times) on the same 
 ## Skipping steps
 
 When getting familiar with the MCT blogging tools, it is likely that you will start to follow your own workflow for creating and editing blog posts, which may be more practical, and which better aligns with your personal preferences and background. The guidelines in Steps 0 to 5 are not meant to be an absolute must. They are meant to be a straight forward list of steps to get you started with the MCT Blog. However a faster workflow should not come at the expenses of the sustainability of the blog, which means using different naming structures for the files and images, creating files where they are not supposed to be, uploading files exceeding the size limit, flooding the repository with multiple commits that could had been merged. The guidelines stated in this guide and in the [Embedding and Storage of Files](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Embedding-and-Storage-of-Files) guide must be followed at **all times**. Posts on the MCT Blog are often part of the assessment in a course or in a module. Be aware that as described in the guide [Blog Maintenance and Development](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Blog-Maintenance-and-Development), posts and files not compliant with the guidelines are periodically removed (either manually or automatically).
-
-
-
-
-
 
 
 
