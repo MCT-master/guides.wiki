@@ -29,7 +29,7 @@ This step is necessary only the the first time you use the blog, or when you use
       - Dark gray - ignored, i.e. will not be considered when committing changes
       - Green - new, i.e. will be added to the repository when pushing the committed changes
       - Orange - modified, i.e. repository will be updated when pushing the committed changes
-      - Mind that renaming a file is equivalent to delete a file (red but this is not shown in Atom) and adding a new one (green).
+      - Mind that renaming a file is equivalent to delete a file (red but this is not shown in Atom) and adding a new one (green). When deleting a file from an existing folder, the folder will show in orange (modified).
 
 **NOTEALEKSANDER** include here, one VIDEO showing step by step how to do Step 1 **NOTEALEKSANDER**
 
@@ -155,11 +155,12 @@ How to safely remove repo (do not throw all files and commit).
 
 
 ## Strategies for collaborative blogging
-When to commit
-Synchronous, asynchronous
- and collaboration
-teletype - collaboarative - save draft
-branch and merge, may be an overkill
+
+The workflow described in Step 0 to Step 5 is suitable when working individually on a blog post as the sole author or as the author in charge of the post publishing. However, cross-campus teamwork is one of the key aspects of the MCT programme, therefore it is essential that you learn collaborate effectively with people in remote locations to you to produce contents for the MCT Blog.
+
+When a team is working **synchronously** (i.e. at the same time) on the same blog post, the Atom package [Teletype](https://teletype.atom.io/) allows all team members to edit the markdown file at the same time. Obviously this require a prior agreement on who does what. Using teletype is fairly easy, this [video](https://www.youtube.com/watch?v=C_JufDsP2Ng) provides a live demonstration. In this approach, one team member creates the file.md on his local `_posts_draft` folder, and then he/she shares it with others using Teletype. Mind that the file.md will be only on the computer of one team member, which should also be in charge of previewing the post, moving it `_posts` folder finally publishing it.
+
+When a team is working **asynchronously** (i.e. at different times) on the same blog post, we can rely on GitHub to collaborate on a blog post. In this approach, one team member creates the file.md on his local `_posts_draft`, include his share of the contents, then commit and push the changes to the repository. At different times, other team members will pull the repository (this will make the post file appear in their local `_posts_draft` folder), include their share of the contents, then commit and push the changes to the repository. Also this approach requires a prior agreement on who does what, and also a team member in charge of completing the workflow when the post is ready, which includes previewing the post, moving it `_posts` folder finally publishing it. Creating a branch and then merging it is another option (not described here), however this is not an overkill and it is nor recommended when working on a single blog post.
 
 
 ## Skipping steps
