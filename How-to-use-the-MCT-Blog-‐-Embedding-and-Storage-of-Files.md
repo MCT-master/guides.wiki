@@ -76,8 +76,7 @@ Files must be stored in the folders specified in the following guidelines. You s
      image: https://drive.google.com/uc?&id=DRIVE_FILE_ID
      ```
   
-
-- **Embedding audio using HTML** - To embed audio in HTML use the following cod
+- **Embedding audio using HTML** - To embed audio in HTML use the following code
      ```
      <figure align="middle">
        <audio controls>
@@ -87,14 +86,29 @@ Files must be stored in the folders specified in the following guidelines. You s
        <figcaption align="middle">Text Caption</figcaption>
      </figure>
      ```
-     where, *Alternate Text* is the text that will be displayed if the browser does not support the HTML audio tag or if the audio file is not found at the specified address (e.g. wrong or broken link), and *Caption Text* is the caption (optional but recommended) displayed below the audio player. The field *type* must be aligned with the actual audio file format (e.g. *audio/mpeg* for file.mp3 and *audio/wav* for file.wav). As stated above we recommend compressed format for audio embedding. We recommend using the HTML <figure> tag to have a better control on the alignment of the audio player in the post layout and for including the the caption. For more options and attributes (such as volume, autoplay, loop, etc.) check out the documentation of the following HTML [\<audio\>](https://www.w3schools.com/tags/tag_audio.asp) tag.
+     where, *Alternate Text* is the text that will be displayed if the browser does not support the HTML audio tag or if the audio file is not found at the specified address (e.g. wrong or broken link), and *Caption Text* is the caption (optional but recommended) displayed below the audio player. The field *type* must be aligned with the actual audio file format (e.g. *audio/mpeg* for file.mp3 and *audio/wav* for file.wav). As stated above, we recommend compressed format for audio embedding. We recommend using the HTML <figure> tag to have a better control on the alignment of the audio player in the post layout and for including the the caption. For more options and attributes (such as volume, autoplay, loop, etc.) check out the documentation of the following HTML [\<audio\>](https://www.w3schools.com/html/html5_audio.asp) element.
 
+- **Embedding videos using HTML** - To embed videos in HTML use the following code
+   - For videos with size below 100 MB
+     ```
+     <figure align="middle">
+       <video width="auto" height="auto" controls>
+         <source src="https://drive.google.com/uc?&id=DRIVE_FILE_ID" type='video/mp4'>
+         Alternate Text
+       </video>
+       <figcaption>Caption Text</figcaption>
+     </figure>
+     ``
+     where, *Alternate Text* is the text that will be displayed if the browser can not display the specific video or if the video is not found at the specified address (e.g. wrong or broken link) and *Caption Text* is the caption (optional but recommended) displayed below the video. The field *type* must be aligned with the actual video file format (e.g. *video/mp4* for file.mp4). As stated above, we recommend compressed format for audio embedding. We recommend using the HTML <figure> tag to have a better control on the alignment of the audio player in the post layout and for including the the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. For more options and attributes (such as autoplay, loop, etc.) check out the documentation of the following HTML [\<video\>](https://www.w3schools.com/html/html5_video.asp) element.
 
-github
+   - For videos with size above 100 MB
 
-HTML guide
-
-Issue with Iframe
+     ``` 
+     <figure align="middle">
+        <iframe src="https://drive.google.com/file/d/DRIVE_FILE_ID/preview" width="auto" height="auto" frameborder="0"></iframe>
+        <figcaption>Caption Text</figcaption>
+     </figure>
+     where, *Caption Text* is the caption (optional but recommended) displayed below the video. We recommend using the HTML <figure> tag to have a better control on the alignment of the audio player in the post layout and for including the the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. However this time these are related to *iframe* rather than to the video. Therefore, if left to autothe For more options and attributes (such as autoplay, loop, etc.) check out the documentation of the following HTML [\<iframe\>](https://www.w3schools.com/html/html_iframe.asp) element.
 
 
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
