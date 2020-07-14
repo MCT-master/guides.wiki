@@ -13,7 +13,7 @@ Therefore, do not use any of your personal cloud storage services or open hostin
 
 ### File Naming
 
-All files that you upload in the GitHub repository or in the MCT Shard Drive for embedding in a blog post must be names according to the following format `YYYY_MM_DD_username_filename.extension`where *YYYY* is the year of the associate blog post, *MM* is the month of the associate blog post, *DD* is the day of the associate blog post, *username* is your UiO username, *filename* described the contents of the file, and *.extension* is the extension associated with the file type (e.g. .jpg, .mp4, .mp3, etc.). *MM* and *DD* should always be two digits (i.e. do not use *2020_1_1_username_filename.extension* for the first of January 2020, but *2020_01_01_username_filename.extension*). It is possible that files are associated or embedded in more than one blog post, in that case the date should be related to the oldest blog post (i.e. where you embedded or lined the files first).
+All files that you upload in the GitHub repository or in the MCT Shard Drive for embedding in a blog post must be names according to the following format `YYYY_MM_DD_username_filename.extension`where *YYYY* is the year of the associate blog post, *MM* is the month of the associate blog post, *DD* is the day of the associate blog post, *username* is your UiO username, *filename* described the contents of the file, and *.extension* is the extension associated with the file type (e.g. .jpg, .mp4, .mp3, etc.). *MM* and *DD* should always be two digits (i.e. do not use *2020_1_1_username_filename.extension* for the first of January 2020, but *2020_01_01_username_filename.extension*). Spaces or special characters are not allowed in the file names. It is possible that files are associated or embedded in more than one blog post, in that case the date should be related to the oldest blog post (i.e. where you embedded or lined the files first).
 
 ### File Storage
 
@@ -21,35 +21,21 @@ Files must be stored in the folders specified in the following guidelines. You s
 
 - **Images below 300 KB** - Images below 300 KB can be stored in the sub-folder of the GitHub repository `/assets/image/` . Only the following file extensions are allowed: *.jpg*, *.jpeg*, *.svg*, *.webp* and *.png*. After copying the image to the folder you have to commit and push the changes to the online repository. It is recommended that you do this when the together with your post, when this is ready for publication. Most, if not all, images for your blog post should be within the 300 KB limit. Images for the web are usually optimized to be small in size, allowing fast page loading and requiring less data to be transmitted. We recommend using *.jpg* for most images, since you can reduce the file size by both resizing the image and by changing the [quality](https://docs.gimp.org/en/gimp-tutorial-quickie-jpeg.html) parameter. It is very important that you optimize the size of the features image you select for your blog post (ideally not more than 100 KB). Pictures taken with your mobile phone or digital cameras must be significantly resized (original size likely to be of several MB). There is no reason to embed an image of several megapixels when most screens has way less than one megapixel to display an image. To resize and compress images you can use [GIMP](https://www.gimp.org/downloads/).
 
-- **Images above 300 KB** - Sometime you may want to share in your blog post high resolution images. These con be of any size and any extension. You can make large images available for download (recommended), or embed with an **iframe** allowing users to zoom in and see the details of the image. Images exceeding 300 KB must be stored in `MCT Shared Drive/MCT Blog/assets/image/'. You can upload files in the MCT Shared Drive using your browser after logging in to the [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuite/). After uploading the file, you need to make it publicly accessible through their link. To do this, right click on the file, select *Get shareable link*, set change *Restricted* to *Anyone with the link* (the permission on the right should stay to *Viewer*). You can do this for multiple file at once by selecting more files and right clicking on one of them.
+- **Images above 300 KB** - Sometime you may want to share in your blog post high resolution images. These con be of any size and any extension. You can make large images available for download (recommended), or embed with an **iframe** allowing users to zoom in and see the details of the image. Images exceeding 300 KB must be stored in `MCT Shared Drive/MCT Blog/assets/image/'. You can upload files in the MCT Shared Drive using your browser after logging in to the [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuite/). After uploading the file, you need to make it publicly accessible through their link. To do this, right click on the file, select *Get shareable link* and change *Restricted* to *Anyone with the link* (the permission on the right should stay to *Viewer*). You can do this for multiple files at once by selecting more files and right clicking on one of them.
 
-- **Audio, Video and Documents** - 
+- **Audio, Video and Documents** - Audio, video and document files should be stored in the respective sub-folders of `MCT Shared Drive/MCT Blog/assets/`. If you think that your file does not belong to any of these categories, use the folder *other*. When uploading 
+
+After uploading the file, you need to make it publicly accessible through their link. To do this, right click on the file, select *Get shareable link* and change *Restricted* to *Anyone with the link* (the permission on the right should stay to *Viewer*). You can do this for multiple files at once by selecting more files and right clicking on one of them.
 
 embedded strsaming, compress
 
-folder other
 
-SIZE, COMPRESS
-
-300 kb already large
-
-type of files, extensions.
-
+- **Code** - Audio, video
 cose is an exception
-
-
-COMPRESS
-#### Source Code
 zip o folder
-
-
 Do not add or delete any volder file, unless what is specified in next guide.
-
 code that runs on web
 
-pictures mobile phone.
-
-reduce size
 
 
 ## Embedding Multimedia Files
@@ -57,14 +43,9 @@ reduce size
 ### download
 github
 
-
-
 Image helper
 
-
-
 /assets/image/date_username_name_of_file.jpg OR https://drive.google.com/uc?export=view&amp;id=G_DRIVE_FILENAME
-
 
 HTML guide
 
@@ -73,7 +54,7 @@ Issue with Iframe
 https://www.w3schools.com/TAGS/default.ASP
 
 
-renaming of files and re linking
+renaming of files and re linking - gdrive is ok
 
 
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
