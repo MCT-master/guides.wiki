@@ -21,7 +21,7 @@ Files must be stored in the folders specified in the following guidelines. You s
 
 - **Images below 300 KB** - Images below 300 KB can be stored in the sub-folder of the GitHub repository `/assets/image/` . Only the following file extensions are allowed: *.jpg*, *.jpeg*, *.svg*, *.webp* and *.png*. After copying the image to the folder you have to commit and push the changes to the online repository. It is recommended that you do this when the together with your post, when this is ready for publication. Most, if not all, images for your blog post should be within the 300 KB limit. Images for the web are usually optimized to be small in size, allowing fast page loading and requiring less data to be transmitted. We recommend using *.jpg* for most images, since you can reduce the file size by both resizing the image and by changing the [quality](https://docs.gimp.org/en/gimp-tutorial-quickie-jpeg.html) parameter. It is very important that you optimize the size of the features image you select for your blog post (ideally not more than 100 KB). Pictures taken with your mobile phone or digital cameras must be significantly resized (original size likely to be of several MB). There is no reason to embed an image of several megapixels when most screens has way less than one megapixel to display an image. To resize and compress images you can use [GIMP](https://www.gimp.org/downloads/).
 
-- **Images above 300 KB** - Sometime you may want to share in your blog post high resolution images. These con be of any size and any extension. You can make large images available for download (recommended), or embed with an **iframe** allowing users to zoom in and see the details of the image. Images exceeding 300 KB must be stored in `MCT Shared Drive/MCT Blog/assets/image/'. You can upload files in the MCT Shared Drive using your browser after logging in to the [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuite/). After uploading the file, you need to make it publicly accessible through their link. To do this, right click on the file, select *Get shareable link* and change *Restricted* to *Anyone with the link* (the permission on the right should stay to *Viewer*). You can do this for multiple files at once by selecting more files and right clicking on one of them.
+- **Images above 300 KB** - Sometime you may want to share in your blog post high resolution images. These can be of any size and any extension. You can make large images available for download (recommended), or embed with an **iframe** allowing users to zoom in and see the details of the image. An exception to this rule are GIF images, which are usually large in file size but suitable for embedding. Images exceeding 300 KB must be stored in `MCT Shared Drive/MCT Blog/assets/image/'. You can upload files in the MCT Shared Drive using your browser after logging in to the [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuite/). After uploading the file, you need to make it publicly accessible through their link. To do this, right click on the file, select *Get shareable link* and change *Restricted* to *Anyone with the link* (the permission on the right should stay to *Viewer*). You can do this for multiple files at once by selecting more files and right clicking on one of them.
 
 - **Audio, Videos and Documents** - Audio, video and document files should be stored in the respective sub-folders of `MCT Shared Drive/MCT Blog/assets/`. If you think that your file does not belong to any of these categories, use the folder *other*. When uploading multimedia files always keep in mind that you should use compressed formats (such as .mp3 for audio and .mp4 for video) if you plan to embed and stream those files though the blog. You can still achieve good audio and video quality adjusting the compression settings. Instead you can use uncompressed formats (large files) for audio and video contents only available for download through the blog. After uploading the file, you need to make it publicly accessible through their link. To do this, right click on the file, select *Get shareable link* and change *Restricted* to *Anyone with the link* (the permission on the right should stay to *Viewer*). You can do this for multiple files at once by selecting more files and right clicking on one of them.
 
@@ -30,7 +30,7 @@ Files must be stored in the folders specified in the following guidelines. You s
 
 ## Embedding Multimedia Files
 
-- **Understanding the DRIVE_FILE_ID** In order to embed or link files stored in the MCT Shared Drive you need get the `DRIVE_FILE_ID` of the file that you uploaded. To do this, right click on the file in the MCT Shared Drive, select *Get shareable link*. The `DRIVE_FILE_ID` is the long alpha-numeric string between `https://drive.google.com/file/d/` and `/view?usp=sharing`. Mind that the string may contain also hyphens. The `DRIVE_FILE_ID` must be used in the code snippets provided below. The sharable link you get from in the MCT Shared Drive is not suitable for embedding the file nor for creating direct download links.
+- **Understanding the DRIVE_FILE_ID** In order to embed or link files stored in the MCT Shared Drive you need get the `DRIVE_FILE_ID` of the file that you uploaded. To do this, right click on the file in the MCT Shared Drive, select *Get shareable link*. The `DRIVE_FILE_ID` is the long alpha-numeric string between `https://drive.google.com/file/d/` and `/view?usp=sharing`. Mind that the string may contain also hyphens. The `DRIVE_FILE_ID` must be used in the code snippets provided below. The sharable link you get from in the MCT Shared Drive is not suitable for embedding the file nor for creating direct download links. The `DRIVE_FILE_ID` of a specific file in the MCT Shared Drive will never change even if you rename it or if you move it to a different folder, i.e. you do not have to update the Markdown or HTML code of your blog post. This is not valid for files stored in the GitHub repository. If these are renamed or moved, you must update the link in the the Markdown or HTML code of your blog post.
 
 - **Direct Download** - To create a direct download link for a file stored in the MCT Shared Drive use the following Markdown code  
    ```  
@@ -38,6 +38,25 @@ Files must be stored in the folders specified in the following guidelines. You s
    ```
    where *download link text* is the text of your hyperlink.
 
+- **Embedding images using Markdown** - To embed an image in Markdown create use the following Markdown code
+   - For images stored in the GitHub repository
+     ```  
+     ![Alternate Text](/assets/image/YYYY_MMDD_username_filename.jpg "Image Title")
+     ```
+   - For images stored in the MCT Shared Drive repository
+     ```  
+     ![Alternate Text](https://drive.google.com/uc?&id=DRIVE_FILE_ID "Image Title")
+     ```
+     where, *Alternate Text* is the text that will be displayed if the browser can not display the specific image or if the media is not found at the specified address (e.g. wrong or broken link), and *Image Titile* is the title what will be displayed next to the mouse pointer when hovering over the image.
+  
+
+Festured Image
+GIFFF
+blah
+![Alt text](image URL "optional title")
+ where *download link text* is the text of your hyperlink.
+
+- **Embedding images stored in the GitHub repository using Markdown** -
 
 When sharing code through the blog it may not be possible to comply with all the guidelines stated above. In particular, you may have more t
 
