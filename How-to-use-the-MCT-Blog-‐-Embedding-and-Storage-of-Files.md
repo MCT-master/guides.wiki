@@ -36,7 +36,7 @@ Files must be stored in the folders specified in the following guidelines. You s
    ```  
    [download link text](https://drive.google.com/uc?export=download&id=DRIVE_FILE_ID)
    ```
-   where *download link text* is the text of your hyperlink.
+   where *download link text* is the text of the hyperlink.
 
 - **Embedding images using Markdown** - To embed an image in Markdown use the following code
    - For images stored in the GitHub repository
@@ -47,7 +47,7 @@ Files must be stored in the folders specified in the following guidelines. You s
      ```  
      ![Alternate Text](https://drive.google.com/uc?&id=DRIVE_FILE_ID "Image Title")
      ```
-     where, *Alternate Text* is the text that will be displayed if the browser can not display the specific image or if the image is not found at the specified address (e.g. wrong or broken link), and *Image Title* is the title (optional) that will be displayed next to the pointer when hovering over the image.
+     where, *Alternate Text* is the text that will be displayed if the browser can not display the specific image or if the image is not found at the specified address (e.g. wrong or broken link), and *Image Title* is the title (optional) that will be displayed next to the pointer when hovering over the image. When visualizing the post using Markdown Preview Enhanced, you can right click on the post and use the Image Helper to further simplify this process (do not use the image upload option as these will be uploaded elsewhere and not in the GitHub repository or in the MCT Shared Drive).
 
 - **Embedding images using HTML** - Embedding an image using HTML allows you to have a better control on the image size, layout, and you can add a caption as well. To embed an image in HTML create use the following code
    - For images stored in the GitHub repository
@@ -77,34 +77,24 @@ Files must be stored in the folders specified in the following guidelines. You s
      ```
   
 
-Festured Image
-blah
-![Alt text](image URL "optional title")
- where *download link text* is the text of your hyperlink.
+- **Embedding audio using HTML** - To embed audio in HTML use the following cod
+     ```
+     <figure align="middle">
+       <audio controls>
+         <source src="https://drive.google.com/uc?&id=DRIVE_FILE_ID" type="audio/mpeg">
+         Alternate Text
+       </audio>
+       <figcaption align="middle">Text Caption</figcaption>
+     </figure>
+     ```
+     where, *Alternate Text* is the text that will be displayed if the browser does not support the HTML audio tag or if the audio file is not found at the specified address (e.g. wrong or broken link), and *Caption Text* is the caption (optional but recommended) displayed below the audio player. The field *type* must be aligned with the actual audio file format (e.g. *audio/mpeg* for file.mp3 and *audio/wav* for file.wav). As stated above we recommend compressed format for audio embedding. We recommend using the HTML <figure> tag to have a better control on the alignment of the audio player in the post layout and for including the the caption. For more options and attributes (such as volume, autoplay, loop, etc.) check out the documentation of the following HTML [\<audio\>](https://www.w3schools.com/tags/tag_audio.asp) tag.
 
-- **Embedding images stored in the GitHub repository using Markdown** -
 
-When sharing code through the blog it may not be possible to comply with all the guidelines stated above. In particular, you may have more t
-
-https://drive.google.com/uc?export=download&id=1EmnL2yp-UE2e9iCQe8S1H187LZQDF39l
-
-https://drive.google.com/file/d/1EmnL2yp-UE2e9iCQe8S1H187LZQDF39l/view?usp=sharing
-
-### download
 github
-
-Image helper
-
-/assets/image/date_username_name_of_file.jpg OR https://drive.google.com/uc?export=view&amp;id=G_DRIVE_FILENAME
 
 HTML guide
 
 Issue with Iframe
-
-https://www.w3schools.com/TAGS/default.ASP
-
-
-renaming of files and re linking - gdrive is ok
 
 
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
