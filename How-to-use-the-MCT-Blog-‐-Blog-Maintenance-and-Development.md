@@ -36,4 +36,8 @@ https://www.zyxware.com/articles/2659/find-and-delete-files-greater-than-a-given
 
 https://superuser.com/questions/644272/how-do-i-delete-all-files-smaller-than-a-certain-size-in-all-subfolders
 
+Suggestions
+If you have any suggestion, request, or find major bugs, you can open an issue in the blog repository https://github.com/MCT-master/mct-master.github.io/issues and start working collaboratively on it (the code is open). When working on the code determining blog functionalities and layout, you should verify the modifications generating a local copy using Jekyll (do not push changes unless tested).
+
+
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
