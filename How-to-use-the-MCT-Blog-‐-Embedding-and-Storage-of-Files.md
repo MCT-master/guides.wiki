@@ -38,7 +38,18 @@ Files must be stored in the folders specified in the following guidelines. You s
    ```
    where *download link text* is the text of your hyperlink.
 
-- **Embedding images using Markdown** - To embed an image in Markdown create use the following Markdown code
+- **Embedding images using Markdown** - To embed an image in Markdown use the following code
+   - For images stored in the GitHub repository
+     ```  
+     ![Alternate Text](/assets/image/YYYY_MMDD_username_filename.jpg "Image Title")
+     ```
+   - For images stored in the MCT Shared Drive repository
+     ```  
+     ![Alternate Text](https://drive.google.com/uc?&id=DRIVE_FILE_ID "Image Title")
+     ```
+     where, *Alternate Text* is the text that will be displayed if the browser can not display the specific image or if the media is not found at the specified address (e.g. wrong or broken link), and *Image Title* is the title (optional) that will be displayed next to the pointer when hovering over the image.
+
+- **Embedding images using HTML** - To embed an image in HTML create use the following code
    - For images stored in the GitHub repository
      ```  
      ![Alternate Text](/assets/image/YYYY_MMDD_username_filename.jpg "Image Title")
@@ -48,10 +59,19 @@ Files must be stored in the folders specified in the following guidelines. You s
      ![Alternate Text](https://drive.google.com/uc?&id=DRIVE_FILE_ID "Image Title")
      ```
      where, *Alternate Text* is the text that will be displayed if the browser can not display the specific image or if the media is not found at the specified address (e.g. wrong or broken link), and *Image Titile* is the title what will be displayed next to the mouse pointer when hovering over the image.
+
+- **Featured image in the frontmatter** - Featured images must be small enough in size to be stored in the GitHub repository. Featured images stored in MCT Shared Drive take significantly longer to load (use this only for testing purposes - if needed - during the development phase of your blog post). For the features image in the frontmatter of a blog post use the following code
+   - For images stored in the GitHub repository
+     ```  
+     image: /assets/image/YYYY_MMDD_username_filename.jpg
+     ```
+   - For images stored in the MCT Shared Drive repository (only for temporary testing purposes)
+     ```  
+     image: https://drive.google.com/uc?&id=DRIVE_FILE_ID
+     ```
   
 
 Festured Image
-GIFFF
 blah
 ![Alt text](image URL "optional title")
  where *download link text* is the text of your hyperlink.
