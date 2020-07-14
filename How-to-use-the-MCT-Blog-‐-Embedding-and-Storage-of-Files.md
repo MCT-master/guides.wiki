@@ -30,6 +30,21 @@ Files must be stored in the folders specified in the following guidelines. You s
 
 ## Embedding Multimedia Files
 
+- **Understanding the DRIVE_FILE_ID** In order to embed or link files stored in the MCT Shared Drive you need get the `DRIVE_FILE_ID` of the file that you uploaded. To do this, right click on the file in the MCT Shared Drive, select *Get shareable link*. The `DRIVE_FILE_ID` is the long alpha-numeric string between `https://drive.google.com/file/d/` and `/view?usp=sharing`. Mind that the string may contain also hyphens. The `DRIVE_FILE_ID` must be used in the code snippets provided below. The sharable link you get from in the MCT Shared Drive is not suitable for embedding the file nor for creating direct download links.
+
+- **Direct Download** - To create a direct download link for a file stored in the MCT Shared Drive use the following Markdown code  
+   ```  
+   [download link text](https://drive.google.com/uc?export=download&id=DRIVE_FILE_ID)
+   ```
+   where *download link text* is the text of your hyperlink.
+
+
+When sharing code through the blog it may not be possible to comply with all the guidelines stated above. In particular, you may have more t
+
+https://drive.google.com/uc?export=download&id=1EmnL2yp-UE2e9iCQe8S1H187LZQDF39l
+
+https://drive.google.com/file/d/1EmnL2yp-UE2e9iCQe8S1H187LZQDF39l/view?usp=sharing
+
 ### download
 github
 
