@@ -25,13 +25,7 @@ Files must be stored in the folders specified in the following guidelines. You s
 
 - **Audio, Videos and Documents** - Audio, video and document files should be stored in the respective sub-folders of `MCT Shared Drive/MCT Blog/assets/`. If you think that your file does not belong to any of these categories, use the folder *other*. When uploading multimedia files always keep in mind that you should use compressed formats (such as .mp3 for audio and .mp4 for video) if you plan to embed and stream those files though the blog. You can still achieve good audio and video quality adjusting the compression settings. Instead you can use uncompressed formats (large files) for audio and video contents only available for download through the blog. After uploading the file, you need to make it publicly accessible through their link. To do this, right click on the file, select *Get shareable link* and change *Restricted* to *Anyone with the link* (the permission on the right should stay to *Viewer*). You can do this for multiple files at once by selecting more files and right clicking on one of them.
 
-
-- **Code** - Audio, video
-cose is an exception
-zip o folder
-Do not add or delete any volder file, unless what is specified in next guide.
-code that runs on web
-
+- **Code** - When sharing code through the blog it may not be possible to comply with all the guidelines stated above. In particular, you may have more than one file as part of a program, and following the naming format detailed above may be very impractical. Instead, you should keep all your source files in a folder named `YYYY_MM_DD_username_foldername`. If you want to make your code available for download through the blog, zip the folder, and store the resulting file `YYYY_MM_DD_username_foldername.zip` in `MCT Shared Drive/MCT Blog/assets/code/`. After, you need to make it publicly accessible through their link by selecting *Get shareable link* and change *Restricted* to *Anyone with the link* (the permission on the right should stay to *Viewer*). Instead, if your code can be executed within the browser (such as a JavaScript program you wish to embed in your post using some HTML coding), do not compress the folder, but copy it in /assets/code/ of the GitHub repository (and remember to commit and push the changes). If you need to access or link this code externally (i.e. outside the blog) you can add your folder and file name to the following URL `https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/code/`.
 
 
 ## Embedding Multimedia Files
