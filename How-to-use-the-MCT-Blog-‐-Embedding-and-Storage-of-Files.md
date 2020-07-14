@@ -47,18 +47,24 @@ Files must be stored in the folders specified in the following guidelines. You s
      ```  
      ![Alternate Text](https://drive.google.com/uc?&id=DRIVE_FILE_ID "Image Title")
      ```
-     where, *Alternate Text* is the text that will be displayed if the browser can not display the specific image or if the media is not found at the specified address (e.g. wrong or broken link), and *Image Title* is the title (optional) that will be displayed next to the pointer when hovering over the image.
+     where, *Alternate Text* is the text that will be displayed if the browser can not display the specific image or if the image is not found at the specified address (e.g. wrong or broken link), and *Image Title* is the title (optional) that will be displayed next to the pointer when hovering over the image.
 
-- **Embedding images using HTML** - To embed an image in HTML create use the following code
+- **Embedding images using HTML** - Embedding an image using HTML allows you to have a better control on the image size, layout, and you can add a caption as well. To embed an image in HTML create use the following code
    - For images stored in the GitHub repository
      ```  
-     ![Alternate Text](/assets/image/YYYY_MMDD_username_filename.jpg "Image Title")
+     <figure align="middle">
+        <img src="assets/image/YYYY_MMDD_username_filename.jpg" alt="Alternate Text" title="Image Title" width="auto" height="auto" />
+        <figcaption align="middle">Caption Text</figcaption>
+     </figure>
      ```
    - For images stored in the MCT Shared Drive repository
      ```  
-     ![Alternate Text](https://drive.google.com/uc?&id=DRIVE_FILE_ID "Image Title")
+     <figure align="middle">
+        <img src="https://drive.google.com/uc?&id=DRIVE_FILE_ID" alt="Alternate Text" title="Image Title" width="auto" height="auto" />
+        <figcaption align="middle">Caption Text</figcaption>
+     </figure>
      ```
-     where, *Alternate Text* is the text that will be displayed if the browser can not display the specific image or if the media is not found at the specified address (e.g. wrong or broken link), and *Image Titile* is the title what will be displayed next to the mouse pointer when hovering over the image.
+     where, *Alternate Text* is the text that will be displayed if the browser can not display the specific image or if the image is not found at the specified address (e.g. wrong or broken link), *Image Title* is the title (optional) that will be displayed next to the pointer when hovering over the image, and *Caption Text* is the caption (optional but recommended) displayed below the image. The two fields *align* can be used to specify the alignment of the figure and of the caption (right, left, middle). *width* and *height* fields allows for detailed control of the image size. In general, it is sufficient to specify either the width or the height (you can obit the other, usually is more convenient to work with the width), the other dimension will be inherited by preserving the proportion of the image. If set to *auto* the image will be sized to occupy as much space as possible, usually the entire width of the text column, and the image will be dynamically resized when increasing-decreasing the size of the browser window (this will change the width of the text column). If set to a *percentage* (e.g. *50%*), the image will be sized to occupy exactly the specified percentage of the text column and also in this case it will be dynamically resized when increasing-decreasing the size of the browser window. Finally, if set to a specific *number*, you specify the exact size of the image in pixels (not dynamically resized). For more information, check out the documentation of the following HTML tags: [<img>](https://www.w3schools.com/tags/tag_img.asp), [<figure>](https://www.w3schools.com/tags/tag_figure.asp), and [<figcaption>](https://www.w3schools.com/tags/tag_figcaption.asp).
 
 - **Featured image in the frontmatter** - Featured images must be small enough in size to be stored in the GitHub repository. Featured images stored in MCT Shared Drive take significantly longer to load (use this only for testing purposes - if needed - during the development phase of your blog post). For the features image in the frontmatter of a blog post use the following code
    - For images stored in the GitHub repository
