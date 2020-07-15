@@ -2,7 +2,7 @@
 
 ## Create your own page
 
-If you open any post on the MCT Blog you will notice that is possible to click on most author's name. This will lead you to a page that includes all works produced by the specific author. It is possible to access the same page clicking on the name listed in the [people](https://mct-master.github.io/about/) page, which are organized by intake and by affiliated institution. The author pages are static and can be accessed by a unique URL. You can use your author's page as your personal MCT portfolio (they will not be deleted after graduation).
+If you open any post on the MCT Blog you will notice that is possible to click on most author's name. This will lead you to a page that includes all works produced by the specific author. It is possible to access the same page clicking on the name listed in the [About](https://mct-master.github.io/about/) page, which are organized by intake and by affiliated institution. The author pages are static and can be accessed by a unique URL. You can use your author's page as your personal MCT portfolio (they will not be deleted after graduation).
 
 We integrated in the MCT Blog code that identifies unique authors and consolidate the work they produced in a list of posts (accessible via hyperlink). However, the author page will not appear automatically as soon as you create a post with your name. The author page has to be created manually following these steps.
 
@@ -10,22 +10,22 @@ We integrated in the MCT Blog code that identifies unique authors and consolidat
 
 2. In the Project panel right click on the folder `_authors` and select New File. The file should be named as your first name followed by your last name .md (no spaces, no hyphens, no capital letters) such as `firstnamelastname.md`. This will generate your author page at the address `https://mct-master.github.io/authors/firstnamelastname.html`.
 
-3. Add the following text to the file
+3. Add the following text to the file you just created
    ```
    ---
-   name: FirstName LastName
+   name: Firstname Lastname
    ---
    ```
-   In the repository there is a folder named _authors. This contains an .md file for each author. If you change the name of that file, the resulting URL of author page will change (i.e. changing guysion.md to sionguy.md will generate a URL ending with sionguy.html).
-Inside the .md there is only one field “name: FirstName LastName”. The list of works of an author includes all the blog posts in which one of the names listed in the field “author: ” matches with the field “FirstName LastName”. It is very important that the list of authors is comma separated (do not use “&” or “and” for the last author). For this to work, it is also very important to be consistent with your author name. In all existing posts, your name authors have been aligned to FirstName LastName (abbreviations, middle names, initials, first name only have been removed). You are advised to be consistent in future posts if you want this to work.
+   The list of works included in the author page you are creating will only include published blog posts in which one of the author exactly matches `Firstname Lastname` (case sensitive). Therefore you should be very consistent with your author name in all your blog posts. Do not use abbreviations, first or last name only, do not swap the order of first and last name, do not include middle names, make sure the first letter is Capital and the rest are small. Also, when posts have multiple authors, make sure that the names are separated by comma such as `Firstname1 Lastname1, Firstname2 Lastname2, Firstname3 Lastname3`. Do not use "&" or "and" to separate the last author in the list. For simplicity, we recommend using only two words for author's names (one word for the first and one word for the last). However if you think that this is not sufficiently representative of your own name, you can use three or more separated words.
 
-4. 
+5. Edit the `about.md` file in the root folder of the repository, find your name and add to it an hyperlink to it using the following Markdown code
+   ```
+   [Firstname Lastname](/authors/firstnamelastname.html)
+   ``` 
 
+4. Generate a local copy of the MCT blog statically generated using Jekyll (following Step 3.3 of [this](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Creating-a-Blog-Post) guide) and verify that your author page opens correctly when clicking on your name on a published blog post (right below the title), and also when clicking on your name in the About page. Since this is a local copy of the blog, the author page will show at `http://127.0.0.1:4000/authors/firstnamelastname.html` instead of `https://mct-master.github.io/authors/firstnamelastname.html`.
 
- 
-
-
- 
+5. Commit and push the changes to the MCT Blog online repository. 
 
 
 ## Customize your own page
