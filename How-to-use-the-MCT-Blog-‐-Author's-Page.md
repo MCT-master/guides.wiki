@@ -32,4 +32,7 @@ We integrated in the MCT Blog code that identifies unique authors and consolidat
 
 You can customize your author page by editing the `firstnamelastname.md` you created in the `_authors` folder. You can add anything below the “---” such as text and multimedia, as you do in any other blog post. Anything you add (your personal profile, a bio, a picture, links to external sites, etc.) will show between the page title (i.e. your name) and the list of hyperlinks to your posts. For more details on editing the page and adding embedding multimedia files you can refer to guides [Creating a Blog Post](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Creating-a-Blog-Post) and [Embedding and Storage of Files](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Embedding-and-Storage-of-Files). In case there is a post that you do not want to show in the list, modify your name in the post to not match the one in the `firstnamelastname.md` (e.g. use initial only for first name, or put a hyphen between first and last name), or volunteer to develop, test and integrate some code to create an exclusion list in the author's page.
 
+         
+NOTEALEKSANDER include here one VIDEO showing the entire workflow - you can think about deleting your page from your local copy of the blog, and going through the entire process NOTEALEKSANDER
+
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
