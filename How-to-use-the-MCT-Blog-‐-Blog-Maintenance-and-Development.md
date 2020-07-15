@@ -10,38 +10,25 @@ All configuration options of the MCT Blog are specified in the _config.yml file 
 
 The current version of minima used in GitHub Pages is 2.5.1 which source code is available [here](https://github.com/jekyll/minima/releases/tag/v2.5.1). The source code is automatically imported when building the blog using Jekyll (both locally and on GitHub pages servers), there is no need to download it or include it anywhere. However, at times it may be useful to inspect the source code of the theme (especially the contents of the `_sass` folder) in order to understand how to better implement certain changes or improvements. 
 
+### Maintenance
+The following maintenance tasks should be performed every quarter:
+* delete outdated drafts in the folder `_posts_draft`
+* find or delete large files in the folder /assets/images (automated script)
+* find for files not properly named or not placed in the right folder of both GitHub repository and MCT Shared Drive (ask author to implement changes when needed)
+* find and delete inappropriate files (if the file is particularly large notify the administrator because the file must be [removed from the repository's history](https://docs.github.com/en/github/managing-large-files/removing-files-from-a-repositorys-history)) 
+* check consistency of all latest post from the last quarter (inspect from the blog homepage, ensure that all posts have date, title, authors, excerpt, and a reasonably sized featured image )
+* once a year reduce the repository overall size by removing files larger than 500 KB from the history (must be done by the administrator using [git filter-branch](https://docs.gitlab.com/ee/user/project/repository/reducing_the_repo_size_using_git.html))
 
-file size, wrong name, wrong posts, drafts, etc....
+The various `.gitignore` files in the various folders of the repository should help in preventing that files or files not properly named are committed and pushed in the repository.
 
 
+### Development
 
-experiment fork
+Fixing bugs, improving existing features or adding new ones are activities continuously carried out by users of the MCT Blog. If you find anything wrong or if you have suggestions, [open an issue](https://github.com/MCT-master/mct-master.github.io/issues) in the blog repository and include appropriate labels. If you open an issue, you should also take the lead or contribute towards resolving it.
 
+When modifying the blog source code, you should always carry out extensive testing on your local copy built with Jekyll before pushing the changes to the online repository. Major modifications to the blog theme, layout, organizations, must always be approved by the community of users.
 
-
-
-
-.gitignore
-
-Open an issue, take the lead in solving it.
-https://github.com/MCT-master/mct-master.github.io/issues
-
-(workflow with branch the repo and then merge??)
-https://www.youtube.com/watch?v=s0qk9qutycg
-https://learn-the-web.algonquindesign.ca/topics/branching-github-flow/
-
-###Maintenance
-
-https://docs.github.com/en/github/managing-large-files/removing-files-from-a-repositorys-history
-
-https://docs.gitlab.com/ee/user/project/repository/reducing_the_repo_size_using_git.html
-
-https://www.zyxware.com/articles/2659/find-and-delete-files-greater-than-a-given-size-from-the-linux-command-line
-
-https://superuser.com/questions/644272/how-do-i-delete-all-files-smaller-than-a-certain-size-in-all-subfolders
-
-Suggestions
-If you have any suggestion, request, or find major bugs, you can open an issue in the blog repository https://github.com/MCT-master/mct-master.github.io/issues and start working collaboratively on it (the code is open). When working on the code determining blog functionalities and layout, you should verify the modifications generating a local copy using Jekyll (do not push changes unless tested).
+If you want to experiment with the development of the MCT Blog, it is recommended that you [fork](https://www.youtube.com/watch?v=HbSjyU2vf6Y) the repository into your account, where you can mess it up as much as you want. If you think that you have implemented something worth integrating in the MCT Blog, you can eventually submit a pull request. Alternatively, if you are collaboratively developing new features for the blog, you can think about creating a [branch](https://www.youtube.com/watch?v=2M16faxEQsg&feature=emb_title) and then eventually merging it in the master branch of the blog (merged branches should be deleted after merging or if abandoning the planned development). Although your GitHub account has sufficient credentials for merging branches and for approving push requests, you should always discuss the changes you are proposing with other users of the MCT Blog and with the administrator before including these in the master branch (which is the branch from which GitHub Pages takes the contents to build the static version of the blog). For minor bug fix, or for modification already extensively discussed in the issue tracking system there is no need for approval by users and administrator).
 
 
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
