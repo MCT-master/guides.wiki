@@ -17,7 +17,6 @@ MCT students and teachers have formulated a set of principles and values that sh
 * COME on time (or before)
 * NOTIFY if you are not coming to class
 
-
 ## Values
 * open-mindedness 
 * respectfulness 
@@ -27,13 +26,16 @@ MCT students and teachers have formulated a set of principles and values that sh
 * teamwork 
 * communication 
 
-## Consent
+### Report problems
+If you wish to report problems anonymously you can use the Speak up online form at [UiO](https://www.uio.no/english/studies/contact/speak-up/) and [NTNU](https://innsida.ntnu.no/avvik).
+
+### Consent
 During the programme, you will most likely deal with photograph, filming and recording of other people. In these cases, we should **always** ask any recognizable people a written consent before sharing that content.
 
-## Copyright
+### Copyright
 We favor [open licenses](https://creativecommons.org/licenses/) when possible.
 
-## GDPR
+### GDPR
 * [Notification form NSD](https://nsd.no/personvernombud/en/notify/meldeskjema?eng)
 * [Research Data Management UiO](https://www.uio.no/english/for-employees/support/research/research-data-management/index.html)
 * [Data storage guide UiO](https://www.uio.no/english/services/it/security/lsis/storage-guide.html)
