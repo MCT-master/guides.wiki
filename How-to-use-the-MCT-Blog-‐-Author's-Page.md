@@ -14,7 +14,7 @@ We integrated in the MCT Blog code that identifies unique authors and consolidat
    ```
    ---
    name: Firstname Lastname
-   exclude: space separated list of title to be excluded
+   exclude: space separated list of post titles to be excluded
    ---
    ```
    The list of works included in the author page includes only published blog posts in which one of the author exactly matches `Firstname Lastname` (case sensitive). Therefore you should be very consistent with your author name in all your blog posts. Do not use abbreviations, first or last name only, do not swap the order of first and last name, do not include middle names, make sure the first letter is Capital and the rest are small. Also, when posts have multiple authors, make sure that the names are separated by comma such as `Firstname1 Lastname1, Firstname2 Lastname2, Firstname3 Lastname3`. Do not use "&" or "and" to separate the last author in the list. For simplicity, we recommend using only two words for author's names (one word for the first and one word for the last). However if you think that this is not sufficiently representative of your own name, you can use three or more separated words.
