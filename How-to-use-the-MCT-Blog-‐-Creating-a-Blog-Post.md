@@ -66,7 +66,6 @@ excerpt: "A short summary, typically copy-pasting the first paragraph of the blo
    - `miscellaneous`
    - `music-cognition`
    - `motion-tracking`
-   - `other`
    - `people`
    - `physical-computing`
    - `portal`
