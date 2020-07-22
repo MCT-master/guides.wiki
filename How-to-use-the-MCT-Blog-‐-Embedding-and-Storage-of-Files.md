@@ -49,24 +49,28 @@ Files must be stored in the folders specified in the following guidelines. You s
      ```  
      ![Alternate Text](https://drive.google.com/uc?&id=DRIVE_FILE_ID "Image Title")
      ```
-     where, *Alternate Text* is the text that will be displayed if the browser can not display the specific image or if the image is not found at the specified address (e.g. wrong or broken link), and *Image Title* is the title (optional) that will be displayed next to the pointer when hovering over the image. When visualizing the post using Markdown Preview Enhanced, you can right click on the post and use the Image Helper to further simplify this process (do not use the image upload option as these will be uploaded elsewhere and not in the GitHub repository or in the MCT Shared Drive).
+     where, *Alternate Text* is the text that will be displayed in the browser if the image is not found at the specified address (e.g. wrong or broken link), and *Image Title* is the title (optional) that will be displayed next to the pointer when hovering over the image. When visualizing the post using Markdown Preview Enhanced, you can right-click on the post and use the Image Helper to further simplify this process (do not use the image upload option as these will be uploaded elsewhere and not in the GitHub repository or in the MCT Shared Drive).
 
-- **Embedding images using HTML** - Embedding an image using HTML allows you to have a better control on the image size, layout, and you can add a caption as well. To embed an image in HTML create use the following code
+- **Embedding images using HTML** - Embedding an image using HTML allows you to have better control over the image size, layout, and you can add a caption as well. To embed an image in HTML create use the following code
    - For images stored in the GitHub repository
      ```  
-     <figure align="middle">
-        <img src="assets/image/YYYY_MMDD_username_filename.jpg" alt="Alternate Text" title="Image Title" width="auto" height="auto" />
-        <figcaption align="middle">Caption Text</figcaption>
+     <figure style="float: none">
+        <img src="assets/image/YYYY_MMDD_username_filename.jpg" alt="Alternate Text" title="Image Title" width="auto" />
+        <figcaption>Caption Text</figcaption>
      </figure>
      ```
    - For images stored in the MCT Shared Drive repository
      ```  
-     <figure align="middle">
-        <img src="https://drive.google.com/uc?&id=DRIVE_FILE_ID" alt="Alternate Text" title="Image Title" width="auto" height="auto" />
-        <figcaption align="middle">Caption Text</figcaption>
+     <figure style="float: none">
+        <img src="https://drive.google.com/uc?&id=DRIVE_FILE_ID" alt="Alternate Text" title="Image Title" width="auto" />
+        <figcaption>Caption Text</figcaption>
      </figure>
      ```
-     where, *Alternate Text* is the text that will be displayed if the browser can not display the specific image or if the image is not found at the specified address (e.g. wrong or broken link), *Image Title* is the title (optional) that will be displayed next to the pointer when hovering over the image, and *Caption Text* is the caption (optional but recommended) displayed below the image. The two fields *align* can be used to specify the alignment of the figure and of the caption (right, left, middle). *width* and *height* fields allows for detailed control of the image size. In general, it is sufficient to specify either the width or the height (you can obit the other, usually is more convenient to work with the width), the other dimension will be inherited by preserving the proportion of the image. If set to *auto* the image will be sized to occupy as much space as possible, usually the entire width of the text column, and the image will be dynamically resized when increasing-decreasing the size of the browser window (this will change the width of the text column). If set to a *percentage* (e.g. *50%*), the image will be sized to occupy exactly the specified percentage of the text column and also in this case it will be dynamically resized when increasing-decreasing the size of the browser window. Finally, if set to a specific *number*, you specify the exact size of the image in pixels (not dynamically resized). For more information, check out the documentation of the following HTML tags: [\<img\>](https://www.w3schools.com/tags/tag_img.asp), [\<figure\>](https://www.w3schools.com/tags/tag_figure.asp), and [\<figcaption\>](https://www.w3schools.com/tags/tag_figcaption.asp).
+     where, *Alternate Text* is the text that will be displayed in the browser if the image is not found at the specified address (e.g. wrong or broken link). *Image Title* is the title (optional) that will be displayed next to the pointer when hovering over the image, and *Caption Text* is the caption (optional but recommended) displayed below the image. 
+
+The ```style="float: none"``` can be used to specify the alignment of the figure and of the caption. To do this, simply specify right, left or none (for middle) in the space following ```float: ```. 
+
+The *width* field allows for detailed control of the image size. It is sufficient to specify the width since the content always preserves its aspect ratio. If set to *auto* the image will be sized to occupy as much space as possible, usually, the entire width of the text column, and the image will be dynamically resized when increasing-decreasing the size of the browser window (this will change the width of the text column). If set to a *percentage* (e.g. *50%*), the image will be sized to occupy exactly the specified percentage of the text column and also in this case it will be dynamically resized when increasing-decreasing the size of the browser window. Finally, if set to a specific *number*, you specify the exact size of the image in pixels (not dynamically resized). For more information, check out the documentation of the following HTML tags: [\<img\>](https://www.w3schools.com/tags/tag_img.asp), [\<figure\>](https://www.w3schools.com/tags/tag_figure.asp), and [\<figcaption\>](https://www.w3schools.com/tags/tag_figcaption.asp).
 
 - **Featured image in the frontmatter** - Featured images must be small enough in size to be stored in the GitHub repository. Featured images stored in MCT Shared Drive take significantly longer to load (use this only for testing purposes - if needed - during the development phase of your blog post). For the features image in the frontmatter of a blog post use the following code
    - For images stored in the GitHub repository
@@ -80,37 +84,37 @@ Files must be stored in the folders specified in the following guidelines. You s
   
 - **Embedding audio using HTML** - To embed audio in HTML use the following code
      ```
-     <figure align="middle">
+     <figure style="float: none">
        <audio controls>
          <source src="https://drive.google.com/uc?&id=DRIVE_FILE_ID" type="audio/mpeg">
          Alternate Text
        </audio>
-       <figcaption align="middle">Text Caption</figcaption>
+       <figcaption>Text Caption</figcaption>
      </figure>
      ```
-     where, *Alternate Text* is the text that will be displayed if the browser does not support the HTML audio tag or if the audio file is not found at the specified address (e.g. wrong or broken link), and *Caption Text* is the caption (optional but recommended) displayed below the audio player. The field *type* must be aligned with the actual audio file format (e.g. *audio/mpeg* for file.mp3 and *audio/wav* for file.wav). As stated above, we recommend compressed format for audio embedding. We recommend using the HTML <figure> tag to have a better control on the alignment of the audio player in the post layout and for including the the caption. For more options and attributes (such as volume, autoplay, loop, etc.) check out the documentation of the HTML [\<audio\>](https://www.w3schools.com/html/html5_audio.asp) element.
+     where, *Alternate Text* is the text that will be displayed if the browser does not support the HTML audio tag or if the audio file is not found at the specified address (e.g. wrong or broken link), and *Caption Text* is the caption (optional but recommended) displayed below the audio player. The field *type* must be aligned with the actual audio file format (e.g. *audio/mpeg* for file.mp3 and *audio/wav* for file.wav). As stated above, we recommend a compressed format for audio embedding. We recommend using the HTML <figure> tag to have better control over the alignment of the audio player in the post layout and for including the caption. For more options and attributes (such as volume, autoplay, loop, etc.) check out the documentation of the HTML [\<audio\>](https://www.w3schools.com/html/html5_audio.asp) element.
 
 - **Embedding videos using HTML** - To embed videos in HTML use the following code
    - For videos with size below 100 MB
      ```
-     <figure align="middle">
-       <video width="auto" height="auto" controls>
+     <figure style="float: none">
+       <video width="auto" controls>
          <source src="https://drive.google.com/uc?&id=DRIVE_FILE_ID" type='video/mp4'>
          Alternate Text
        </video>
        <figcaption>Caption Text</figcaption>
      </figure>
      ``
-     where, *Alternate Text* is the text that will be displayed if the browser can not display the specific video or if the video is not found at the specified address (e.g. wrong or broken link) and *Caption Text* is the caption (optional but recommended) displayed below the video. The field *type* must be aligned with the actual video file format (e.g. *video/mp4* for file.mp4). As stated above, we recommend compressed format for audio embedding. We recommend using the HTML <figure> tag to have a better control on the alignment of the audio player in the post layout and for including the the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. For more options and attributes (such as autoplay, loop, etc.) check out the documentation of the HTML [\<video\>](https://www.w3schools.com/html/html5_video.asp) element.
+     where, *Alternate Text* is the text that will be displayed if the browser can not display the video or if the video is not found at the specified address (e.g. wrong or broken link) and *Caption Text* is the caption (optional but recommended) displayed below the video. The field *type* must be aligned with the actual video file format (e.g. *video/mp4* for file.mp4). As stated above, we recommend compressed format for audio embedding. We recommend using the HTML <figure> tag to have better control on the alignment of the audio player in the post layout and for including the the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. For more options and attributes (such as autoplay, loop, etc.) check out the documentation of the HTML [\<video\>](https://www.w3schools.com/html/html5_video.asp) element.
 
    - For videos with size above 100 MB
      ``` 
-     <figure align="middle">
-        <iframe src="https://drive.google.com/file/d/DRIVE_FILE_ID/preview" width="auto" height="auto" frameborder="0"></iframe>
+     <figure style="float: none">
+        <iframe src="https://drive.google.com/file/d/DRIVE_FILE_ID/preview" width="auto" frameborder="0"></iframe>
         <figcaption>Caption Text</figcaption>
      </figure>
      ```
-     where, *Caption Text* is the caption (optional but recommended) displayed below the video. We recommend using the HTML <figure> tag to have better control over the alignment of the audio player in the post layout and for including the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. However this time these are related to *iframe* rather than to the video. Since the *iframe* does not know the resolution of the video, if *width* and *height* are left to auto the video may appear fairly small in the post. It is recommended to set *width* and *height* to the exact resolution of your video file (e.g. width=640 height=480, or width=1280 height=720) or to smaller values scaled down proportionally. For more options and attributes check out the documentation of the HTML [\<iframe\>](https://www.w3schools.com/html/html_iframe.asp) element.
+     where, *Caption Text* is the caption (optional but recommended) displayed below the video. We recommend using the HTML <figure> tag to have better control over the alignment of the audio player in the post layout and for including the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. However this time these are related to *iframe* rather than to the video. Since the *iframe* does not know the resolution of the video, if *width* is left to auto the video may appear fairly small in the post. It is recommended to set *width* to the exact resolution of your video file (e.g. width=640 or width=1280) or to smaller values scaled down proportionally. For more options and attributes check out the documentation of the HTML [\<iframe\>](https://www.w3schools.com/html/html_iframe.asp) element.
 
 [![embedding images](assets/img/videotut/mct_guides_blog_previmg_part3_step1.jpg)](https://drive.google.com/file/d/1qkEPygYOhihF_o-xEDTkwcnGI17kzhee/view?usp=sharing)
 
