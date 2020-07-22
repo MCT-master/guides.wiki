@@ -14,11 +14,8 @@ In light of this, we have prepared a collection of guides featuring step-by-step
 * **[How to use Canvas](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)**
 * **[MCT code of conduct](https://github.com/MCT-master/Guides/wiki/MCT-code-of-conduct)**
 
-If you have any further questions on these matters, do not hesitate to contact us: <br/>
-UiO - studieinfo@imv.uio.no <br/>
-NTNU - https://www.ntnu.edu/studies/mmct/contact <br/>
+If you have any further questions on these matters, do not hesitate to contact the consultants at
+[UiO](mailto:studieinfo@imv.uio.no) and [NTNU](https://www.ntnu.edu/studies/mmct/contact).
 
 **Reminder** <br/>
-If you are a student with special needs (dyslexia, medical conditions or other disabilities) you are entitled to special needs provisions for your everyday study situation. For more information, have a look at these links: <br/>
-UiO - https://www.uio.no/english/studies/special-needs-leave-part-time/study-situation.html <br/>
-NTNU - https://innsida.ntnu.no/wiki/-/wiki/tag/special+needs <br/>
+If you are a student with special needs (dyslexia, medical conditions or other disabilities) you are entitled to special needs provisions for your everyday study situation. For more information, refer to the related pages at [UiO](https://www.uio.no/english/studies/special-needs-leave-part-time/study-situation.html) and [NTNU](https://innsida.ntnu.no/wiki/-/wiki/tag/special+needs).
