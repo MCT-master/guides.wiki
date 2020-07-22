@@ -2,10 +2,6 @@
 
 [[/assets/img/mct-banner.png|Banner]]
 
-# THIS SECTION IS CURRENTLY **UNDER DEVELOPMENT**
-# CONTENTS MAY BE INACCURATE, WRONG, OR CHANGE AT ANYTIME
-# PLEASE COME BACK AFTER 26th JULY 2020
-
 The MCT Blog is lead by students of the joint Master's programme between NTNU and UiO in Music, Communication & Technology (MCT). The blog is a platform to share publicly the outcomes of individual and group projects and reflect on technological issues with a humanistic perspective.
 
 This guide includes essential information on how to post on the MCT Blog. The guide covers the technical aspects only. For more information on how to organize contents and create a good blog post, you can refer to these articles: [What makes a blog different from an article?](https://yourstory.com/2017/02/difference-between-blog-article) and [The 8 Essential Elements Of A Successful Blog Post](https://www.forbes.com/sites/allbusiness/2018/04/20/the-8-essential-elements-of-a-successful-blog-post/#5cf1d3de58fc).
