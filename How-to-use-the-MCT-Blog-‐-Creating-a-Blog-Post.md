@@ -11,7 +11,7 @@ This step is necessary only the the first time you use the blog, or when you use
    - Alternatively, you can enter the URL `https://github.com/MCT-master/mct-master.github.io.git`. Another method is to open the [mct-master.github.io repository](https://github.com/MCT-master/mct-master.github.io) in the browser, click on the green button Code, and select Open with GitHub Desktop.
    - Cloning the repository it will take some time. If your computer displays hidden files and folders, you should never manually edit or move the hidden subfolder .git (this contains the history of the repository, and it may have a significant size).
 
-**NOTEALEKSANDER** include here, one VIDEO showing step by step how to do Step 0 **NOTEALEKSANDER**
+[![cloning the MCT blog](/assets/img/videotut/mct_guides_blog_previmg_part2_step0.jpg)](https://drive.google.com/file/d/1nMrw-Iz7CJBwqYJk4558rmPoY1EGt88F/view?usp=sharing)
 
 
 ## Step 1 - Adding a new post file
