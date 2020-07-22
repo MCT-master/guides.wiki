@@ -11,12 +11,12 @@ This step is necessary only the the first time you use the blog, or when you use
    - Alternatively, you can enter the URL `https://github.com/MCT-master/mct-master.github.io.git`. Another method is to open the [mct-master.github.io repository](https://github.com/MCT-master/mct-master.github.io) in the browser, click on the green button Code, and select Open with GitHub Desktop.
    - Cloning the repository it will take some time. If your computer displays hidden files and folders, you should never manually edit or move the hidden subfolder .git (this contains the history of the repository, and it may have a significant size).
 
-[![cloning the MCT blog](/assets/img/videotut/mct_guides_blog_previmg_part2_step0.jpg)](https://drive.google.com/file/d/1nMrw-Iz7CJBwqYJk4558rmPoY1EGt88F/view?usp=sharing)
+[![cloning the MCT blog](assets/img/videotut/mct_guides_blog_previmg_part2_step0.jpg)](https://drive.google.com/file/d/1nMrw-Iz7CJBwqYJk4558rmPoY1EGt88F/view?usp=sharing)
 
 
 ## Step 1 - Adding a new post file
 
-1. In GitHub Desktop, update your local repository by selecting the mct-master.github.io in the Current Repository top-left menu of GitHub Dedktop and then click on the Fetch origin (or select Repository -> Pull).
+1. In GitHub Desktop, update your local repository by selecting the mct-master.github.io in the Current Repository top-left menu of GitHub Desktop and then click on the Fetch origin (or select Repository -> Pull).
    - It is a very good practice to update your local repository before you start working on it.
 
 2. Open the repository in Atom selecting File -> Open... and select the folder `mct-master.github.io` in the dialog window (this should be in the Local Path you selected in step 0.2).
