@@ -1,6 +1,6 @@
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
 
-[[/assets/img/mct-banner.png|Banner]]
+[[/assets/img/mct-banner.jpg|Banner]]
 
 The MCT programme presents a very diverse group of students, which includes include artists, musicians, programmers, teachers, engineers, managers, entrepreneurs, technologists, journalists, etc. Their backgrounds are in a variety of disciplines, such as media science, architecture, computer science, theater, film, music, engineering, and more. You can check out their work on the on the [MCT Blog](https://mct-master.github.io/).
 

@@ -1,6 +1,6 @@
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
 
-[[/assets/img/mct-banner.png|Banner]]
+[[/assets/img/mct-banner.jpg|Banner]]
 
 Canvas is our main education platform and learning management system. Moreover, Canvas is a UiO system which means that **you need your UiO account before you can access it.** If you're having issues with your UiO account, please [contact us](#contact). Once you have your UiO account, you can [access Canvas from this page](https://www.uio.no/english/services/it/education/canvas/).
 

@@ -1,6 +1,6 @@
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
 
-[[/assets/img/mct-banner.png|Banner]]
+[[/assets/img/mct-banner.jpg|Banner]]
 
 MCT students and teachers have formulated a set of principles and values that should be maintained and upheld by everyone. This is important not only because it creates a necessary ethical and moral framework, but because it gives students a unique chance to collectively discuss and reflect on these matters as well as influence the programme's general conduct. This code of conduct is revised and updated every year by students and teachers. 
 

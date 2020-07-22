@@ -1,6 +1,6 @@
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
 
-[[/assets/img/mct-banner.png|Banner]]
+[[/assets/img/mct-banner.jpg|Banner]]
 
 The MCT Blog is lead by students of the joint Master's programme between NTNU and UiO in Music, Communication & Technology (MCT). The blog is a platform to share publicly the outcomes of individual and group projects and reflect on technological issues with a humanistic perspective.
 
