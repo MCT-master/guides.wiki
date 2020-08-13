@@ -104,7 +104,7 @@ Files must be stored in the folders specified in the following guidelines. You s
        </video>
        <figcaption>Caption Text</figcaption>
      </figure>
-     ``
+     ```
      where, *Alternate Text* is the text that will be displayed if the browser can not display the video or if the video is not found at the specified address (e.g. wrong or broken link) and *Caption Text* is the caption (optional but recommended) displayed below the video. The field *type* must be aligned with the actual video file format (e.g. *video/mp4* for file.mp4). As stated above, we recommend compressed format for audio embedding. We recommend using the HTML <figure> tag to have better control on the alignment of the audio player in the post layout and for including the the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. For more options and attributes (such as autoplay, loop, etc.) check out the documentation of the HTML [\<video\>](https://www.w3schools.com/html/html5_video.asp) element.
 
    - For videos with size above 100 MB
