@@ -27,7 +27,7 @@ Files must be stored in the folders specified in the following guidelines. You s
 
 - **Code** - When sharing code through the blog it may not be possible to comply with all the guidelines stated above. In particular, you may have more than one file as part of a program, and following the naming format detailed above may be very impractical. Instead, you should keep all your source files in a folder named `YYYY_MM_DD_username_foldername`. If you want to make your code available for download through the blog, zip the folder, and store the resulting file `YYYY_MM_DD_username_foldername.zip` in `MCT Shared Drive/MCT Blog/assets/code/`. After, you need to make it publicly accessible through their link by selecting *Get shareable link* and change *Restricted* to *Anyone with the link* (the permission on the right should stay to *Viewer*). Instead, if your code can be executed within the browser (such as a JavaScript program you wish to embed in your post using some HTML coding), do not compress the folder, but copy it in /assets/code/ of the GitHub repository (and remember to commit and push the changes). If you need to access or link this code externally (i.e. outside the blog) you can add your folder and file name to the following URL `https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/code/`.
 
-[![filenaming and storage](assets/img/videotut/mct_guides_blog_previmg_part3_step0.jpg)](https://drive.google.com/file/d/1BtPsXjHNjWWk5VXpo9znUwfOoKu7_Gxc/view?usp=sharing)
+[![filenaming and storage](/assets/img/videotut/mct_guides_blog_previmg_part3_step0.jpg)](https://drive.google.com/file/d/1BtPsXjHNjWWk5VXpo9znUwfOoKu7_Gxc/view?usp=sharing)
 
 
 ## Embedding Multimedia Files
@@ -55,7 +55,7 @@ Files must be stored in the folders specified in the following guidelines. You s
    - For images stored in the GitHub repository
      ```  
      <figure style="float: none">
-        <img src="assets/image/YYYY_MMDD_username_filename.jpg" alt="Alternate Text" title="Image Title" width="auto" />
+        <img src="/assets/image/YYYY_MMDD_username_filename.jpg" alt="Alternate Text" title="Image Title" width="auto" />
         <figcaption>Caption Text</figcaption>
      </figure>
      ```
@@ -116,6 +116,6 @@ Files must be stored in the folders specified in the following guidelines. You s
      ```
      where, *Caption Text* is the caption (optional but recommended) displayed below the video. We recommend using the HTML <figure> tag to have better control over the alignment of the audio player in the post layout and for including the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. However this time these are related to *iframe* rather than to the video. Since the *iframe* does not know the resolution of the video, if *width* is left to auto the video may appear fairly small in the post. It is recommended to set *width* and *height* to the exact resolution of your video file (e.g. width=1280 height=800) or to smaller values scaled down proportionally (e.g. width=768 height=480). You may have to set the value  For more options and attributes check out the documentation of the HTML [\<iframe\>](https://www.w3schools.com/html/html_iframe.asp) element.
 
-[![embedding images](assets/img/videotut/mct_guides_blog_previmg_part3_step1.jpg)](https://drive.google.com/file/d/1qkEPygYOhihF_o-xEDTkwcnGI17kzhee/view?usp=sharing)
+[![embedding images](/assets/img/videotut/mct_guides_blog_previmg_part3_step1.jpg)](https://drive.google.com/file/d/1qkEPygYOhihF_o-xEDTkwcnGI17kzhee/view?usp=sharing)
 
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
