@@ -7,7 +7,7 @@ In order to work on the MCT Blog you need the following:
 * install Atom and the Markdown Preview Enhanced package
 * install Jekyll
 
-For detailed instruction on the above, refer to the guide [The software you need](https://github.com/MCT-master/Guides/wiki/The-software-you-need/_edit).
+For detailed instruction on the above, refer to the guide [The software you need](https://github.com/MCT-master/Guides/wiki/The-software-you-need/).
 
 If you are familiar with the command line version of Git and you prefer to use that, you should be able to easily replicate all the steps of this guide involving GitHub Desktop. Similarly, if you have your own preferred text editor, you should be able to replicate all the steps involving Atom.
 
