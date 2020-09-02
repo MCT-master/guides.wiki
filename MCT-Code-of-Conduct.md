@@ -5,26 +5,31 @@
 MCT students and teachers have formulated a set of principles and values that should be maintained and upheld by everyone. This is important not only because it creates a necessary ethical and moral framework, but because it gives students a unique chance to collectively discuss and reflect on these matters as well as influence the programme's general conduct. This code of conduct is revised and updated every year by students and teachers. 
 
 ## Principles
-* COMMUNICATE clearly
-* LISTEN to others
-* SHARE your knowledge
-* INCLUDE everyone
-* RESPECT the others
-* EMBRACE diversity
-* ASK for consent
-* EAGER to explore
-* WILLINGNESS to change
-* COME on time (or before)
-* NOTIFY if you are not coming to class
+* Communicate clearly
+* Listen to others
+* Share your knowledge
+* Include everyone
+* Respect the others
+* Embrace diversity
+* Ask for consent
+* Eager to explore
+* Willingness to change
+* Come on time (or before)
+* Notify timely if you can't make it
+* Follow guidelines
+* Define expectations
 
 ## Values
-* open-mindedness 
-* respectfulness 
-* inclusion 
-* critical approach 
-* creativity 
-* teamwork 
-* communication 
+* Open-mindedness 
+* Respectfulness 
+* Inclusion 
+* Critical thinking 
+* Creativity 
+* Teamwork 
+* Communication 
+* Authenticity
+* Playfulness
+* Open-collaboration
 
 ### Report problems
 If you wish to report problems anonymously you can use the Speak up online form at [UiO](https://www.uio.no/english/studies/contact/speak-up/) and [NTNU](https://innsida.ntnu.no/avvik).
