@@ -43,6 +43,8 @@ We favor [open licenses](https://creativecommons.org/licenses/) when possible.
 ### GDPR
 * [Notification form NSD](https://nsd.no/personvernombud/en/notify/meldeskjema?eng)
 * [Research Data Management UiO](https://www.uio.no/english/for-employees/support/research/research-data-management/index.html)
+* [Research Data Management NTNU](https://innsida.ntnu.no/researchdata)
 * [Data storage guide UiO](https://www.uio.no/english/services/it/security/lsis/storage-guide.html)
+* [Data storage guide NTNU](https://innsida.ntnu.no/wiki/-/wiki/English/Data+storage+guide)
 
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
