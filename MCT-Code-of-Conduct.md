@@ -14,7 +14,7 @@ MCT students and teachers have formulated a set of principles and values that sh
 * Ask for consent
 * Eager to explore
 * Willingness to change
-* Come on time (or before)
+* Come on time or before
 * Notify timely if you can't make it
 * Follow guidelines
 * Define expectations
