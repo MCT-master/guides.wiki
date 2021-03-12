@@ -22,7 +22,7 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 * [GIMP](#GIMP) (image editor)
 * [DaVinci Resolve](#davinci-resolve) (video editor)
 * [Jekyll](#Jekyll) (static site generator)
-* [NTNU VPN](#ntnu-vpn) (virtual private network)
+* [UiO VPN](#uio-vpn) (virtual private network)
 
 
 ### Atom
@@ -58,7 +58,7 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 
 
 ### Pure Data
-[pure-data](https://puredata.info/) is a domain-specific computer programming language for audio programming we use in the MCT programme. You should only download and install the binaries of Csound (do not download or install CsoundQT), later we will run Csound programs from the command line of from Atom. We also recommend installing also this Atom [package](https://atom.io/packages/language-csound). 
+[Pure Data](https://puredata.info/) is the domain-specific visual programming language for audio, music and multimedia that we use in the MCT programme. You should download and install the "vanilla" version of Pure Data, additional libraries and externals will be installed based on specific needs.
 
 
 ### Zotero
@@ -90,8 +90,8 @@ https://ccrma.stanford.edu/software/jacktrip/
 [Jekyll](https://jekyllrb.com/docs/installation/) is a simple, blog-aware, static site generator for personal. Jekyll is useful tool to preview new contents and changes you make to your local copy of the MCT Blog before uploading these to the online repository. Jekyll is a command line tool and it does not have a graphical user interface. The installation may be a little more complex than other software tools we use in the programme. It is recommended that you carefully follow the instructions for your specific operating system type and version.
 
 
-### NTNU VPN
-The [NTNU VPN](https://innsida.ntnu.no/wiki/-/wiki/English/Install+VPN) (virtual private network) allows MCT students sitting in Oslo and Trondheim exchange data and control messages (such as Open Sound Control) between their computers as if are connect to the same network. This will be very useful at different points of the MCT programme. Follow the instruction to install and configure the NTNU VPN. You will not be able to connect until you get a NTNU account.
+### UiO VPN
+The [UiO VPN](https://translate.google.com/translate?sl=no&tl=en&u=https://www.uio.no/tjenester/it/nett/vpn/) (virtual private network) allows MCT students sitting in off campus to exchange data and control messages (such as Open Sound Control) between their computers as if are connect to the same network. This will be very useful at different points of the MCT programme. Follow the instruction to install and configure the UiO VPN. You will not be able to connect until you get a UiO account.
 
 
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
