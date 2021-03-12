@@ -12,7 +12,7 @@ A good starting point is the list of [software](https://github.com/MCT-master/Gu
 
 In the MCT programme we use two programming language:
 * [Python](https://www.python.org/): a general purpose programming language
-* [Csound](https://csound.com/): an audio-specific programming language
+* [Pure Data](https://puredata.info/): an audio-specific visual programming language
 
 Compared to a software application, it will take you a little longer to get used to a new programming languages. If you are new to programming or new to Python we strongly recommend you to follow this online course in preparation for the beginning of the MCT programme. Python is a beginner friendly and easy to learn language. The course is 6 hours long but you can learn most basic concepts just by following the first two hours. These will definitely help you in having a smooth start with the MCT programme. If you want to gain a deeper knowledge of Python language you can follow the first four hours. At the moment, we do not recommend any preparatory work with Csound, but you can start exploring it if you are already familiar with Python.
 
