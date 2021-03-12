@@ -10,7 +10,7 @@ In light of this, we have prepared a collection of guides featuring step-by-step
 * **[How to prepare for the MCT program](https://github.com/MCT-master/Guides/wiki/How-to-prepare-for-the-MCT-program)**
 * **[The software you need](https://github.com/MCT-master/Guides/wiki/The-software-you-need)**
 * **[How to use the MCT Blog](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
-* **[How to register for MCT courses](https://github.com/MCT-master/Guides/wiki/How-to-register-for-MCT-courses)**
+* **[How to register for MCT courses](https://github.com/MCT-master/Guides/wiki/How-to-register-for-MCT-courses)** (only for 2018, 2019 and 2020 intakes)
 * **[How to use Canvas](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)**
 * **[MCT code of conduct](https://github.com/MCT-master/Guides/wiki/MCT-code-of-conduct)**
 
