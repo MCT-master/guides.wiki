@@ -45,4 +45,5 @@ We favor [open licenses](https://creativecommons.org/licenses/) when possible.
 * [Research Data Management UiO](https://www.uio.no/english/for-employees/support/research/research-data-management/index.html)
 * [Data storage guide UiO](https://www.uio.no/english/services/it/security/lsis/storage-guide.html)
 
+
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
