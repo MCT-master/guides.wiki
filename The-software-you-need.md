@@ -46,7 +46,7 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 
 
 ### Zoom
-[Zoom](https://zoom.us/download) is the official video-conferencing system used in both UiO and NTNU. When working outside the MCT Portal (the special room featuring a variety high-end telecommunication systems) we usually connect via Zoom. Once you get your UiO and NTNU account, you can log in to Zoom using one of them (select Sign In with SSO and then enter uio.zoom.us or ntnu.zoom.us) and you will get a PRO account, which has more features than the basic free account. When joining MCT  activities via Zoom you should always use your UiO or NTNU Zoom accounts.
+[Zoom](https://zoom.us/download) is the official video-conferencing system used at UiO. When working outside the MCT Portal (the special room featuring a variety high-end telecommunication systems) we usually connect via Zoom. Once you get your UiO account, you can log in to Zoom using one of them (select Sign In with SSO and then enter uio.zoom.us) and you will get a PRO account, which has more features than the basic free account. When joining MCT activities via Zoom you should always use your UiO Zoom accounts.
 
 
 ### Overleaf
