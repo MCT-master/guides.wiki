@@ -1,6 +1,6 @@
 # MCT Student Guides
 
-![mct-banner](assets/img/mct-banner.jpg)
+[[/assets/img/mct-banner.jpg|Banner]]
 
 Starting as an MCT student can be an overwhelming experience, meaning that you are required to use several new software tools and online environments from the beginning. Additionally, since you will be a student at both UiO and NTNU, the course registration process can be more complex than usual. 
 
