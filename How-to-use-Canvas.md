@@ -9,7 +9,7 @@ Since Canvas is likely to be a new platform for most MCT students, we have made 
 
 ## Part 1: Login and language
 
-However unfortunate, **Canvas does default to Norwegian upon first load**. This means you have to configure the language settings Canvas when first accessing it. 
+However unfortunate, **Canvas does default to Norwegian language upon first access**. This means you have to configure the language settings Canvas when first accessing it. 
 
 * Because we understand that this can be difficult for non-Norwegian speakers we have made a small tutorial on **[How to login and configure language settings in Canvas from Norwegian to English](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas-%E2%80%90-Login-and-Change-the-Language)**.
 
