@@ -17,7 +17,7 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 * [Pure Data](#pure-data) (audio-specific visual programming language)
 * [Zotero](#zotero) (reference management software)
 * [Reaper](#reaper) (digital audio workstation)
-* [JackTrip](#jacktrip) (A System for High-Quality Audio Network Performance over the Internet)
+* [JackTrip](#jacktrip) (audio over the internet)
 * [Audacity](#audacity) (digital audio editor)
 * [GIMP](#GIMP) (image editor)
 * [DaVinci Resolve](#davinci-resolve) (video editor)
@@ -34,7 +34,7 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 
 
 ### Canvas
-[Canvas](https://www.uio.no/english/services/it/education/canvas/) is the Learning Management System (LMS) of UiO, which you can access using your UiO account, and which is used to host the sites of all MCT Courses. You will access canvas from the browser. However we recommend installing Canvas Student, a mobile application for [Android](https://play.google.com/store/apps/details?id=com.instructure.candroid&hl=en) and [iOS](https://apps.apple.com/us/app/canvas-student/id480883488). Besides accessing the teaching material from your mobile, and communicating with teachers and fellow students, the application allows you to receive push notification related to announcements, assignments, tasks and other events. This requires you to customize the notification settings in your canvas account (for this, refer to the Canvas guide in this wiki).
+[Canvas](https://www.uio.no/english/services/it/education/canvas/) is the Learning Management System (LMS) of UiO, which you can access using your UiO account, and which is used to host the sites of all MCT Courses. You will access canvas from the browser. However we recommend installing Canvas Student, a mobile application for [Android](https://play.google.com/store/apps/details?id=com.instructure.candroid&hl=en) and [iOS](https://apps.apple.com/us/app/canvas-student/id480883488). Besides accessing the teaching material from your mobile, and communicating with teachers and fellow students, the application allows you to receive push notification related to announcements, assignments, tasks and other events. This requires you to customize the notification settings in your canvas account (for this, refer to the [Canvas guide](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas) in this wiki).
 
 
 ### UiO G Suite
@@ -73,9 +73,8 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 [Audacity](https://www.audacityteam.org/download/) is a free and open-source digital audio editor and recording application software. Within the MCT programme, we will record and edit audio quite frequently, therefore having a dedicated and easy to use software will be very handy. If you already have your own favorite audio editor, you can use that instead of Audacity.
 
 
-### Jacktrip
-A System for High-Quality Audio Network Performance over the Internet
-https://ccrma.stanford.edu/software/jacktrip/
+### JackTrip
+[JackTrip](https://ccrma.stanford.edu/software/jacktrip/) is a software system for sending and receiving uncompressed multichannel audio through the Internet, primarily used for networked music performance. Within the MCT programme we use and compare a variety of systems for networked music, some require specialized machines or connections available only in campus, other such as JackTrip runs on standard computers and Internet connections. Jacktrip requires [Jack Audio Connection Kit](https://jackaudio.org/), which you should also download and install.
 
 
 ### GIMP
