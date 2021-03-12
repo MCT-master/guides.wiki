@@ -14,17 +14,19 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 * [Zoom](#zoom) (video-conferencing tool)
 * [Overleaf](#overleaf) (online LaTex editor)
 * [Anaconda](#anaconda) (distribution and package manager for Python)
+* [Pure Data](#pure-data) (audio-specific visual programming language)
 * [Zotero](#zotero) (reference management software)
 * [Reaper](#reaper) (digital audio workstation)
-* [Csound](#csound) (audio-specific programming language)
+* [JackTrip](#jacktrip) (A System for High-Quality Audio Network Performance over the Internet)
 * [Audacity](#audacity) (digital audio editor)
 * [GIMP](#GIMP) (image editor)
 * [DaVinci Resolve](#davinci-resolve) (video editor)
 * [Jekyll](#Jekyll) (static site generator)
 * [NTNU VPN](#ntnu-vpn) (virtual private network)
 
+
 ### Atom
-[Atom](https://atom.io/) is a free and open-source text and source-code editor. This is needed when writing text which must follow a specific syntax, such as a computer program or a webpage. There is a large number of [packages](https://atom.io/packages) for Atom, which allows you to do more, such as compiling and run programs. You can consider installing the following packages for [Writing Markdown](https://atom.io/packages/markdown-writer), [Previewing Markdown](https://atom.io/packages/markdown-preview-enhanced), [Collaborative Teletyping](https://teletype.atom.io/), [Script](https://atom.io/packages/script) and [Csound](https://atom.io/packages/language-csound). For an introduction to Atom you can follow this series of [video tutorials](https://youtu.be/EyG20hhON6E) or refer to the [online manual](https://flight-manual.atom.io/). If you already have your own favorite text editor, you can use that instead of Atom.
+[Atom](https://atom.io/) is a free and open-source text and source-code editor. This is needed when writing text which must follow a specific syntax, such as a computer program or a webpage. There is a large number of [packages](https://atom.io/packages) for Atom, which allows you to do more, such as compiling and run programs. You can consider installing the following packages for [Writing Markdown](https://atom.io/packages/markdown-writer), [Previewing Markdown](https://atom.io/packages/markdown-preview-enhanced), [Collaborative Teletyping](https://teletype.atom.io/) and [Script](https://atom.io/packages/script). For an introduction to Atom you can follow this series of [video tutorials](https://youtu.be/EyG20hhON6E) or refer to the [online manual](https://flight-manual.atom.io/). If you already have your own favorite text editor, you can use that instead of Atom.
 
 
 ### Github
@@ -55,6 +57,10 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 [Anaconda](https://www.anaconda.com/products/individual) is a free and open-source distribution of [Python](https://www.python.org/) which aims to simplify package management and deployment. We recommend to download and install the graphical installer for Python 3 (at the very bottom of the page). Anaconda includes Python, a large collection of python packages for scientific computing, conda - a package manager, development utilities such as the Jupiter Notebook and Spyder, and Anaconda Navigator which provides access to all the through an easy to use graphical user interface. Python is the general purpose programming language we use in the MCT programme.
 
 
+### Pure Data
+[pure-data](https://puredata.info/) is a domain-specific computer programming language for audio programming we use in the MCT programme. You should only download and install the binaries of Csound (do not download or install CsoundQT), later we will run Csound programs from the command line of from Atom. We also recommend installing also this Atom [package](https://atom.io/packages/language-csound). 
+
+
 ### Zotero
 [Zotero](https://www.zotero.org/download/) is a free and open-source reference management software to manage bibliographic data and related research materials. Moreover, Zotero drastically simplifies the process of includign citations and references in your documents, such as papers and theses. You should consider to install as well a connector for your preferred browser and plugins for your preferred word processor. It is also recommended that you create an account in Zotero to synchronize and backup your library (enter account info under preferences, sync). To get familiar with Zotero, you can follow this short [video tutorial](https://youtu.be/Hm0TboOcAuM).
 
@@ -63,12 +69,13 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 [Reaper](https://www.reaper.fm/) is a Digital Audio Workstation (DAW), which is particularly well suited to work with multichannel audio since the earliest versions. Reaper is not free. However, the duration of the evaluation period is sufficient to carry out all related activities. If you like Reaper, you should consider getting a discounted license. Although you may already be familiar with other DAW, we require you to use Reaper. If you want to get familiar with Reaper, we recommend this series of [video tutorials](https://youtu.be/bepxGZ-ZXGE).
 
 
-### Csound
-[Csound](https://csound.com/download.html) is a domain-specific computer programming language for audio programming we use in the MCT programme. You should only download and install the binaries of Csound (do not download or install CsoundQT), later we will run Csound programs from the command line of from Atom. We also recommend installing also this Atom [package](https://atom.io/packages/language-csound). 
-
-
 ### Audacity
 [Audacity](https://www.audacityteam.org/download/) is a free and open-source digital audio editor and recording application software. Within the MCT programme, we will record and edit audio quite frequently, therefore having a dedicated and easy to use software will be very handy. If you already have your own favorite audio editor, you can use that instead of Audacity.
+
+
+### Jacktrip
+A System for High-Quality Audio Network Performance over the Internet
+https://ccrma.stanford.edu/software/jacktrip/
 
 
 ### GIMP
