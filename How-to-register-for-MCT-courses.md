@@ -2,6 +2,10 @@
 
 [[/assets/img/mct-banner.jpg|Banner]]
 
+### Students from 2021 intake onwards can refer to the [UiO guidelines](https://www.uio.no/english/studies/registrations/### )
+
+### The following information is relevant only for students from 2018, 2019 and 2020 intakes. 
+
 Registering for MCT-courses is a relatively complex matter due to its cross-campus nature. By complex, we mean that MCT students must use **both UiO and NTNU studentweb** page to register for individual courses. There are also different deadlines for different university registrations, amongst other small (but important) details.
 
 [Studentweb UiO](https://studentweb.uio.no/) <br/>
