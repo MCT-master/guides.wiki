@@ -21,7 +21,7 @@ When using Canvas, it's important that you are notified when important changes o
 
 ## Part 3: Calendar subscription and viewing 
 
-Another great feature in Canvas is its calendar. All MCT lectures, workshops, and seminars are automatically added to the Canvas calendar which makes it a great and necessary resource for us to use.
+Another great feature in Canvas is its calendar. All MCT lectures, workshops, and seminars are added to the Canvas calendar which makes it a great and necessary resource for us to use.
 
 * **[This quick tutorial illustrates how we can configure and subscribe to our own Canvas calendar.](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas-%E2%80%90-Calendar-and-Dashboard)**
 
