@@ -28,11 +28,11 @@ In the MCT programme, we will often run Python programs in the [Jupiter Notebook
 
 ### Pure Data
 
-Visual programming languages, such as Pure Data, are generally easier to use than text-based programming environments. However is you are already very proficient with imperative text-based programming languages, you may find visual programming language a little confusing at the beginning. If you are familiar with Max/MSP you are also familiar with Pure Data as the two environment share a lot of similarities and are conceptually identical (however, small differences exists). The following set of video tutorial are a good starting point to get familiar with Pure Data. Mind that we recommend using Pure Data "vanilla" as described in the list of [software](https://github.com/MCT-master/Guides/wiki/The-software-you-need).
+Visual programming languages, such as Pure Data, are generally easier to use than text-based programming environments. However is you are already very proficient with imperative text-based programming languages, you may find visual programming language a little confusing at the beginning. If you are familiar with Max/MSP you are also familiar with Pure Data as the two environment share a lot of similarities and are conceptually identical (however, small differences exists). The following set of 12 video tutorial are a good starting point to get familiar with Pure Data. We recommend using Pure Data "vanilla" as described in the list of [software](https://github.com/MCT-master/Guides/wiki/The-software-you-need). 
 
-[![PureDataTutorial](https://img.youtube.com/vi/OOLmCQgcQ6E/0.jpg)](https://www.youtube.com/playlist?list=PL12DC9A161 "PureDataTutorial")
+[![PureDataTutorial](https://img.youtube.com/vi/Q-SbwrzF4mI/0.jpg)](https://www.youtube.com/channel/UCdRHD62dPCjUIdnB3OyS-DQ "PureDataTutorial")
 
-The video tutorials are based on Pure Data "extended" which is no longer supported. You should skip tutorials on GEM or using also other external software you may not have.
+The set of 12 video tutorials is still under development and while incomplete you can refer to [this](https://www.youtube.com/playlist?list=PL12DC9A161) set of tutorials, which which is older and based on Pure Data "extended" that is no longer supported (you should skip tutorials on GEM or using also other external software you may not have).
 
 Alternatively, you can follow this [tutorial](http://www.pd-tutorial.com/english/index.html) or explore the [comprehensive list of tutorials](https://puredata.info/docs/tutorials) on the Pure Data website.
 
