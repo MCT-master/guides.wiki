@@ -17,8 +17,8 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 * [Pure Data](#pure-data) (audio-specific visual programming language)
 * [Zotero](#zotero) (reference management software)
 * [Reaper](#reaper) (digital audio workstation)
+* [OceanAudio](#oceanaudio) (digital audio editor)
 * [JackTrip](#jacktrip) (audio over the internet)
-* [Audacity](#audacity) (digital audio editor)
 * [GIMP](#GIMP) (image editor)
 * [DaVinci Resolve](#davinci-resolve) (video editor)
 * [Jekyll](#Jekyll) (static site generator)
@@ -69,8 +69,8 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 [Reaper](https://www.reaper.fm/) is a Digital Audio Workstation (DAW), which is particularly well suited to work with multichannel audio since the earliest versions. Reaper is not free. However, the duration of the evaluation period is sufficient to carry out all related activities. If you like Reaper, you should consider getting a discounted license. Although you may already be familiar with other DAW, we require you to use Reaper. If you want to get familiar with Reaper, we recommend this series of [video tutorials](https://youtu.be/bepxGZ-ZXGE).
 
 
-### Audacity
-[Audacity](https://www.audacityteam.org/download/) is a free and open-source digital audio editor and recording application software. Within the MCT programme, we will record and edit audio quite frequently, therefore having a dedicated and easy to use software will be very handy. If you already have your own favorite audio editor, you can use that instead of Audacity.
+### OceanAudio
+[OceanAudio](https://www.ocenaudio.com/download) is a free digital audio editor and recording application software. Within the MCT programme, we will record and edit audio quite frequently, therefore having a dedicated and easy to use software will be very handy. If you already have your own favorite audio editor, you can use that instead of OceanAudio.
 
 
 ### JackTrip
