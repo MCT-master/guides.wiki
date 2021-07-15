@@ -27,8 +27,7 @@ Files must be stored in the folders specified in the following guidelines. You s
 
 - **Code** - When sharing code through the blog it may not be possible to comply with all the guidelines stated above. In particular, you may have more than one file as part of a program, and following the naming format detailed above may be very impractical. Instead, you should keep all your source files in a folder named `YYYY_MM_DD_username_foldername`. If you want to make your code available for download through the blog, zip the folder, and store the resulting file `YYYY_MM_DD_username_foldername.zip` in `MCT Shared Drive/MCT Blog/assets/code/`. After, you need to make it publicly accessible through their link by selecting *Get shareable link* and change *Restricted* to *Anyone with the link* (the permission on the right should stay to *Viewer*). Instead, if your code can be executed within the browser (such as a JavaScript program you wish to embed in your post using some HTML coding), do not compress the folder, but copy it in /assets/code/ of the GitHub repository (and remember to commit and push the changes). If you need to access or link this code externally (i.e. outside the blog) you can add your folder and file name to the following URL `https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/code/`.
 
-[![filenaming and storage](/assets/img/videotut/mct_guides_blog_previmg_part3_step0.jpg)](https://drive.google.com/file/d/1BtPsXjHNjWWk5VXpo9znUwfOoKu7_Gxc/view?usp=sharing)
-
+[![filenaming and storage](assets/img/videotut/mct_guides_blog_previmg_part3_step0.jpg)](https://drive.google.com/file/d/1BtPsXjHNjWWk5VXpo9znUwfOoKu7_Gxc/view?usp=sharing)
 
 ## Embedding Multimedia Files
 
