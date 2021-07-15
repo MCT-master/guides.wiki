@@ -29,12 +29,7 @@ Files must be stored in the folders specified in the following guidelines. You s
 
 test
 
-[![filenaming and storage](/assets/img/videotut/mct_guides_blog_previmg_part3_step0.jpg)](https://drive.google.com/file/d/1BtPsXjHNjWWk5VXpo9znUwfOoKu7_Gxc/view?usp=sharing)
-
-
-test
-
-[![embedding and images](assets/img/videotut/mct_guides_blog_previmg_part3_step0.jpg)](https://drive.google.com/file/d/1BtPsXjHNjWWk5VXpo9znUwfOoKu7_Gxc/view?usp=sharing)
+[![filenaming and storage](assets/img/videotut/mct_guides_blog_previmg_part3_step0.jpg)](https://drive.google.com/file/d/1BtPsXjHNjWWk5VXpo9znUwfOoKu7_Gxc/view?usp=sharing)
 
 ## Embedding Multimedia Files
 
