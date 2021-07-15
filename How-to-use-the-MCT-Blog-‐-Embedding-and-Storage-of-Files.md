@@ -34,7 +34,7 @@ test
 
 test
 
-[![embedding and images](assets/img/videotut/mct_guides_blog_previmg_part3_step0.jpg)](https://drive.google.com/file/d/1qkEPygYOhihF_o-xEDTkwcnGI17kzhee/view?usp=sharing)
+[![embedding and images](assets/img/videotut/mct_guides_blog_previmg_part3_step0.jpg)](https://drive.google.com/file/d/1BtPsXjHNjWWk5VXpo9znUwfOoKu7_Gxc/view?usp=sharing)
 
 ## Embedding Multimedia Files
 
