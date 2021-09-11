@@ -19,6 +19,7 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 * [Reaper](#reaper) (digital audio workstation)
 * [Audacity](#audacity) (digital audio editor)
 * [JackTrip](#jacktrip) (audio over the internet)
+* [SonoBus](#sonnobus) (audio over the internet)
 * [GIMP](#GIMP) (image editor)
 * [DaVinci Resolve](#davinci-resolve) (video editor)
 * [Jekyll](#Jekyll) (static site generator)
@@ -75,6 +76,10 @@ The [UiO G Suite](https://www.uio.no/english/services/it/store-collaborate/gsuit
 
 ### JackTrip
 [JackTrip](https://ccrma.stanford.edu/software/jacktrip/) is a software system for sending and receiving uncompressed multichannel audio through the Internet, primarily used for networked music performance. Within the MCT programme we use and compare a variety of systems for networked music, some require specialized machines or connections available only in campus, other such as JackTrip runs on standard computers and Internet connections. Jacktrip requires [Jack Audio Connection Kit](https://jackaudio.org/), which you should also download and install.
+
+
+### SonoBus
+[SonoBus](https://sonobus.net/) is a software system for sending and receiving compressed or uncompressed multichannel audio through the Internet, primarily used for networked music performance. Within the MCT programme we use and compare a variety of systems for networked music, some require specialized machines or connections available only in campus, other such as SonoBus runs on standard computers and Internet connections.
 
 
 ### GIMP
