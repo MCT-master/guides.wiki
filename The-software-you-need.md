@@ -19,7 +19,7 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 * [Reaper](#reaper) (digital audio workstation)
 * [Audacity](#audacity) (digital audio editor)
 * [JackTrip](#jacktrip) (audio over the internet)
-* [SonoBus](#sonnobus) (audio over the internet)
+* [SonoBus](#sonobus) (audio over the internet)
 * [GIMP](#GIMP) (image editor)
 * [DaVinci Resolve](#davinci-resolve) (video editor)
 * [Jekyll](#Jekyll) (static site generator)
