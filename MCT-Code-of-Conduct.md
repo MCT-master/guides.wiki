@@ -32,7 +32,7 @@ MCT students and teachers have formulated a set of principles and values that sh
 * Open-collaboration
 
 ### Report problems
-If you wish to report problems anonymously you can use the [UiO Speak up online form] (https://www.uio.no/english/studies/contact/speak-up/).
+If you wish to report problems anonymously you can use the [UiO Speak up online form](https://www.uio.no/english/studies/contact/speak-up/).
 
 ### Consent
 During the programme, you will most likely deal with photograph, filming and recording of other people. In these cases, we should **always** ask any recognizable people a written consent before sharing that content.
