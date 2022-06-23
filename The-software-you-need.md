@@ -6,7 +6,8 @@
 In the MCT programme we make use of a variety of software and platforms. Our policy prioritizes systems that are open-source or free, cross-platform and widely used in academia and/or in the industry. The software listed below are used in different courses throughout the programme. Installing and testing them in advance will save you precious time later on. All recommended software do not require any paid license, and they work on all common operating systems such as Windows, MacOSX and Linux. Moreover, you can also consider starting to get familiar with them by following the basic video tutorials we recommend. The list also includes a few accounts that you should create to access resources relevant to the programme. 
 
 **The software, platforms and accounts**:
-* [Atom](#atom) (text editor)
+* <del>[Atom](#atom) (text editor)</del>
+* [VS Code](#vscode) (text editor)
 * [GitHub](#github) (version control system)
 * [Canvas](#canvas) (UiO learning management system)
 * [UiO G Suite](#uio-g-suite) (content storage)
@@ -29,6 +30,9 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 ### Atom
 [Atom](https://atom.io/) is a free and open-source text and source-code editor. This is needed when writing text which must follow a specific syntax, such as a computer program or a webpage. There is a large number of [packages](https://atom.io/packages) for Atom, which allows you to do more, such as compiling and run programs. You can consider installing the following packages for [Writing Markdown](https://atom.io/packages/markdown-writer), [Previewing Markdown](https://atom.io/packages/markdown-preview-enhanced), [Collaborative Teletyping](https://teletype.atom.io/), [Spell Checking](https://atom.io/packages/spell-check) and [Script](https://atom.io/packages/script). For an introduction to Atom you can follow this series of [video tutorials](https://youtu.be/EyG20hhON6E) or refer to the [online manual](https://flight-manual.atom.io/). If you already have your own favorite text editor, you can use that instead of Atom.
 
+### VS Code
+
+As Atom is [discontinued](https://github.blog/2022-06-08-sunsetting-atom/), we are switching to [VS Code](https://code.visualstudio.com/). It is one of the most popular text editors for developers and has many useful plugins. You can easily find plugins such as Markdown preview inside VS Code interface.
 
 ### Github
 [GitHub Desktop](https://desktop.github.com/) provides a friendly graphical interface to manage [GitHub](https://github.com/) repositories. GitHub provides hosting for Git repositories and Git is an open-source version control system. GitHub provides more features than just version control, such as wiki pages (like the one you are reading) and webpages. The [MCT Blog](https://mct-master.github.io/) is based on a GitHub repository, and you will use this extensively throughout the programme. Moreover using Github repositories may be convenient for various projects you will carry out in the programme. You can follow this short [video tutorial](https://youtu.be/77W2JSL7-r8) on GitHub Desktop. More specific instruction are be provided in the MCT Blog guide on this wiki. If you are already familiar with Github and you are used to manage repositories though the command line interface, you can skip the installation of GitHub Desktop. In order to use the get access to the MCT-master GitHub repositories, you should send your GitHub account details (username, associated email) to the [administrator](mailto:stefano.fasciani@imv.uio.no?subject=Access%20to%20MCT%20Github). If you do not have yet a GitHub account, you can consider creating an [education account](https://education.github.com/), which provides extra features at no cost.
