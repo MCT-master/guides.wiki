@@ -12,6 +12,15 @@ This step is necessary only the the first time you use the blog, or when you use
    - Cloning the repository it will take some time. If your computer displays hidden files and folders, you should never manually edit or move the hidden subfolder .git (this contains the history of the repository, and it may have a significant size).
 
 [![cloning the MCT blog](assets/img/videotut/mct_guides_blog_previmg_part2_step0.jpg)](https://uio-my.sharepoint.com/:v:/r/personal/stefanof_uio_no/Documents/MCTSharedDrive/Documents/Guides/mct_guides_blog_videotut_part2_step0.mp4)
+   <iframe
+      width="100%"
+      height="315"
+      src="https://www.youtube.com/embed/to-tAgjjNkI"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+   </iframe>
 
 
 ## Step 1 - Adding a new post file
