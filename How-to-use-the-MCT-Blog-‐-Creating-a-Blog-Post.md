@@ -12,8 +12,6 @@ This step is necessary only the the first time you use the blog, or when you use
 
 [![cloning the MCT blog](assets/img/videotut/mct_guides_blog_previmg_part2_step0.jpg)](https://uio-my.sharepoint.com/:v:/r/personal/stefanof_uio_no/Documents/MCTSharedDrive/Documents/Guides/mct_guides_blog_videotut_part2_step0.mp4)
 
-![test](https://uio-my.sharepoint.com/personal/stefanof_uio_no/Documents/MCTSharedDrive/Documents/Images/wide-banner.png)
-
 ## Step 1 - Adding a new post file
 
 1. In GitHub Desktop, update your local repository by selecting the mct-master.github.io in the Current Repository top-left menu of GitHub Desktop and then click on the Fetch origin (or select Repository -> Pull).
