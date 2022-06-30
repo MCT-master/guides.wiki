@@ -1,5 +1,6 @@
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
 
+![test](https://uio-my.sharepoint.com/:i:/g/personal/stefanof_uio_no/Ec9oCEbK18NKmZhDuIS9BC4B0m-L_Njtdggo24iiolKybQ?e=sTgIMc)
 
 ## Step 0 - Cloning the mct-master.github.io repository
 
