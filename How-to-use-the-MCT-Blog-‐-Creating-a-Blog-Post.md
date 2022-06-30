@@ -1,7 +1,5 @@
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
 
-![test](https://uio-my.sharepoint.com/personal/stefanof_uio_no/Documents/MCTSharedDrive/Documents/Images/wide-banner.png)
-
 ## Step 0 - Cloning the mct-master.github.io repository
 
 This step is necessary only the the first time you use the blog, or when you use a different computer, or if you have previously deleted yout local copy of the repository.
@@ -13,6 +11,8 @@ This step is necessary only the the first time you use the blog, or when you use
    - Cloning the repository it will take some time. If your computer displays hidden files and folders, you should never manually edit or move the hidden subfolder .git (this contains the history of the repository, and it may have a significant size).
 
 [![cloning the MCT blog](assets/img/videotut/mct_guides_blog_previmg_part2_step0.jpg)](https://uio-my.sharepoint.com/:v:/r/personal/stefanof_uio_no/Documents/MCTSharedDrive/Documents/Guides/mct_guides_blog_videotut_part2_step0.mp4)
+
+![test](https://uio-my.sharepoint.com/personal/stefanof_uio_no/Documents/MCTSharedDrive/Documents/Images/wide-banner.png)
 
 ## Step 1 - Adding a new post file
 
