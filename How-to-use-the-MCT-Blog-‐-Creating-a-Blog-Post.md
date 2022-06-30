@@ -32,7 +32,6 @@ This step is necessary only the the first time you use the blog, or when you use
 
 [![creating a new post](assets/img/videotut/mct_guides_blog_previmg_part2_step1.jpg)](https://uio-my.sharepoint.com/:v:/r/personal/stefanof_uio_no/Documents/MCTSharedDrive/Documents/Guides/mct_guides_blog_videotut_part2_step1.mp4)
 
-
 ## Step 2 - Including the frontmatter
 
 The `YYYY-MM-DD-short-version-of-title.md` file you created in Step 1 is nothing more than a plain text file you can edit and save in Atom. The top part of the text file must include the frontmatter. The frontmatter includes important information related to your blog post. This is not visualized in the the Markdown preview, but these information are used when the associated webpage and list of blog post are automatically generated. In the frontmatter, you should include all the field as in the following template.
