@@ -6,9 +6,8 @@
 In the MCT programme we make use of a variety of software and platforms. Our policy prioritizes systems that are open-source or free, cross-platform and widely used in academia and/or in the industry. The software listed below are used in different courses throughout the programme. Installing and testing them in advance will save you precious time later on. All recommended software do not require any paid license, and they work on all common operating systems such as Windows, MacOSX and Linux. Moreover, you can also consider starting to get familiar with them by following the basic video tutorials we recommend. The list also includes a few accounts that you should create to access resources relevant to the programme. 
 
 **The software, platforms and accounts**:
-* <del>[Atom](#atom) (text editor)</del>
-* [VS Code](#vscode) (text editor)
 * [GitHub](#github) (version control system)
+* [Visual Studio Code](#vscode) (source-code editor)
 * [Canvas](#canvas) (UiO learning management system)
 * [UiO G Suite](#uio-g-suite) (content storage)
 * [Discord](#discord) (student communication platform)
@@ -27,16 +26,13 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 * [UiO VPN](#uio-vpn) (virtual private network)
 
 
-### Atom
-[Atom](https://atom.io/) is a free and open-source text and source-code editor. This is needed when writing text which must follow a specific syntax, such as a computer program or a webpage. There is a large number of [packages](https://atom.io/packages) for Atom, which allows you to do more, such as compiling and run programs. You can consider installing the following packages for [Writing Markdown](https://atom.io/packages/markdown-writer), [Previewing Markdown](https://atom.io/packages/markdown-preview-enhanced), [Collaborative Teletyping](https://teletype.atom.io/), [Spell Checking](https://atom.io/packages/spell-check) and [Script](https://atom.io/packages/script). For an introduction to Atom you can follow this series of [video tutorials](https://youtu.be/EyG20hhON6E) or refer to the [online manual](https://flight-manual.atom.io/). If you already have your own favorite text editor, you can use that instead of Atom.
-
-### VS Code
-
-As Atom is [discontinued](https://github.blog/2022-06-08-sunsetting-atom/), we are switching to [VS Code](https://code.visualstudio.com/). It is one of the most popular text editors for developers and has many useful plugins. You can easily find plugins such as Markdown preview inside VS Code interface.
-
 ### Github
 [GitHub Desktop](https://desktop.github.com/) provides a friendly graphical interface to manage [GitHub](https://github.com/) repositories. GitHub provides hosting for Git repositories and Git is an open-source version control system. GitHub provides more features than just version control, such as wiki pages (like the one you are reading) and webpages. The [MCT Blog](https://mct-master.github.io/) is based on a GitHub repository, and you will use this extensively throughout the programme. Moreover using Github repositories may be convenient for various projects you will carry out in the programme. You can follow this short [video tutorial](https://youtu.be/77W2JSL7-r8) on GitHub Desktop. More specific instruction are be provided in the MCT Blog guide on this wiki. If you are already familiar with Github and you are used to manage repositories though the command line interface, you can skip the installation of GitHub Desktop. In order to use the get access to the MCT-master GitHub repositories, you should send your GitHub account details (username, associated email) to the [administrator](mailto:stefano.fasciani@imv.uio.no?subject=Access%20to%20MCT%20Github). If you do not have yet a GitHub account, you can consider creating an [education account](https://education.github.com/), which provides extra features at no cost.
 
+
+### VS Code
+[Visual Studio Code](https://code.visualstudio.com/)is a free and (mostly) open-source source-code editor. It is one of the most popular editors for developers and has many useful extensions. Source-code editors are essential tools when writing text which must follow a specific syntax, such as a computer program or a webpage. You can easily search and install extensions within VS code itself. There is a large number of [extensions](https://code.visualstudio.com/docs/editor/extension-marketplace) which allows you to do more, such as compiling and run programs, or previewing HTML or Markdown pages. We recommend installing the following packages for [Previewing Markdown](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced), [Collaborative Online Coding] (https://visualstudio.microsoft.com/services/live-share/), [Spell Checking](https://marketplace.visualstudio.com/items?itemName=streetsidesoftware.code-spell-checker) and 
+[Running Python](https://marketplace.visualstudio.com/items?itemName=ms-python.python). For an introduction to VS code we recommend this short [video tutorial](https://code.visualstudio.com/docs/introvideos/basics). If you already have your own favorite text editor, you can use that instead of VS code. Finally, [VS code and GitHub](https://vscode.github.com/) works very well together, and upon installation your should enter your GitHub credentials in VS code.
 
 ### Canvas
 [Canvas](https://www.uio.no/english/services/it/education/canvas/) is the Learning Management System (LMS) of UiO, which you can access using your UiO account, and which is used to host the sites of all MCT Courses. You will access canvas from the browser. However we recommend installing Canvas Student, a mobile application for [Android](https://play.google.com/store/apps/details?id=com.instructure.candroid&hl=en) and [iOS](https://apps.apple.com/us/app/canvas-student/id480883488). Besides accessing the teaching material from your mobile, and communicating with teachers and fellow students, the application allows you to receive push notification related to announcements, assignments, tasks and other events. This requires you to customize the notification settings in your canvas account (for this, refer to the [Canvas guide](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas) in this wiki).
