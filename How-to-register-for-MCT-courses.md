@@ -18,13 +18,15 @@ All students who attend university in Norway must [pay a semester fee](https://w
 - Autumn semester: **September 1st.** 
 - Spring semester: **February 1st.**
 
+To pay the semester fee you have to [create an invoice](https://www.uio.no/english/studies/registrations/semester-fee/create-invoice.html) in [Studentweb](https://studentweb.uio.no/).
+
 ![uio studentweb](assets/gif/uio-sw.gif)<br/>
 
+You can create an invoice starting from December/June for current students and from early August for new master's students.
 
 
 
-
-# Course registration
+# Course Registration
 
 After you have paid the semester fee you can start registering for MCT courses. The programme structure is as follows: <br/>
 
