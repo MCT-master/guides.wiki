@@ -2,50 +2,27 @@
 
 [[/assets/img/mct-banner.jpg|Banner]]
 
-### Students from 2021 intake onwards can refer to the [UiO guidelines](https://www.uio.no/english/studies/registrations/### )
+You can register for MCT courses following the generic [UiO guidelines](https://www.uio.no/english/studies/registrations/). In this page you find more details about the process.
 
-### The following guidelines are relevant only for students from 2018, 2019 and 2020 intakes. 
+**There are few registration tasks you have to do:**
 
-Registering for MCT-courses is a relatively complex matter due to its cross-campus nature. By complex, we mean that MCT students must use **both UiO and NTNU studentweb** page to register for individual courses. There are also different deadlines for different university registrations, amongst other small (but important) details.
-
-[Studentweb UiO](https://studentweb.uio.no/) <br/>
-[Studentweb NTNU](https://fsweb.no/studentweb/index.jsf?inst=FSNTNU) <br/>
-
-**There are two specific registration tasks you have to do:**
-
-1. [Pay the semester fee to the correct institution (UiO or NTNU)](#semester-fee).
-2. [Sign up for the correct courses at the correct institutions (UiO or NTNU)](#course-registration).
+1. [Pay the semester fee](#semester-fee).
+2. [Sign up for the correct courses in Studentweb](#course-registration).
+3. [Get a physical student card (only first semester)](#student-card).
 <br/>
 
 # Semester Fee
 
-All students who attend university in Norway must pay a semester fee at the beginning of each semester, regardless of how many student credits they sign up for. However, since our master's program is done cross-campus it can be confusing to know who to pay to.
+All students who attend university in Norway must [pay a semester fee](https://www.uio.no/english/studies/registrations/semester-fee/) at the beginning of each semester, regardless of how many ECTS credits they sign up for. Payment deadlines are:
 
-The rule of thumb is that you should **pay the semester fee to the institution they are attending**. Easy! However, there are a few more details to consider in our case.
-
-For more information about the UiO semester fee, click [here](https://www.uio.no/english/studies/registrations/semester-fee/). For more information about the NTNU semester fee, click [here](https://innsida.ntnu.no/wiki/-/wiki/English/Semester+fee+and+registration). 
-
-The semester fee at UiO is a few hundred kroner more expensive than it is at NTNU, and [this](https://www.sio.no/en/shortcuts/about-sio) is why.
-
-## For students attending UiO
-
-* Generate an invoice and pay the semester fee at UiO`s studentweb page. <br/>
-Deadline autumn semester: **September 1st.** <br/>
-Deadline spring semester: **February 1st.**
+- Autumn semester: **September 1st.** 
+- Spring semester: **February 1st.**
 
 ![uio studentweb](assets/gif/uio-sw.gif)<br/>
 
-* after you have paid the fee, and the studentweb payment-section updates to a "paid" status (which might take a few days), you **must** send an email to studentweb@adm.ntnu.no and attach documentation (a PDF receipt of the invoice from studentweb) showing that you have paid the semester fee at UiO. Also, write a quick sentence that you are attending the MCT program and provide your student-ID (if you have it available).  
 
-## For students attending NTNU
 
-* Generate an invoice and pay the semester fee at NTNU`s studentweb page (as shown in the gif above). <br/>
-Deadline autumn semester: **September 15st.** <br/>
-Deadline spring semester: **February 1st.** <br/>
 
-* Fill out [this form](https://www.uio.no/english/studies/registrations/semester-fee/external-payment.html). <br/>
-Deadline semester fee form: **September 1st**(!!) <br/>
-<br/>
 
 # Course registration
 
@@ -145,11 +122,10 @@ Finally, if you are still struggling with the studentweb registration process, p
 
 * [UiO registration and documents for exchange students](https://www.uio.no/english/studies/registrations/exchange-students/index.html ) <br/>
 
+https://www.uio.no/english/studies/registrations/card/
 
 # Contact
 
-If you have any question regarding the registration process, don't hesitate to contact us at: <br/>
-UiO - studieinfo@imv.uio.no <br/>
-NTNU - https://www.ntnu.edu/studies/mmct/contact <br/>
+If you have any question regarding the registration process, don't hesitate to contact the CT Student Consultant [studieinfo@imv.uio.no](mailto:studieinfo@imv.uio.no)
 
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
