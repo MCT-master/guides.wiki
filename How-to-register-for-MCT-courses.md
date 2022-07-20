@@ -62,9 +62,9 @@ When you have completed your registration you will be automatically added to Can
 
 Finally, if you are still struggling with the studentweb registration process, please visit the various links below for more information. If they do not shed light on your issue, then [contact us](#contact) for more assistance. <br/>
 
-* [UiO about Studentweb](https://www.uio.no/english/studies/registrations/studentweb/) <br/>
-* [UiO registrations, deadlines and student card info](https://www.uio.no/english/studies/registrations/) <br/>
-* [UiO registration and documents for exchange students](https://www.uio.no/english/studies/registrations/exchange-students/index.html ) <br/>
+* [About Studentweb](https://www.uio.no/english/studies/registrations/studentweb/) <br/>
+* [Registrations, deadlines and student card info](https://www.uio.no/english/studies/registrations/) <br/>
+* [Registration and documents for exchange students](https://www.uio.no/english/studies/registrations/exchange-students/index.html ) <br/>
 
 
 # Student Card
