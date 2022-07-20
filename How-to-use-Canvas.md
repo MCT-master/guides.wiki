@@ -2,7 +2,7 @@
 
 [[/assets/img/mct-banner.jpg|Banner]]
 
-Canvas is our main education platform and learning management system. To access Canvas you need an active UiO account. If you're having issues with your UiO account, please [contact us](#contact). Once you have the account, you can [access Canvas from this page](https://www.uio.no/english/services/it/education/canvas/).
+Canvas is our main education platform and learning management system. To access Canvas you need an active UiO account. If you're having issues with your UiO account, please [contact us](#contact). Once you have the account, you can [access Canvas from this page](https://www.uio.no/english/services/it/education/canvas/). In Canvas you will see only courses you have [registered for via Studentweb](https://github.com/MCT-master/Guides/wiki/How-to-register-for-MCT-courses).
 
 Since Canvas is likely to be a new platform for most MCT students, we have made **three quick tutorials** on how to configure basic settings in Canvas.
 
