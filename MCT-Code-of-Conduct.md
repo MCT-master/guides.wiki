@@ -41,9 +41,11 @@ During the programme, you will most likely deal with photograph, filming and rec
 We favor [open licenses](https://creativecommons.org/licenses/) when possible.
 
 ### GDPR
-* [Notification form NSD](https://nsd.no/personvernombud/en/notify/meldeskjema?eng)
+* [Privacy Protection and Research Papers](https://www.uio.no/english/studies/examinations/privacy-protection/)
 * [Research Data Management UiO](https://www.uio.no/english/for-employees/support/research/research-data-management/index.html)
 * [Data storage guide UiO](https://www.uio.no/english/services/it/security/lsis/storage-guide.html)
+* [Notification form NSD](https://nsd.no/personvernombud/en/notify/meldeskjema?eng)
+* [GDPR Homepage](https://gdpr-info.eu/)
 
 
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
