@@ -56,8 +56,6 @@ Course registration deadlines:
 
 After the first semester, your MCT educational plan should be located in a "study programme" under the "studies" section in your Studentweb pages. However, you still need to register for each course every semester after paying the semester fee, as discussed above. <br/>
 
-![image](assets/img/mct-study-programme.jpg) 
-
 When you have completed your registration you will be automatically added to Canvas (UiO's learning management system) after approximately one day. **If this does not occur, please [contact us](#contact)**. If you register for courses several weeks before the beginning of the semester, you may not see or not have access to the Canvas sites of your courses, simply because the course coordinator has not yet published the course. For more details, read the guide [how to use Canvas](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas).<br/>
 
 ## More useful links
@@ -68,7 +66,11 @@ Finally, if you are still struggling with the studentweb registration process, p
 * [UiO registrations, deadlines and student card info](https://www.uio.no/english/studies/registrations/) <br/>
 * [UiO registration and documents for exchange students](https://www.uio.no/english/studies/registrations/exchange-students/index.html ) <br/>
 
-https://www.uio.no/english/studies/registrations/card/
+
+# Student Card
+
+During your first semester you should [get a physical UiO student card](https://www.uio.no/english/studies/registrations/card/), which is essential to access building (outside regular opening hours) and [special rooms](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/). After obtaining the physical card, send a picture of the back of the card to the MCT Student Consultant [studieinfo@imv.uio.no](mailto:studieinfo@imv.uio.no), requesting to enable access to special rooms used by MCT students at the Department of Musicology (
+(i.e. [MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/index.html), [Video Room](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/videoroom/index.html), [Electrolab](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/electrolab/index.html)). <br/>
 
 # Contact
 
