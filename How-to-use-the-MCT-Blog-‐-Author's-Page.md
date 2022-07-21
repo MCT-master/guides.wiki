@@ -6,9 +6,9 @@ If you open any post on the MCT Blog you will notice that is possible to click o
 
 We integrated in the MCT Blog code that identifies unique authors and consolidate the work they produced in a list of posts (accessible via hyperlink). However, the author page will not appear automatically as soon as you create a post with your name. The author page has to be created manually following these steps.
 
-1. Open the blog repository in Atom selecting File -> Open... and select the folder mct-master.github.io in the dialog window.
+1. Open the blog repository in VS Code selecting File -> Open Folder... and select the folder mct-master.github.io in the dialog window.
 
-2. In the Project panel right click on the folder `_authors` and select New File. The file should be named as your first name followed by your last name .md (no spaces, no hyphens, no capital letters) such as `firstnamelastname.md`. This will generate your author page at the address `https://mct-master.github.io/authors/firstnamelastname.html`.
+2. In the Explorer panel right click on the folder `_authors` and select New File. The file should be named as your first name followed by your last name .md (no spaces, no hyphens, no capital letters) such as `firstnamelastname.md`. This will generate your author page at the address `https://mct-master.github.io/authors/firstnamelastname.html`.
 
 3. Add the following text to the file you just created
    ```
@@ -29,6 +29,7 @@ We integrated in the MCT Blog code that identifies unique authors and consolidat
 
 5. Commit and push the changes to the MCT Blog online repository. 
 
+<br>
 
 ## Customize your own page
 
