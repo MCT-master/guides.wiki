@@ -37,7 +37,7 @@ MCT students and teachers have formulated a set of principles and values that sh
 
 <br/>
 
-### Report problems
+### Report Problems
 If you wish to report problems anonymously you can use the [UiO Speak up online form](https://www.uio.no/english/studies/contact/speak-up/).
 
 <br/>
