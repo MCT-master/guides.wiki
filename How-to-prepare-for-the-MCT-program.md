@@ -8,7 +8,7 @@ MCT students are exposed to a variety of technologies. You may be familiar with 
 
 A good starting point is the list of [software](https://github.com/MCT-master/Guides/wiki/The-software-you-need) used in MCT. The list explains the purpose for which the specific software is used, and if you can use an alternative you may be already familiar with. The list also include links to download and install, which we recommend you to do beforehand. Most of these software tools are fairly intuitive and you will learn while using them. For others we included a link to simple video tutorials.
 
-
+<br>
 
 ## Programming Languages and Tools
 
@@ -16,6 +16,7 @@ In the MCT programme we use two programming language:
 * [Python](https://www.python.org/): a general purpose programming language
 * [Pure Data](https://puredata.info/): an audio-specific visual programming language
 * [GitHub](https://github.com/): an Internet-based collaborative version-control based on Git
+
 <br>
 
 ### Python
