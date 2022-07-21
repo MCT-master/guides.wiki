@@ -42,7 +42,10 @@ Alternatively, you can follow this [tutorial](http://www.pd-tutorial.com/english
 
 ## GitHub
 
-Depending on your background, it may take a little bit longer to get familiar with Github and digest the concepts of Git (a version control system). If you are new to Git and GitHub, we recommend to follow the [Git and GitHub for Poets](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV) tutorial series and to experiment on your own Git repository and playing around with it. During the programme you will often create blog posts on the [The MCT Blog](https://mct-master.github.io/) which is based on GitHub Pages. This require you to pull, commit and push contents to a GitHub repository.
+Depending on your background, it may take a little bit longer to get familiar with Github and digest key concepts of Git (a version control system). If you are new to Git and GitHub, we recommend you to follow this set of video tutorials and experiment key concepts crating and playing around with your own repository. We recommend you to install Github Desktop and/or Git (command line), as well as creating an account on GitHub beforehand, as described in the list of [software](https://github.com/MCT-master/Guides/wiki/The-software-you-need). During the programme you will often create blog posts on the [The MCT Blog](https://mct-master.github.io/) which is based on GitHub Pages. This require you to pull, commit and push contents to a GitHub repository.
 
+[![GitHubTutorial](https://i.ytimg.com/vi/BCQHnlnPusY/hqdefault.jpg)](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
+
+<br>
 
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
