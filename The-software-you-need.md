@@ -5,7 +5,7 @@
 
 In the MCT programme we make use of a variety of software and platforms. Our policy prioritizes systems that are open-source or free, cross-platform and widely used in academia and/or in the industry. The software listed below are used in different courses throughout the programme. Installing and testing them in advance will save you precious time later on. All recommended software do not require any paid license, and they work on all common operating systems such as Windows, MacOSX and Linux. Moreover, you can also consider starting to get familiar with them by following the basic video tutorials we recommend. The list also includes a few accounts that you should create to access resources relevant to the programme. 
 
-** Software, platforms and accounts**:
+**Software, platforms and accounts**:
 * [GitHub](#github) (version control system)
 * [Visual Studio Code](#visual-studio-code) (source-code editor)
 * [Canvas](#canvas) (UiO learning management system)
