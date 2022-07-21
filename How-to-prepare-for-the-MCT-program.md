@@ -16,6 +16,8 @@ In the MCT programme we use two programming language:
 * [Python](https://www.python.org/): a general purpose programming language
 * [Pure Data](https://puredata.info/): an audio-specific visual programming language
 
+<br>
+
 ### Python
 
 Compared to a software application, it will take you a little longer to get used to a new programming languages. If you are new to text-based programming or new to Python we strongly recommend you to follow this online course in preparation for the beginning of the MCT programme. Python is a beginner friendly and easy to learn language. The course is 6 hours long but you can learn most basic concepts just by following the first two hours. These will definitely help you in having a smooth start with the MCT programme. If you want to gain a deeper knowledge of Python language you can follow the first four hours.
@@ -26,6 +28,8 @@ This Python online course is based on [PyCharm](https://www.jetbrains.com/pychar
 
 In the MCT programme, we will often run Python programs in the [Jupiter Notebook](https://jupyter.org/) which you will get by installing [Anaconda](https://www.anaconda.com/products/individual) as described in the list of [software](https://github.com/MCT-master/Guides/wiki/The-software-you-need).
 
+<br>
+
 ### Pure Data
 
 Visual programming languages, such as Pure Data, are generally easier to use than text-based programming environments. However is you are already very proficient with imperative text-based programming languages, you may find visual programming language a little confusing at the beginning. If you are familiar with Max/MSP you are also familiar with Pure Data as the two environment share a lot of similarities and are conceptually identical (however, small differences exists). The following set of 12 video tutorial are a good starting point to get familiar with Pure Data. We recommend using Pure Data "vanilla" as described in the list of [software](https://github.com/MCT-master/Guides/wiki/The-software-you-need). 
@@ -33,6 +37,8 @@ Visual programming languages, such as Pure Data, are generally easier to use tha
 [![PureDataTutorial](https://img.youtube.com/vi/Q-SbwrzF4mI/0.jpg)](https://www.youtube.com/channel/UCdRHD62dPCjUIdnB3OyS-DQ "PureDataTutorial")
 
 Alternatively, you can follow this [tutorial](http://www.pd-tutorial.com/english/index.html) or explore the [comprehensive list of tutorials](https://puredata.info/docs/tutorials) on the Pure Data website.
+
+<br>
 
 ## GitHub
 
