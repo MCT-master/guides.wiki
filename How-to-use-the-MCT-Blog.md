@@ -2,7 +2,7 @@
 
 [[/assets/img/mct-banner.jpg|Banner]]
 
-The MCT Blog is lead by students of Master's programme in Music, Communication & Technology (MCT). The blog is a platform to share publicly the outcomes of individual and group projects and reflect on technological issues with a humanistic perspective.
+The MCT Blog is lead by students of the master's programme in Music, Communication & Technology (MCT). The blog is a platform to share publicly the outcomes of individual and group projects and reflect on technological issues with a technological-humanistic perspective.
 
 This guide includes essential information on how to post on the MCT Blog. The guide covers the technical aspects only. Usually blog posts are written for the general public, therefore language and style should be significantly different than academic articles (as most papers you write in the MCT master's programme), in which the expect the reader to be knowledgeable in a specific field. For more information on how to organize contents and create a good blog post, refer to following articles:
 * [The 8 Essential Elements Of A Successful Blog Post](https://www.forbes.com/sites/allbusiness/2018/04/20/the-8-essential-elements-of-a-successful-blog-post/#5cf1d3de58fc)
