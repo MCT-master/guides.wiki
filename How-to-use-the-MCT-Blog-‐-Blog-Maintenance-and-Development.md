@@ -35,5 +35,6 @@ When modifying the blog source code, you should always carry out extensive testi
 
 If you want to experiment with the development of the MCT Blog, it is recommended that you [fork](https://www.youtube.com/watch?v=HbSjyU2vf6Y) the repository into your account, where you can mess it up as much as you want. If you think that you have implemented something worth integrating in the MCT Blog, you can eventually submit a pull request. We do not recommend creating and working on branches. Although your GitHub account has sufficient credentials for merging branches and for approving push requests, you should always discuss the changes you are proposing with other users of the MCT Blog and with the MCT Programme Coordinator before including these in the master branch (which is the branch from which GitHub Pages takes the contents to build the static version of the blog). For minor bug fix, or for modification already extensively discussed in the issue tracking system there is no need for approval by users and administrators.
 
+<br>
 
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
