@@ -28,7 +28,7 @@ Another great feature in Canvas is its calendar. All MCT workshops, seminars, as
 
 If you have more questions about how to use Canvas, we suggest you visit these pages for more in-depth information about its various features:
 
-* [UiO's official "Canvas or Students" page](https://www.uio.no/english/services/it/education/canvas/help/student/)
+* [UiO "Canvas or Students" page](https://www.uio.no/english/services/it/education/canvas/help/student/)
 * [Canvas student guide](https://community.canvaslms.com/docs/DOC-10701)
 
 # Contact
