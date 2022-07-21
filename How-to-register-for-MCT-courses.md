@@ -6,9 +6,9 @@ You can register for MCT courses following the generic [UiO guidelines](https://
 
 **There are few registration tasks you have to do:**
 
-1. [Pay the semester fee](#semester-fee).
-2. [Sign up for the correct courses in Studentweb](#course-registration).
-3. [Get a physical student card (only first semester)](#student-card).
+1. [Pay the semester fee](#semester-fee)
+2. [Sign up for the correct courses in Studentweb](#course-registration)
+3. [Get a physical student card (only first semester)](#student-card)
 <br/>
 
 # Semester Fee
