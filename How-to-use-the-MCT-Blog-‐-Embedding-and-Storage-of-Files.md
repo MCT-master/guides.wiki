@@ -1,5 +1,7 @@
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
 
+<br>
+
 ## Storage of Files for the MCT Blog
 
 Blog posts do not only contain text. Most of the time these include images, videos, audio, code, and other documents. Contents that you source elsewhere can be embedded in blog posts (e.g. videos from Youtube or Vimeo, audio from Soundcloud) by giving credit to the original creator. 
@@ -11,9 +13,13 @@ Original contents that you create for the blog **must** be stored either in the 
 
 Therefore, do not use any of your personal cloud storage services or open hosting services to host data for the MCT Blog. Also multimedia material that you source online, especially images, are not likely to remain there forever. It is recommended that you download them (if allowed) and upload the files (after renaming, more on this later) on the GitHub repository or in the MCT Shard Drive. In the blog post, you should always give credits to the original authors.
 
+<br>
+
 ### File Naming
 
 All files that you upload in the GitHub repository or in the MCT Shard Drive for embedding in a blog post must be names according to the following format `YYYY_MM_DD_username_filename.extension`where *YYYY* is the year of the associate blog post, *MM* is the month of the associate blog post, *DD* is the day of the associate blog post, *username* is your UiO username, *filename* described the contents of the file, and *.extension* is the extension associated with the file type (e.g. .jpg, .mp4, .mp3, etc.). *MM* and *DD* should always be two digits (i.e. do not use *2020_1_1_username_filename.extension* for the first of January 2020, but *2020_01_01_username_filename.extension*). Spaces or special characters are not allowed in the file names. It is possible that files are associated or embedded in more than one blog post, in that case the date should be related to the oldest blog post (i.e. where you embedded or lined the files first).
+
+<br>
 
 ### File Storage
 
@@ -28,6 +34,8 @@ Files must be stored in the folders specified in the following guidelines. You s
 - **Code** - When sharing code through the blog it may not be possible to comply with all the guidelines stated above. In particular, you may have more than one file as part of a program, and following the naming format detailed above may be very impractical. Instead, you should keep all your source files in a folder named `YYYY_MM_DD_username_foldername`. If you want to make your code available for download through the blog, zip the folder, and store the resulting file `YYYY_MM_DD_username_foldername.zip` in `MCT Shared Drive/MCT Blog/assets/code/`. After, you need to make it publicly accessible through their link by selecting *Get shareable link* and change *Restricted* to *Anyone with the link* (the permission on the right should stay to *Viewer*). Instead, if your code can be executed within the browser (such as a JavaScript program you wish to embed in your post using some HTML coding), do not compress the folder, but copy it in /assets/code/ of the GitHub repository (and remember to commit and push the changes). If you need to access or link this code externally (i.e. outside the blog) you can add your folder and file name to the following URL `https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/code/`.
 
 [![filenaming and storage](assets/img/videotut/mct_guides_blog_previmg_part3_step0.jpg)](https://uio-my.sharepoint.com/:v:/g/personal/stefanof_uio_no/ES31LZGnH1RDmA7GB2iKnbgBf4tsjYW4VA1OJf_PC3GGLg?e=pThdwp)
+
+<br>
 
 ## Embedding Multimedia Files
 
@@ -116,5 +124,7 @@ Files must be stored in the folders specified in the following guidelines. You s
      where, *Caption Text* is the caption (optional but recommended) displayed below the video. We recommend using the HTML <figure> tag to have better control over the alignment of the audio player in the post layout and for including the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. However this time these are related to *iframe* rather than to the video. Since the *iframe* does not know the resolution of the video, if *width* is left to auto the video may appear fairly small in the post. It is recommended to set *width* and *height* to the exact resolution of your video file (e.g. width=1280 height=800) or to smaller values scaled down proportionally (e.g. width=768 height=480). You may have to set the value  For more options and attributes check out the documentation of the HTML [\<iframe\>](https://www.w3schools.com/html/html_iframe.asp) element.
 
 [![embedding images](assets/img/videotut/mct_guides_blog_previmg_part3_step1.jpg)](https://uio-my.sharepoint.com/:v:/g/personal/stefanof_uio_no/EVFHVWOVohdFgQy05Lk-Y2sB3anSxffcKoJkcwrtBQW7dw?e=aD117Z)
+
+<br>
 
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
