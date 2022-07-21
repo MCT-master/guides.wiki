@@ -12,6 +12,8 @@ The current version of minima used in GitHub Pages is 2.5.1 which source code is
 
 Finally, the folder `utils` includes additional scripts and utilities to enhance blog's functionality, usability and appearance, as detailed in the associated [readme file](https://github.com/MCT-master/mct-master.github.io/tree/master/utils).
 
+<br>
+
 ### Maintenance
 The following maintenance tasks should be performed every quarter:
 * delete outdated drafts in the folder `_posts_draft`
@@ -23,6 +25,7 @@ The following maintenance tasks should be performed every quarter:
 
 The various `.gitignore` files in the various folders of the repository and the `pre-commit` hook should help in preventing that files or files not properly named are committed and pushed in the repository.
 
+<br>
 
 ### Development
 
