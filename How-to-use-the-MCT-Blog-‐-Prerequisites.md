@@ -3,13 +3,13 @@
 In order to post and work on the MCT Blog you need the following:
 * a GitHub account and request access to the [MCT-master](https://github.com/MCT-master) repositories
 * a UiO account to enable the UiO G Suite and request access to the MCT Shared G Drive
-* install GitHub Desktop (or command line equivalent)
+* install GitHub Desktop
 * install VS Code and the recommended extensions
 * install Jekyll
 
-For detailed instruction on the above, refer to the guide [The software you need](https://github.com/MCT-master/Guides/wiki/The-software-you-need/).
+For detailed instruction on the above, refer to [the software you need](https://github.com/MCT-master/Guides/wiki/The-software-you-need/) guide.
 
-If you are familiar with the command line version of Git and you prefer to use that, you should be able to easily replicate all the steps of this guide involving GitHub Desktop. Similarly, if you have your own preferred text editor, you should be able to replicate all the steps involving Atom.
+If you are familiar with the command line version of Git and you prefer to use that, you should be able to easily replicate all the steps of this guide involving GitHub Desktop. The video tutorials in this guide were developed using [Atom](https://atom.io/) as a source-code editor. Atom (developed by GitHub) used to be the preferred source-code editor for the MCT programme, until it was discontinued and replaced by VS Code (developed by Microsoft, which acquired GitHub). You should be able to replicate all steps using VS Code (or your own preferred editor) instead of Atom, as the two editors are fairly similar and we only make a basic usage.
 
 Blog posts are written in [Markdown](https://en.wikipedia.org/wiki/Markdown), which is a simple plain text formatting syntax aimed at making writing for the internet easier. Here you find an details on the [basic Markdown syntax](https://www.markdownguide.org/basic-syntax/). If you want to experiment and try out writing Markdown, you can try this [demo](https://markdown-it.github.io/).
 
