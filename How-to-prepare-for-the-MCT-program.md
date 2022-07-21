@@ -10,12 +10,12 @@ A good starting point is the list of [software](https://github.com/MCT-master/Gu
 
 
 
-## Programming Languages
+## Programming Languages and Tools
 
 In the MCT programme we use two programming language:
 * [Python](https://www.python.org/): a general purpose programming language
 * [Pure Data](https://puredata.info/): an audio-specific visual programming language
-
+* [GitHub](https://github.com/): an Internet-based collaborative version-control based on Git
 <br>
 
 ### Python
