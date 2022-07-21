@@ -1,5 +1,7 @@
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
 
+<br>
+
 ## Create your own page
 
 If you open any post on the MCT Blog you will notice that is possible to click on most author's name. This will lead you to a page that includes all works produced by the specific author. It is possible to access the same page clicking on the name listed in the [About](https://mct-master.github.io/about/) page, which are organized by intake and by affiliated institution. The author pages are static and can be accessed by a unique URL. You can use your author's page as your personal MCT portfolio (they will not be deleted after graduation).
