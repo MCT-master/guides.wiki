@@ -32,8 +32,6 @@ Visual programming languages, such as Pure Data, are generally easier to use tha
 
 [![PureDataTutorial](https://img.youtube.com/vi/Q-SbwrzF4mI/0.jpg)](https://www.youtube.com/channel/UCdRHD62dPCjUIdnB3OyS-DQ "PureDataTutorial")
 
-The set of 12 video tutorials is still under development and while incomplete you can refer to [this](https://www.youtube.com/playlist?list=PL12DC9A161) set of tutorials, which which is older and based on Pure Data "extended" that is no longer supported (you should skip tutorials on GEM or using also other external software you may not have).
-
 Alternatively, you can follow this [tutorial](http://www.pd-tutorial.com/english/index.html) or explore the [comprehensive list of tutorials](https://puredata.info/docs/tutorials) on the Pure Data website.
 
 ## GitHub
