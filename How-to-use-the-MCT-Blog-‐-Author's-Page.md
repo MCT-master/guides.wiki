@@ -38,4 +38,6 @@ You can customize your author page by editing the `firstnamelastname.md` you cre
        
 [![creating an authors page](assets/img/videotut/mct_guides_blog_previmg_part4.jpg)](https://uio-my.sharepoint.com/:v:/g/personal/stefanof_uio_no/EVFHVWOVohdFgQy05Lk-Y2sB3anSxffcKoJkcwrtBQW7dw?e=gljxjQ)
 
+<br>
+
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
