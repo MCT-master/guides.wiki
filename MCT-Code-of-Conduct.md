@@ -4,6 +4,8 @@
 
 MCT students and teachers have formulated a set of principles and values that should be maintained and upheld by everyone. This is important not only because it creates a necessary ethical and moral framework, but because it gives students a unique chance to collectively discuss and reflect on these matters as well as influence the programme's general conduct. This code of conduct is revised and updated every year by students and teachers. 
 
+<br/>
+
 ## Principles
 * Communicate clearly
 * Listen to others
@@ -19,6 +21,8 @@ MCT students and teachers have formulated a set of principles and values that sh
 * Follow guidelines
 * Define expectations
 
+<br/>
+
 ## Values
 * Open-mindedness 
 * Respectfulness 
@@ -31,14 +35,22 @@ MCT students and teachers have formulated a set of principles and values that sh
 * Playfulness
 * Open-collaboration
 
+<br/>
+
 ### Report problems
 If you wish to report problems anonymously you can use the [UiO Speak up online form](https://www.uio.no/english/studies/contact/speak-up/).
+
+<br/>
 
 ### Consent
 During the programme, you will most likely deal with photograph, filming and recording of other people. In these cases, we should **always** ask any recognizable people a written consent before sharing that content.
 
+<br/>
+
 ### Copyright
 We favor [open licenses](https://creativecommons.org/licenses/) when possible.
+
+<br/>
 
 ### GDPR
 * [UiO Privacy Protection and Research Papers](https://www.uio.no/english/studies/examinations/privacy-protection/)
@@ -47,5 +59,6 @@ We favor [open licenses](https://creativecommons.org/licenses/) when possible.
 * [NDS Notification Form](https://nsd.no/personvernombud/en/notify/meldeskjema?eng)
 * [GDPR Homepage](https://gdpr-info.eu/)
 
+<br/>
 
 **[< Back to Home](https://github.com/MCT-master/Guides/wiki)**
