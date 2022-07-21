@@ -1,5 +1,7 @@
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
 
+<br>
+
 In order to post and work on the MCT Blog you need the following:
 * a GitHub account and request access to the [MCT-master](https://github.com/MCT-master) repositories
 * a UiO account to enable the UiO G Suite and request access to the MCT Shared G Drive
@@ -19,7 +21,6 @@ If you need more guidance with Markdown, you can follow this short crash course.
 
 [![MarkdownTutorial](http://img.youtube.com/vi/HUBNt18RFbo/0.jpg)](http://www.youtube.com/watch?v=HUBNt18RFbo "MarkdownTutorial")
 
-
-
+<br>
 
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
