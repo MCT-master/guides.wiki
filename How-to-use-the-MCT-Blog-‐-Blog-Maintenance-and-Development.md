@@ -1,5 +1,7 @@
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
 
+<br>
+
 The MCT Blog is based on [Github Pages](https://pages.github.com/). GitHub Pages is a static web hosting service offered by GitHub for hosting blogs or project documentation. All GitHub Pages content is stored in Git repository, either as files served to visitors verbatim or in Markdown format. GitHub is seamlessly integrated with [Jekyll](https://jekyllrb.com/) static web site and blog generator and [GitHub continuous integration](https://github.com/marketplace/category/continuous-integration) pipelines (not used). Each time the content source is updated, Jekyll regenerates the blog and automatically serves it via GitHub Pages infrastructure.
 
 Using a blog based on Github Pages allows for both ease of use and for advanced web development through a variety of languages in individual posts as well as for the organization of the entire blog. By using the MCT Blog you will get familiar with several professionally-relevant tools.
