@@ -1,5 +1,7 @@
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
 
+<br>
+
 ## Step 0 - Cloning the mct-master.github.io repository
 
 This step is necessary only the the first time you use the blog, or when you use a different computer, or if you have previously deleted yout local copy of the repository.
