@@ -60,14 +60,14 @@ Files must be stored in the folders specified in the following guidelines. You s
 
 - **Embedding images using HTML** - Embedding an image using HTML allows you to have better control over the image size, layout, and you can add a caption as well. To embed an image in HTML create use the following code
    - For images stored in the GitHub repository
-     ```  
+     ```HTML  
      <figure style="float: none">
         <img src="/assets/image/YYYY_MMDD_username_filename.jpg" alt="Alternate Text" title="Image Title" width="auto" />
         <figcaption>Caption Text</figcaption>
      </figure>
      ```
    - For images stored in the MCT Shared Drive repository
-     ```  
+     ```HTML  
      <figure style="float: none">
         <img src="https://drive.google.com/uc?&id=DRIVE_FILE_ID" alt="Alternate Text" title="Image Title" width="auto" />
         <figcaption>Caption Text</figcaption>
@@ -81,16 +81,16 @@ Files must be stored in the folders specified in the following guidelines. You s
 
 - **Featured image in the frontmatter** - Featured images must be small enough in size to be stored in the GitHub repository. Featured images stored in MCT Shared Drive take significantly longer to load (use this only for testing purposes - if needed - during the development phase of your blog post). For the features image in the frontmatter of a blog post use the following code
    - For images stored in the GitHub repository
-     ```  
+     ``` 
      image: /assets/image/YYYY_MMDD_username_filename.jpg
      ```
    - For images stored in the MCT Shared Drive repository (only for temporary testing purposes)
-     ```  
+     ``` 
      image: https://drive.google.com/uc?&id=DRIVE_FILE_ID
      ```
   
 - **Embedding audio using HTML** - To embed audio in HTML use the following code
-     ```
+     ```HTML
      <figure style="float: none">
        <audio controls>
          <source src="https://drive.google.com/uc?&id=DRIVE_FILE_ID" type="audio/mpeg">
@@ -102,13 +102,22 @@ Files must be stored in the folders specified in the following guidelines. You s
      where, *Alternate Text* is the text that will be displayed if the browser does not support the HTML audio tag or if the audio file is not found at the specified address (e.g. wrong or broken link), and *Caption Text* is the caption (optional but recommended) displayed below the audio player. The field *type* must be aligned with the actual audio file format (e.g. *audio/mpeg* for file.mp3 and *audio/wav* for file.wav). As stated above, we recommend a compressed format for audio embedding. We recommend using the HTML <figure> tag to have better control over the alignment of the audio player in the post layout and for including the caption. For more options and attributes (such as volume, autoplay, loop, etc.) check out the documentation of the HTML [\<audio\>](https://www.w3schools.com/html/html5_audio.asp) element. Alternatively you can integrate an audio player that also displays the waveform, as in this [post](https://mct-master.github.io/portal/2022/04/11/aleksati-5g-nmp.html) (for details, refer to the post [source code](https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/_posts/2022-04-02-aleksati-5g-nmp.md)).
 
 - **Embedding videos using HTML** - To embed videos in HTML use the following code
-     ``` 
+     ```HTML 
      <figure style="float: none">
         <iframe src="https://drive.google.com/file/d/DRIVE_FILE_ID/preview" width="auto" frameborder="0" allowfullscreen></iframe>
         <figcaption>Caption Text</figcaption>
      </figure>
      ```
-     where, *Caption Text* is the caption (optional but recommended) displayed below the video. We recommend using the HTML <figure> tag to have better control over the alignment of the audio player in the post layout and for including the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. However this time these are related to *iframe* rather than to the video. Since the *iframe* does not know the resolution of the video, if *width* is left to auto the video may appear fairly small in the post. It is recommended to set *width* and *height* to the exact resolution of your video file (e.g. width=1280 height=800) or to smaller values scaled down proportionally (e.g. width=768 height=480). You may have to set the value  For more options and attributes check out the documentation of the HTML [\<iframe\>](https://www.w3schools.com/html/html_iframe.asp) element. We recommend compressed format for video embedding. You must ensure that your mp4 media format is supported by most browsers (e.g. MPG H264 AAC). If you are not sure, or if your video does not playback properly (e.g. audio only), consider transcoding it to standard mp4 using this online [service](https://cloudconvert.com/). After uploading videos to the MCT Shared G Drive, you must wait for several minutes for the online video preview to be generated (it can be up to one hour for video files of about 1 GB). Additionally, you can consider using the HTML [\<video\>](https://www.w3schools.com/html/html5_video.asp) player (in this case you must set `src="https://drive.google.com/uc?&id=DRIVE_FILE_ID"`), which allows [functionalities](https://blog.addpipe.com/10-advanced-features-in-html5-video-player/) such as autoplay, loop, thumbnail selection, etc. 
+     where, *Caption Text* is the caption (optional but recommended) displayed below the video. We recommend using the HTML <figure> tag to have better control over the alignment of the audio player in the post layout and for including the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. However this time these are related to *iframe* rather than to the video. Since the *iframe* does not know the resolution of the video, if *width* is left to auto the video may appear fairly small in the post. It is recommended to set *width* and *height* to the exact resolution of your video file (e.g. width=1280 height=800) or to smaller values scaled down proportionally (e.g. width=768 height=480). You may have to set the value  For more options and attributes check out the documentation of the HTML [\<iframe\>](https://www.w3schools.com/html/html_iframe.asp) element. We recommend compressed format for video embedding. You must ensure that your mp4 media format is supported by most browsers (e.g. MPG H264 AAC). If you are not sure, or if your video does not playback properly (e.g. audio only), consider transcoding it to standard mp4 using this online [service](https://cloudconvert.com/). After uploading videos to the MCT Shared G Drive, you must wait for several minutes for the online video preview to be generated (it can be up to one hour for video files of about 1 GB).
+     Moreover, you can use the HTML [\<video\>](https://www.w3schools.com/html/html5_video.asp) player which allows many more [functionalities](https://blog.addpipe.com/10-advanced-features-in-html5-video-player/) such as autoplay, loop, thumbnail selection, etc. In this case, use the following code (it may not work with very large videos stored in the MCT Shared G Drive): 
+     ```HTML 
+     <figure style="float: none">
+       <video width="auto" controls>
+         <source src="https://drive.google.com/uc?&id=DRIVE_FILE_ID" type='video/mp4'>
+       </video>
+       <figcaption>Caption Text</figcaption>
+     </figure>
+     ```
 
 [![embedding images](assets/img/videotut/mct_guides_blog_previmg_part3_step1.jpg)](https://uio-my.sharepoint.com/:v:/g/personal/stefanof_uio_no/EVFHVWOVohdFgQy05Lk-Y2sB3anSxffcKoJkcwrtBQW7dw?e=aD117Z)
 
