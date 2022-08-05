@@ -77,6 +77,7 @@ Your UiO account give you access to [Microsoft 365](https://www.uio.no/english/s
 ### Pure Data
 [Pure Data](https://puredata.info/) is the domain-specific visual programming language for audio, music and multimedia that we use in the MCT programme. You should download and install the "vanilla" version of Pure Data, additional libraries and externals will be installed based on specific needs.
 
+<br>
 
 ### Zotero
 [Zotero](https://www.zotero.org/download/) is a free and open-source reference management software to manage bibliographic data and related research materials. Moreover, Zotero drastically simplifies the process of includign citations and references in your documents, such as papers and theses. You should consider to install as well a connector for your preferred browser and plugins for your preferred word processor. It is also recommended that you create an account in Zotero to synchronize and backup your library (enter account info under preferences, sync). To get familiar with Zotero, you can follow this short [video tutorial](https://youtu.be/Hm0TboOcAuM).
