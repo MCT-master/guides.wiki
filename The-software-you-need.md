@@ -10,7 +10,7 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 * [Visual Studio Code](#visual-studio-code) (source-code editor)
 * [Canvas](#canvas) (UiO learning management system)
 * [UiO G Suite](#uio-g-suite) (cloud-based content storage)
-* [UiO OneDrive](#uio-one-drive) (cloud-based content storage)
+* [UiO OneDrive](#uio-onedrive) (cloud-based content storage)
 * [Discord](#discord) (student communication platform)
 * [Zoom](#zoom) (video-conferencing tool)
 * [Overleaf](#overleaf) (online LaTex editor)
