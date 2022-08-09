@@ -3,11 +3,11 @@
 <br>
 
 In order to post and work on the MCT Blog you need the following:
-* a GitHub account and request access to the [MCT-master](https://github.com/MCT-master) repositories
+* a [GitHub account](https://github.com/MCT-master/Guides/wiki/The-software-you-need/#github) and request access to the [MCT-master](https://github.com/MCT-master) repositories
 * a UiO account to enable the UiO G Suite and request access to the MCT Shared G Drive
-* install GitHub Desktop
-* install VS Code and the recommended extensions
-* install Jekyll
+* install [GitHub Desktop](https://github.com/MCT-master/Guides/wiki/The-software-you-need/#github)
+* install [VS Code and the recommended extensions](https://github.com/MCT-master/Guides/wiki/The-software-you-need/#visual-studio-code)
+* install [Jekyll](https://github.com/MCT-master/Guides/wiki/The-software-you-need/#jekyll)
 
 For detailed instruction on the above, refer to [the software you need](https://github.com/MCT-master/Guides/wiki/The-software-you-need/) guide.
 
