@@ -25,7 +25,7 @@ All files that you upload in the GitHub repository (under the `asset` folder) or
 
 Files must be stored in the folders specified in the following guidelines. You should always use the existing folders and never create new folders or sub-folders. Upload files that are only embedded, integrated or linked in blog posts. Uploaded files that are not integrated in any blog post must be removed.
 
-- **Images below 300 KB** - Images below 300 KB can be stored in the sub-folder of the GitHub repository `/assets/image/`. Only the following file extensions are allowed: *.jpg*, *.jpeg*, *.svg*, *.webp* and *.png*. After copying the image to the folder you have to commit and push the changes to the online repository. It is recommended that you do this when the together with your post, when this is ready for publication. Most, if not all, images for your blog post should be within the 300 KB limit. Images for the web are usually optimized to be small in size, allowing fast page loading and requiring less data to be transmitted. We recommend using *.jpg* for most images, since you can reduce the file size by both resizing the image and by changing the [quality](https://docs.gimp.org/en/gimp-tutorial-quickie-jpeg.html) parameter. It is very important that you optimize the size of the features image you select for your blog post (ideally not more than 100 KB and 300x300 pixels). Pictures taken with your mobile phone or digital cameras must be significantly resized (original size likely to be of several MB). There is no reason to embed an image of several megapixels when most screens has way less than one megapixel to display an image. To resize and compress images you can use [GIMP](https://www.gimp.org/downloads/).
+- **Images below 300 KB** - Images below 300 KB can be stored in the sub-folder of the GitHub repository `/assets/image/`. Only the following file extensions are allowed: *.jpg*, *.jpeg*, *.svg*, *.webp* and *.png*. Jpg compression is recommended as it can provides the smallest file size and it allows to set the quality level (tradeoff between image quality and size). After copying the image to the folder you have to commit and push the changes to the online repository. It is recommended that you do this when the together with your post, when this is ready for publication. Most, if not all, images for your blog post should be within the 300 KB limit. Images for the web are usually optimized to be small in size, allowing fast page loading and requiring less data to be transmitted. We recommend using *.jpg* for most images, since you can reduce the file size by both resizing the image and by changing the [quality](https://docs.gimp.org/en/gimp-tutorial-quickie-jpeg.html) parameter. It is very important that you optimize the size of the features image you select for your blog post (ideally not more than 100 KB and 300x300 pixels). Pictures taken with your mobile phone or digital cameras must be significantly resized (original size likely to be of several MB). There is no reason to embed an image of several megapixels when most screens has way less than one megapixel to display an image. To resize and compress images you can use [GIMP](https://www.gimp.org/downloads/).
 
 - **Images above 300 KB** - Sometime you may want to share in your blog post high resolution images. These can be of any size and any extension. You can make large images available for download (recommended), or embed with an **iframe** allowing users to zoom in and see the details of the image. An exception to this rule are GIF animated images, which are usually large in file size but suitable for embedding. Images exceeding 300 KB must be stored in the UiO Vortex blog folder under `/assets/image/`. You can upload files using your browser after logging in to [UiO Vortex](https://www-adm.uio.no/english/studies/programmes/mct-master/blog/assets/?vrtx=admin). Go to the right subfolder and click the button *Upload file*. When uploading the file, tick the box *Publish automatically after upload* and ensure that the *Status* of the file is *Published* when the upload completes. Alternatively click on the uploaded file and then click on the *Publish* button on the following page.
 
@@ -39,24 +39,28 @@ Files must be stored in the folders specified in the following guidelines. You s
 
 ## Embedding Multimedia Files
 
-- **Understanding the DRIVE_FILE_ID** In order to embed or link files stored in the MCT Shared Drive you need get the `DRIVE_FILE_ID` of the file that you uploaded. To do this, right click on the file in the MCT Shared Drive, select *Get shareable link*. The `DRIVE_FILE_ID` is the long alpha-numeric string between `https://drive.google.com/file/d/` and `/view?usp=sharing`. Mind that the string may contain also hyphens. The `DRIVE_FILE_ID` must be used in the code snippets provided below. The sharable link you get from in the MCT Shared Drive is not suitable for embedding the file nor for creating direct download links. The `DRIVE_FILE_ID` of a specific file in the MCT Shared Drive will never change even if you rename it or if you move it to a different folder, i.e. you do not have to update the Markdown or HTML code of your blog post. This is not valid for files stored in the GitHub repository. If these are renamed or moved, you must update the link in the the Markdown or HTML code of your blog post.
+- **Direct Download** - To create a direct download link use the following Markdown code  
+   - For files stored in the GitHub repository
+     ```  
+     [download link text](https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/assets/path_to_file)
+     ```
+   - For images stored in the UiO Vortex blog folder
+     ```
+     [download link text](https://www.uio.no/english/studies/programmes/mct-master/blog/assets/path_to_file)
+     ```  
+   where *download link text* is the text of the hyperlink, and *path_to_file* is the folder and filename to locate the specific file in the asset folder (case sensitive).
 
-- **Direct Download** - To create a direct download link for a file stored in the MCT Shared Drive use the following Markdown code  
-   ```  
-   [download link text](https://drive.google.com/uc?export=download&id=DRIVE_FILE_ID)
-   ```
-   where *download link text* is the text of the hyperlink.
 
 - **Embedding images using Markdown** - To embed an image in Markdown use the following code
    - For images stored in the GitHub repository
      ```  
      ![Alternate Text](/assets/image/YYYY_MMDD_username_filename.jpg "Image Title")
      ```
-   - For images stored in the MCT Shared Drive repository
+   - For images stored in the UiO Vortex blog folder
      ```  
-     ![Alternate Text](https://drive.google.com/uc?&id=DRIVE_FILE_ID "Image Title")
+     ![Alternate Text](https://www.uio.no/english/studies/programmes/mct-master/blog/assets/image/YYYY_MMDD_username_filename.jpg "Image Title")
      ```
-     where, *Alternate Text* is the text that will be displayed in the browser if the image is not found at the specified address (e.g. wrong or broken link), and *Image Title* is the title (optional) that will be displayed next to the pointer when hovering over the image. When visualizing the post using Markdown Preview Enhanced, you can right-click on the post and use the Image Helper to further simplify this process (do not use the image upload option as these will be uploaded elsewhere and not in the GitHub repository or in the MCT Shared Drive).
+     where, *Alternate Text* is the text that will be displayed in the browser if the image is not found at the specified address (e.g. wrong or broken link), and *Image Title* is the title (optional) that will be displayed next to the pointer when hovering over the image.
 
 - **Embedding images using HTML** - Embedding an image using HTML allows you to have better control over the image size, layout, and you can add a caption as well. To embed an image in HTML create use the following code
    - For images stored in the GitHub repository
@@ -66,10 +70,10 @@ Files must be stored in the folders specified in the following guidelines. You s
         <figcaption>Caption Text</figcaption>
      </figure>
      ```
-   - For images stored in the MCT Shared Drive repository
+   - For images stored in the UiO Vortex blog folder
      ```HTML  
      <figure style="float: none">
-        <img src="https://drive.google.com/uc?&id=DRIVE_FILE_ID" alt="Alternate Text" title="Image Title" width="auto" />
+        <img src="https://www.uio.no/english/studies/programmes/mct-master/blog/assets/image/YYYY_MMDD_username_filename.jpg" alt="Alternate Text" title="Image Title" width="auto" />
         <figcaption>Caption Text</figcaption>
      </figure>
      ```
@@ -79,45 +83,34 @@ Files must be stored in the folders specified in the following guidelines. You s
 
      The *width* field allows for detailed control of the image size. It is sufficient to specify the width since the content always preserves its aspect ratio. If set to *auto* the image will be sized to occupy as much space as possible, usually, the entire width of the text column, and the image will be dynamically resized when increasing-decreasing the size of the browser window (this will change the width of the text column). If set to a *percentage* (e.g. *50%*), the image will be sized to occupy exactly the specified percentage of the text column and also in this case it will be dynamically resized when increasing-decreasing the size of the browser window. Finally, if set to a specific *number*, you specify the exact size of the image in pixels (not dynamically resized). For more information, check out the documentation of the following HTML tags: [\<img\>](https://www.w3schools.com/tags/tag_img.asp), [\<figure\>](https://www.w3schools.com/tags/tag_figure.asp), and [\<figcaption\>](https://www.w3schools.com/tags/tag_figcaption.asp).
 
-- **Featured image in the frontmatter** - Featured images must be small enough in size to be stored in the GitHub repository. Featured images stored in MCT Shared Drive take significantly longer to load (use this only for testing purposes - if needed - during the development phase of your blog post). For the features image in the frontmatter of a blog post use the following code
-   - For images stored in the GitHub repository
+- **Featured image in the frontmatter** - Featured images must be small enough in size to be stored in the GitHub repository (ideally not more than 100 KB and 300x300 pixels). Featured images stored in the UiO Vortex blog folder may take significantly longer to load. For the features image in the frontmatter of a blog post use the following code
      ``` 
      image: /assets/image/YYYY_MMDD_username_filename.jpg
      ```
-   - For images stored in the MCT Shared Drive repository (only for temporary testing purposes)
-     ``` 
-     image: https://drive.google.com/uc?&id=DRIVE_FILE_ID
-     ```
   
-- **Embedding audio using HTML** - To embed audio in HTML use the following code
+- **Embedding audio using HTML** - To embed audio files in HTML use the following code
      ```HTML
      <figure style="float: none">
        <audio controls>
-         <source src="https://drive.google.com/uc?&id=DRIVE_FILE_ID" type="audio/mpeg">
+         <source src="https://www.uio.no/english/studies/programmes/mct-master/blog/assets/audio/YYYY_MMDD_username_filename.mp3" type="audio/mpeg">
          Alternate Text
        </audio>
        <figcaption>Text Caption</figcaption>
      </figure>
      ```
-     where, *Alternate Text* is the text that will be displayed if the browser does not support the HTML audio tag or if the audio file is not found at the specified address (e.g. wrong or broken link), and *Caption Text* is the caption (optional but recommended) displayed below the audio player. The field *type* must be aligned with the actual audio file format (e.g. *audio/mpeg* for file.mp3 and *audio/wav* for file.wav). As stated above, we recommend a compressed format for audio embedding. We recommend using the HTML <figure> tag to have better control over the alignment of the audio player in the post layout and for including the caption. For more options and attributes (such as volume, autoplay, loop, etc.) check out the documentation of the HTML [\<audio\>](https://www.w3schools.com/html/html5_audio.asp) element. Alternatively you can integrate an audio player that also displays the waveform, as in this [post](https://mct-master.github.io/portal/2022/04/11/aleksati-5g-nmp.html) (for details, refer to the post [source code](https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/_posts/2022-04-02-aleksati-5g-nmp.md)).
+     where, *Alternate Text* is the text that will be displayed if the browser does not support the HTML audio tag or if the audio file is not found at the specified address (e.g. wrong or broken link), and *Caption Text* is the caption (optional but recommended) displayed below the audio player. The field *type* must be aligned with the actual audio file format (e.g. *audio/mpeg* for file.mp3, *audio/ogg* for file.ogg, or *audio/wav* for file.wav). As stated above, we recommend a compressed format for audio embedding. We recommend using the HTML <figure> tag to have better control over the alignment of the audio player in the post layout and for including the caption. For more options and attributes (such as volume, autoplay, loop, etc.) check out the documentation of the HTML [\<audio\>](https://www.w3schools.com/html/html5_audio.asp) element. Alternatively you can integrate an audio player that also displays the waveform, as in this [post](https://mct-master.github.io/portal/2022/04/11/aleksati-5g-nmp.html) (for details, refer to the post [source code](https://raw.githubusercontent.com/MCT-master/mct-master.github.io/master/_posts/2022-04-02-aleksati-5g-nmp.md)).
 
 - **Embedding videos using HTML** - To embed videos in HTML use the following code
      ```HTML 
      <figure style="float: none">
-        <iframe src="https://drive.google.com/file/d/DRIVE_FILE_ID/preview" width="auto" frameborder="0" allowfullscreen></iframe>
-        <figcaption>Caption Text</figcaption>
-     </figure>
-     ```
-     where, *Caption Text* is the caption (optional but recommended) displayed below the video. We recommend using the HTML <figure> tag to have better control over the alignment of the audio player in the post layout and for including the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. However this time these are related to *iframe* rather than to the video. Since the *iframe* does not know the resolution of the video, if *width* is left to auto the video may appear fairly small in the post. It is recommended to set *width* and *height* to the exact resolution of your video file (e.g. width=1280 height=800) or to smaller values scaled down proportionally (e.g. width=768 height=480). You may have to set the value  For more options and attributes check out the documentation of the HTML [\<iframe\>](https://www.w3schools.com/html/html_iframe.asp) element. We recommend compressed format for video embedding. You must ensure that your mp4 media format is supported by most browsers (e.g. MPG H264 AAC). If you are not sure, or if your video does not playback properly (e.g. audio only), consider transcoding it to standard mp4 using this online [service](https://cloudconvert.com/). After uploading videos to the MCT Shared G Drive, you must wait for several minutes for the online video preview to be generated (it can be up to one hour for video files of about 1 GB).
-     Moreover, you can use the HTML [\<video\>](https://www.w3schools.com/html/html5_video.asp) player which allows many more [functionalities](https://blog.addpipe.com/10-advanced-features-in-html5-video-player/) such as autoplay, loop, thumbnail selection, etc. In this case, use the following code (it may not work with very large videos stored in the MCT Shared G Drive): 
-     ```HTML 
-     <figure style="float: none">
        <video width="auto" controls>
-         <source src="https://drive.google.com/uc?&id=DRIVE_FILE_ID" type='video/mp4'>
+         <source src="https://www.uio.no/english/studies/programmes/mct-master/blog/assets/video/2021_03_02_henrikhs_lindsay_pianocow.mp4" type='video/mp4'>
        </video>
        <figcaption>Caption Text</figcaption>
      </figure>
      ```
+     where, *Caption Text* is the caption (optional but recommended) displayed below the video. We recommend using the HTML <figure> tag to have better control over the alignment of the audio player in the post layout and for including the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. If *width* is set to auto the video will show in its full resolution. If you want to change the size, it is recommended to set *width* only (e.g. width=800) as the *height* will be automatically scaled accordingly. Check out the HTML [\<video\>](https://www.w3schools.com/html/html5_video.asp) player for more [functionalities](https://blog.addpipe.com/10-advanced-features-in-html5-video-player/) such as autoplay, loop, thumbnail selection, etc.
+We recommend compressed format for video embedding. You must ensure that your mp4 media format is supported by most browsers (e.g. MPG H264 AAC). If you are not sure, or if your video does not playback properly (e.g. audio only), consider transcoding it to standard mp4 using this online [service](https://cloudconvert.com/).
 
 [![embedding images](assets/img/videotut/mct_guides_blog_previmg_part3_step1.jpg)](https://uio-my.sharepoint.com/:v:/g/personal/stefanof_uio_no/EVFHVWOVohdFgQy05Lk-Y2sB3anSxffcKoJkcwrtBQW7dw?e=aD117Z)
 
