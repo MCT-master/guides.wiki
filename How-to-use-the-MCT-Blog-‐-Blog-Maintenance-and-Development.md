@@ -20,7 +20,7 @@ Finally, the folder `utils` includes additional scripts and utilities to enhance
 The following maintenance tasks should be performed every quarter:
 * delete outdated drafts in the folder `_posts_draft`
 * find and resize large files in the folder /assets/images
-* find for files not properly named or not placed in the right folder of both GitHub repository and MCT Shared G Drive (ask the author to implement changes when needed)
+* find for files not properly named or not placed in the right folder of both GitHub repository and UiO Vortex blog folder (ask the author to implement changes when needed)
 * find and delete inappropriate files (if the file is particularly large notify the MCT Programme Coordinator because the file must be [removed from the repository's history](https://docs.github.com/en/github/managing-large-files/removing-files-from-a-repositorys-history)) 
 * check the consistency of all latest post from the last quarter (inspect from the blog homepage, ensure that all posts have date, title, authors, excerpt, and a reasonably sized featured image )
 * once a year reduce the repository overall size by removing files larger than 500 KB from the history (must be done by the MCT Programme Coo using [git filter-branch](https://docs.gitlab.com/ee/user/project/repository/reducing_the_repo_size_using_git.html))
