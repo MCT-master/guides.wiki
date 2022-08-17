@@ -2,9 +2,6 @@
 
 <br>
 
-* Path to GitHub blog repo media ```/assets/images/filename.extension```
-* Path to UiO Vortex folder media - ```https://www.uio.no/english/studies/programmes/mct-master/blog/assets/images/filename.extension```
-
 ## Storage of Files for the MCT Blog
 
 Blog posts do not only contain text. Most of the time posts integrate images, videos, audio, code, and other documents. Contents that you source elsewhere can be embedded in blog posts (e.g. videos from Youtube or Vimeo, audio from Soundcloud) by giving credit to the original creator. 
@@ -25,6 +22,9 @@ All files that you upload in the GitHub repository (under the `asset` folder) or
 <br>
 
 ### File Storage
+
+* Path to GitHub blog media folder ```/assets/images/filename.extension```
+* Path to UiO Vortex media folder - ```https://www.uio.no/english/studies/programmes/mct-master/blog/assets/images/filename.extension```
 
 Files must be stored in the folders specified in the following guidelines. You should always use the existing folders and never create new folders or sub-folders. Upload files that are only embedded, integrated or linked in blog posts. Uploaded files that are not integrated in any blog post must be removed.
 
