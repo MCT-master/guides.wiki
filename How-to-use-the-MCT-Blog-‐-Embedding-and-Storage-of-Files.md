@@ -116,9 +116,6 @@ Files must be stored in the folders specified in the following guidelines. You s
      where, *Caption Text* is the caption (optional but recommended) displayed below the video. We recommend using the HTML <figure> tag to have better control over the alignment of the audio player in the post layout and for including the caption. For the *width* and *height* fields, refer to the information above related to Embedding images using HTML. If *width* is set to auto the video will show in its full resolution. If you want to change the size, it is recommended to set *width* only (e.g. width=800) as the *height* will be automatically scaled accordingly. Check out the HTML [\<video\>](https://www.w3schools.com/html/html5_video.asp) player for more [functionalities](https://blog.addpipe.com/10-advanced-features-in-html5-video-player/) such as autoplay, loop, thumbnail selection, etc.
 We recommend compressed format for video embedding. You must ensure that your mp4 media format is supported by most browsers (e.g. MPG H264 AAC). If you are not sure, or if your video does not playback properly (e.g. audio only), consider transcoding it to standard mp4 using this online [service](https://cloudconvert.com/).
 
-**this video tutorial is outdated, it will be updated or removed soon**
-[![embedding images](assets/img/videotut/mct_guides_blog_previmg_part3_step1.jpg)](https://uio-my.sharepoint.com/:v:/g/personal/stefanof_uio_no/EVFHVWOVohdFgQy05Lk-Y2sB3anSxffcKoJkcwrtBQW7dw?e=aD117Z)
-
 <br>
 
 **[< Back to "How to use the MCT Blog"](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog)**
