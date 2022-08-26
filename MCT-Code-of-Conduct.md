@@ -36,6 +36,7 @@ MCT students and teachers have formulated a set of principles and values that sh
 * Integrity
 * Playfulness
 * Open-collaboration
+* Collectivity
 
 <br/>
 
