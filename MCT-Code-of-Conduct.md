@@ -15,6 +15,7 @@ MCT students and teachers have formulated a set of principles and values that sh
 * Embrace diversity
 * Ask for consent
 * Eager to explore
+* Be patient with others and with technology
 * Willingness to change
 * Come on time or before
 * Notify timely if you can't make it
@@ -32,6 +33,7 @@ MCT students and teachers have formulated a set of principles and values that sh
 * Teamwork 
 * Communication 
 * Authenticity
+* Integrity
 * Playfulness
 * Open-collaboration
 
