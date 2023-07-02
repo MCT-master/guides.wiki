@@ -19,8 +19,6 @@ Students starting the MCT Master's Programme in Autumn 2023 are encouraged to co
 |15:15-16:00|- Intro to MCT Blog|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st Year MCT Students, Aleksander, Stefano|
 |16:15-17:00|- MCT Blog Workflow|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st Year MCT Students, Aleksander|
 
-
-
 ## Friday 18th August
 | When | What | Where | Who |
 |------|------|-------|-----|
@@ -33,5 +31,3 @@ Students starting the MCT Master's Programme in Autumn 2023 are encouraged to co
 |15:15-16:00|- Revision of Blog Posts<br />- MCT Blog Author's Page<br />- Final Reflections<br />|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st Year MCT Students, Aleksander, Stefano|
 |16:15-17:00|- Tour of RITMO|[RITMO](https://www.uio.no/ritmo/english/)|1st Year MCT Students, Dongho|
 |17:00-onwards|- Senior MCT Student Led Social Activity|Meet at [RITMO](https://www.uio.no/ritmo/english/) Kitchen Area|1st and 2nd Year MCT Students|
-
-***
