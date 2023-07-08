@@ -8,10 +8,12 @@ Students starting the MCT Master's Programme in Autumn 2023 are encouraged to co
 
 - Complete the [MCT Blog Prerequisites](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Prerequisites) (this requires to install software, create accounts, and request access to e-services).
 
+- On Thursday and Friday, bring along a your laptop and a charger.
+
 ## Thursday 17th August
 | When | What | Where | Who |
 |------|------|-------|-----|
-|10:15-11:00|- Welcome<br />- MCT Map<br />- Intro to MCT Programme<br />|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st and 2nd Year MCT Students, MCT Teachers|
+|10:15-11:00|- Welcome<br />- MCT Map<br />- [Intro to MCT Programme](https://www.uio.no/english/studies/programmes/mct-master/)<br />|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st and 2nd Year MCT Students, MCT Teachers|
 |11:15-12:00|- [MCT Quiz](https://nettskjema.no/a/351582)<br />- [MCT Survey](https://nettskjema.no/a/351581)|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st Year MCT Students, Stefano|
 |12:15-13:00|- Tour of IMV<br />- MCT Accounts|ZEB Building|1st Year MCT Students, Aleksander, Stefano|
 |13:15-14:00|- Lunch Break|       |     |
