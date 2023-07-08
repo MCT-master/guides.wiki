@@ -8,7 +8,7 @@ Students starting the MCT Master's Programme in Autumn 2023 are encouraged to co
 
 - Complete the [MCT Blog Prerequisites](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Prerequisites) (this requires to install software, create accounts, and request access to e-services).
 
-- On Thursday and Friday, bring along a your laptop and a charger.
+- On Thursday 17th and Friday 18th, bring along a your laptop and a charger.
 
 ## Thursday 17th August
 | When | What | Where | Who |
