@@ -25,7 +25,7 @@ Students starting the MCT Master's Programme in Autumn 2023 are encouraged to co
 | When | What | Where | Who |
 |------|------|-------|-----|
 |9:15-10:00|- Support with MCT Blog Tools|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|MCT Students Struggling with Tools, Aleksander|
-|10:15-11:00|- Intro to Canvas<br />- MCT Guides<br />- C2HO <br />|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st Year MCT Students, Stefano|
+|10:15-11:00|- [Intro to Canvas](https://github.com/MCT-master/Guides/wiki/How-to-use-Canvas)<br />- [MCT Guides](https://github.com/MCT-master/guides)<br />- [C2HO](https://c2ho.no/) <br />|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st Year MCT Students, Stefano|
 |11:15-12:00|- Ethics and Copyright<br />- [Diversity and Inclusion](https://nettskjema.no/a/351583)|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st Year MCT Students, Stefano|
 |12:15-13:00|- MCT Quality of Studies<br />- Election of Student Representative<br />- MCT Code of Conduct and Etiquette|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st Year MCT Students Stefano|
 |13:15-14:00|- Lunch Break|       |     |
