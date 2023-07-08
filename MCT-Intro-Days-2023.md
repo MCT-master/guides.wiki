@@ -15,7 +15,7 @@ Students starting the MCT Master's Programme in Autumn 2023 are encouraged to co
 |------|------|-------|-----|
 |10:15-11:00|- Welcome<br />- [MCT Map](https://www.google.com/maps/d/edit?mid=1AH0YqL3iz3DCXS5lcj53DYO5ZiGZPfo&usp=sharing)<br />- [Intro to MCT Programme](https://www.uio.no/english/studies/programmes/mct-master/)<br />|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st and 2nd Year MCT Students, MCT Teachers|
 |11:15-12:00|- [MCT Quiz](https://nettskjema.no/a/351582)<br />- [MCT Survey](https://nettskjema.no/a/351581)|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st Year MCT Students, Stefano|
-|12:15-13:00|- Tour of IMV<br />- [MCT Accounts](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Prerequisites)|ZEB Building|1st Year MCT Students, Aleksander, Stefano|
+|12:15-13:00|- [Tour of IMV](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/)<br />- [MCT Accounts](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Prerequisites)|ZEB Building|1st Year MCT Students, Aleksander, Stefano|
 |13:15-14:00|- Lunch Break (food provided by IMV)| [Group Room 1](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/group-room/)| |
 |14:15-15:00|- Team Competences Activity|[IMV Group Rooms](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/group-room/)|     |
 |15:15-16:00|- Intro to MCT Blog|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st Year MCT Students, Aleksander, Stefano|
