@@ -12,7 +12,7 @@ Students starting the MCT Master's Programme in Autumn 2023 are encouraged to co
 | When | What | Where | Who |
 |------|------|-------|-----|
 |10:15-11:00|- Welcome<br />- MCT Map<br />- Intro to MCT Programme<br />|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st and 2nd Year MCT Students, MCT Teachers|
-|11:15-11:00|- MCT Quiz<br />- MCT Survey|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st Year MCT Students, Stefano|
+|11:15-11:00|- [MCT Quiz](https://nettskjema.no/a/351582)<br />- [MCT Survey](https://nettskjema.no/a/351581)|[MCT Portal](https://www.hf.uio.no/imv/english/about/rooms-and-equipment/mct-portal/)|1st Year MCT Students, Stefano|
 |12:15-13:00|- Tour of IMV<br />- MCT Accounts|ZEB Building|1st Year MCT Students, Aleksander, Stefano|
 |13:15-14:00|- Lunch Break|       |     |
 |14:15-15:00|- Team Competences Activity|ZEB Group Rooms|     |
