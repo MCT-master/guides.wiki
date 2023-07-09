@@ -80,7 +80,7 @@ During the programme, you will most likely deal with photograph, filming and rec
 * [UiO Privacy Protection and Research Papers](https://www.uio.no/english/studies/examinations/privacy-protection/)
 * [UiO Research Data Management UiO](https://www.uio.no/english/for-employees/support/research/research-data-management/index.html)
 * [UiO Data Storage Guide UiO](https://www.uio.no/english/services/it/security/lsis/storage-guide.html)
-* [NDS Notification Form](https://nsd.no/personvernombud/en/notify/meldeskjema?eng)
+* [Notification Form for personal data](https://sikt.no/en/notification-form-personal-data)
 * [GDPR Homepage](https://gdpr-info.eu/)
 
 <br/>
