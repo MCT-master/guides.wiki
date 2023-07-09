@@ -34,4 +34,3 @@ Students starting the MCT Master's Programme in Autumn 2023 are encouraged to co
 |16:15-17:00|- [Tour of RITMO](https://www.uio.no/ritmo/english/)|[RITMO](https://www.uio.no/english/about/getting-around/areas/gaustad/ga09/)|1st Year MCT Students, Dongho|
 |17:00-onwards|- Senior MCT Student Led Social Activity|Meet at [RITMO](https://www.uio.no/english/about/getting-around/areas/gaustad/ga09/) Kitchen Area|1st and 2nd Year MCT Students|
 
-[Presentation slides]()
