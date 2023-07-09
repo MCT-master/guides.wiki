@@ -66,13 +66,13 @@ During the programme, you will most likely deal with photograph, filming and rec
 <br/>
 
 ### Ethics
-[UiO ethical guidelines](https://www.uio.no/english/about/regulations/ethical-guidelines/
+[UiO ethical guidelines](https://www.uio.no/english/about/regulations/ethical-guidelines/)
 
 <br/>
 
 ### Copyright
 * [RITMO copyright manual](https://www.uio.no/ritmo/english/research/labs/fourms/handbook/data-management/copyright/index.html)
-* In MCT, we favor [open licenses](https://creativecommons.org/licenses/) and [open source software] (https://opensource.org/licenses/) when possible.
+* In MCT, we favor [open licenses](https://creativecommons.org/licenses/) and [open source software](https://opensource.org/licenses/) when possible.
 
 <br/>
 
