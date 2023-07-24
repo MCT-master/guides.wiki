@@ -10,7 +10,6 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 * [Visual Studio Code](#visual-studio-code) (source-code editor)
 * [Canvas](#canvas) (UiO learning management system)
 * [UiO OneDrive](#uio-onedrive) (cloud-based content storage)
-* [Discord](#discord) (student communication platform)
 * [Zoom](#zoom) (video-conferencing tool)
 * [Overleaf](#overleaf) (online LaTex editor)
 * [Anaconda](#anaconda) (distribution and package manager for Python)
@@ -24,6 +23,7 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 * [DaVinci Resolve](#davinci-resolve) (video editor)
 * [Jekyll](#Jekyll) (static site generator)
 * [UiO VPN](#uio-vpn) (virtual private network)
+* [Discord](#discord) (student communication platform - optional)
 
 <br>
 
@@ -45,11 +45,6 @@ In the MCT programme we make use of a variety of software and platforms. Our pol
 
 ### UiO OneDrive
 Your UiO account give you access to [Microsoft 365](https://www.uio.no/english/services/it/store-collaborate/ms365/) which is a line of subscription services which, besides the Microsoft Office programs (which you can download and install on your computer), provide you access to [OneDrive](https://www-uio-no.translate.goog/tjenester/it/lagring-samarbeid/ms365/onedrive/?_x_tr_sl=no&_x_tr_tl=en&_x_tr_hl=en&_x_tr_pto=wapp) cloud-based storage. Data stored on OneDrive is compliant with GDPR regulations, which may not be the case for your private Microsoft 365 account. Indeed we use the UiO OneDrive to store large files such as internal documents, raw footage of concerts and rehearsals, databases, any other audio and video recordings. Generally, these are not shared publicly, but only among students and teachers of the MCT programme. You can request access the MCT Shared OneDrive sending your UiO username via email to the  MCT Programme Coordinator [mct-info@imv.uio.no](mailto:mct-info@imv.uio.no?subject=Access%20to%20MCT%20OneDrive). After, you will able to access the folder from [here](https://uio-my.sharepoint.com/:f:/r/personal/stefanof_uio_no/Documents/MCTSharedOneDrive?csf=1&web=1&e=1EErxg). Refer to the readme files in the MCT Shared OneDrive for more details on the folder organization. It is not necessary to install the [OneDrive](https://www.uio.no/english/services/it/store-collaborate/ms365/help/onedrive.html) application on your computer. Files can be uploaded through the web interface which is also necessary to change key sharing settings when needed. When requesting access to the MCT Shared OneDrive, your UiO account be granted permission to write files in a special folder where we store large shared publicly through the MCT Blog, such as audio and video recordings. For more details, refer to [Part 3](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Embedding-and-Storage-of-Files) of the MCT Blog guide. 
-
-<br>
-
-### Discord
-[Discord](https://discord.com/) is a free communications application that MCT students use to chat with each other. Discord is especially helpful in our cross-campus context and is used to collaborate on course assignments, share inspirational content, troubleshoot and to socialize in general. Discord also lets you communicate via video and/or sound and has a good interface that is easy to work with. Discord is among the most frequently used platform in the course so be sure to [download](https://discord.com/download) the application, either on your desktop and/or on you mobile (preferably both), and follow [this link](https://discord.gg/QAppS24) which will invite you to the MCT Discord platform. 
 
 <br>
 
@@ -115,6 +110,11 @@ Your UiO account give you access to [Microsoft 365](https://www.uio.no/english/s
 
 ### UiO VPN
 The [UiO VPN](https://translate.google.com/translate?sl=no&tl=en&u=https://www.uio.no/tjenester/it/nett/vpn/) (virtual private network) allows MCT students sitting in off campus to exchange data and control messages (such as Open Sound Control) between their computers as if are connect to the same network. This will be very useful at different points of the MCT programme. Follow the instruction to install and configure the UiO VPN. You will not be able to connect until you get a UiO account.
+
+<br>
+
+### Discord
+[Discord](https://discord.com/) (optional) is a free communications application that MCT students use to chat with each other. Discord is especially helpful in our cross-campus context and is used to collaborate on course assignments, share inspirational content, troubleshoot and to socialize in general. Discord also lets you communicate via video and/or sound and has a good interface that is easy to work with. Discord is among the most frequently used platform in the course so be sure to [download](https://discord.com/download) the application, either on your desktop and/or on you mobile (preferably both), and follow [this link](https://discord.gg/QAppS24) which will invite you to the MCT Discord platform. 
 
 <br>
 
