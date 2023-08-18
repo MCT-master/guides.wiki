@@ -53,7 +53,7 @@ When connected in a videoconference, follow these rules:
 ### Portal Rules
 * Consumption of food is not allowed.
 * Consumption of corrosive drinks (e.g. sodas) is not allowed.
-* Consumption Water, coffee or tea is allowed only in containers with a closed lid.
+* Consumption water, coffee or tea is allowed only in containers with a closed lid.
 * Be aware that there can be an audio-video streaming in process at anytime (but not recording), even if the people on the other side are not visible/audible.
 
 
