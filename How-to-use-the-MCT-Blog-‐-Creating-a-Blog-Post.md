@@ -63,7 +63,6 @@ excerpt: "A short summary, typically copy-pasting the first paragraph of the blo
 - **date**: this field indicates the date of the post and it should follow exactly this format `YYYY-MM-DD HH:MM:SS Z` (mind the single space between the three fields). `Z` represents the timezone with respect to the GMT. For instance if you are posting from Oslo, use `+0200`. Time and time zone can be omitted.
 - **categories**: this field specifies the category to which the post belongs. The category will be displayed below the post title in pages including list of posts from different categories (such as the [homepage](https://mct-master.github.io/)). The category doesn't not show elsewhere, but it determines in which specific list the post is shown. Using more than one category is possible, they must be separated by space. However, this is not a common practice in the MCT Blog (the associated post will show up on both lists). The following is a list of categories allowed in the posts (mind that there is no spacing between words but an hyphen). In the blog there is a list of associated post for each category (available through the menu on the blog header).
    - `applied-project`
-   - `audio-programming`
    - `interactive-music`
    - `machine-learning`
    - `masters-thesis`
@@ -71,6 +70,7 @@ excerpt: "A short summary, typically copy-pasting the first paragraph of the blo
    - `other`
    - `people`
    - `portal`
+   - `sound-programming`
    - `sonification`
    - `spatial-audio`
 - **author**: this field includes the list of author. For posts with a single author this field should be set to `Firstname Lastname` (i.e. there is a space in the between). For posts with multiple authors, the names should be comma separates, such as `Firstname1 Lastname1, Firstname2 Lastname2, Firstname3 Lastname3`. Do not use "&" or "and" to separate the last author in the list. It is very important that author names are consistent throughout the blog (i.e. never use abbreviations or nicknames) because posts are linked and listed to individual author pages. For more information on author naming conventions, check the [Author's Page](https://github.com/MCT-master/Guides/wiki/How-to-use-the-MCT-Blog-%E2%80%90-Author's-Page) guide.
