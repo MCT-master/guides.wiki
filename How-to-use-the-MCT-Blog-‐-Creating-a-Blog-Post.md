@@ -67,9 +67,9 @@ excerpt: "A short summary, typically copy-pasting the first paragraph of the blo
    - `machine-learning`
    - `masters-thesis`
    - `motion-capture`
+   - `networked-music`
    - `other`
    - `people`
-   - `portal`
    - `sonification`
    - `sound-programming`
    - `spatial-audio`
